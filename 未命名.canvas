@@ -1,0 +1,9 @@
+{
+	"nodes":[
+		{"id":"686baa655f35cdf3","type":"text","text":"","x":-540,"y":80,"width":250,"height":246,"color":"#7d1c1c"},
+		{"id":"9887cb9dd104e37d","x":-60,"y":167,"width":250,"height":60,"type":"text","text":""}
+	],
+	"edges":[
+		{"id":"9d81a9f52c43caef","fromNode":"686baa655f35cdf3","fromSide":"right","toNode":"9887cb9dd104e37d","toSide":"left"}
+	]
+}

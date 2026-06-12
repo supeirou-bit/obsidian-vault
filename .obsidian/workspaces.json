@@ -1,0 +1,250 @@
+{
+  "workspaces": {
+    "Gallery": {
+      "main": {
+        "id": "5324373015726ba8",
+        "type": "split",
+        "children": [
+          {
+            "id": "4509724f8bf84da7",
+            "type": "tabs",
+            "children": [
+              {
+                "id": "f92bf763f62b28bb",
+                "type": "leaf",
+                "state": {
+                  "type": "markdown",
+                  "state": {
+                    "file": "Gallery.md",
+                    "mode": "preview",
+                    "source": true
+                  },
+                  "icon": "lucide-file",
+                  "title": "Gallery"
+                }
+              }
+            ]
+          }
+        ],
+        "direction": "vertical"
+      },
+      "left": {
+        "id": "cc558bf80af95929",
+        "type": "split",
+        "children": [
+          {
+            "id": "a00a698617e6f667",
+            "type": "tabs",
+            "children": [
+              {
+                "id": "7f15a52471023354",
+                "type": "leaf",
+                "state": {
+                  "type": "file-explorer",
+                  "state": {
+                    "sortOrder": "alphabetical",
+                    "autoReveal": false
+                  },
+                  "icon": "lucide-folder-closed",
+                  "title": "文件列表"
+                }
+              },
+              {
+                "id": "2c4a33515baccf32",
+                "type": "leaf",
+                "state": {
+                  "type": "search",
+                  "state": {
+                    "query": "",
+                    "matchingCase": false,
+                    "explainSearch": false,
+                    "collapseAll": false,
+                    "extraContext": false,
+                    "sortOrder": "alphabetical"
+                  },
+                  "icon": "lucide-search",
+                  "title": "搜索"
+                }
+              },
+              {
+                "id": "f070310b91a04af2",
+                "type": "leaf",
+                "state": {
+                  "type": "bookmarks",
+                  "state": {},
+                  "icon": "lucide-bookmark",
+                  "title": "书签"
+                }
+              }
+            ]
+          }
+        ],
+        "direction": "horizontal",
+        "width": 200
+      },
+      "right": {
+        "id": "3dbb45f175af9fa2",
+        "type": "split",
+        "children": [
+          {
+            "id": "9d5002a73a583253",
+            "type": "tabs",
+            "dimension": 52.737752161383284,
+            "children": [
+              {
+                "id": "68d69edb63d6473f",
+                "type": "leaf",
+                "state": {
+                  "type": "backlink",
+                  "state": {
+                    "file": "Gallery.md",
+                    "collapseAll": false,
+                    "extraContext": false,
+                    "sortOrder": "alphabetical",
+                    "showSearch": false,
+                    "searchQuery": "",
+                    "backlinkCollapsed": false,
+                    "unlinkedCollapsed": true
+                  },
+                  "icon": "links-coming-in",
+                  "title": "Gallery 的反向链接列表"
+                }
+              },
+              {
+                "id": "4b9ad673da33f554",
+                "type": "leaf",
+                "state": {
+                  "type": "outgoing-link",
+                  "state": {
+                    "file": "未命名.canvas",
+                    "linksCollapsed": false,
+                    "unlinkedCollapsed": true
+                  },
+                  "icon": "links-going-out",
+                  "title": "未命名 的出链列表"
+                }
+              },
+              {
+                "id": "8f68880f990ac8fd",
+                "type": "leaf",
+                "state": {
+                  "type": "tag",
+                  "state": {
+                    "sortOrder": "frequency",
+                    "useHierarchy": true,
+                    "showSearch": false,
+                    "searchQuery": ""
+                  },
+                  "icon": "lucide-tags",
+                  "title": "标签"
+                }
+              },
+              {
+                "id": "537db95af6f317f9",
+                "type": "leaf",
+                "state": {
+                  "type": "all-properties",
+                  "state": {
+                    "sortOrder": "frequency",
+                    "showSearch": false,
+                    "searchQuery": ""
+                  },
+                  "icon": "lucide-archive",
+                  "title": "添加笔记属性"
+                }
+              },
+              {
+                "id": "942514d7fb7213be",
+                "type": "leaf",
+                "state": {
+                  "type": "outline",
+                  "state": {
+                    "file": "Gallery.md",
+                    "followCursor": false,
+                    "showSearch": false,
+                    "searchQuery": ""
+                  },
+                  "icon": "lucide-list",
+                  "title": "Gallery 的大纲"
+                }
+              },
+              {
+                "id": "bfc10656af06b0b4",
+                "type": "leaf",
+                "state": {
+                  "type": "claudian-view",
+                  "state": {},
+                  "icon": "bot",
+                  "title": "Claudian"
+                }
+              },
+              {
+                "id": "c39ea6fdb8d9d9c5",
+                "type": "leaf",
+                "state": {
+                  "type": "calendar",
+                  "state": {},
+                  "icon": "calendar-with-checkmark",
+                  "title": "Calendar"
+                }
+              },
+              {
+                "id": "6725ca28f4a31fbe",
+                "type": "leaf",
+                "state": {
+                  "type": "DICE_ROLLER_VIEW",
+                  "state": {},
+                  "icon": "dices",
+                  "title": "Dice Tray"
+                }
+              }
+            ],
+            "currentTab": 2
+          },
+          {
+            "id": "815bde68821a80f5",
+            "type": "tabs",
+            "dimension": 47.262247838616716,
+            "children": [
+              {
+                "id": "898a4368e7897571",
+                "type": "leaf",
+                "pinned": true,
+                "state": {
+                  "type": "calendar",
+                  "state": {},
+                  "pinned": true,
+                  "icon": "calendar-with-checkmark",
+                  "title": "Calendar"
+                }
+              }
+            ]
+          }
+        ],
+        "direction": "horizontal",
+        "width": 300.5
+      },
+      "left-ribbon": {
+        "hiddenItems": {
+          "switcher:打开快速切换": false,
+          "graph:查看关系图谱": false,
+          "canvas:新建白板": false,
+          "daily-notes:打开/创建今天的日记": false,
+          "templates:插入模板": false,
+          "command-palette:打开命令面板": false,
+          "bases:新建数据库": false,
+          "markdown-importer:打开 Markdown 格式转换器": false,
+          "realclaudian:Open Claudian": false,
+          "homepage:Open homepage": false,
+          "obsidian-book-search-plugin:Create new book note": false,
+          "templater-obsidian:Templater": false,
+          "workspaces:管理工作区布局": false,
+          "obsidian-weread-plugin:打开微信读书书架": false
+        }
+      },
+      "active": "7f15a52471023354",
+      "mtime": "2026-06-10T18:35:48+08:00"
+    }
+  },
+  "active": "Gallery"
+}

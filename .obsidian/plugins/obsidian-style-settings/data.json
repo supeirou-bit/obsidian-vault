@@ -1,0 +1,12 @@
+{
+  "minimal-cards-style@@cards-padding": "0em",
+  "buttons-styles@@button-text@@dark": "#848484",
+  "minimal-style@@tx1@@dark": "#BCB28B",
+  "minimal-style@@bg1@@dark": "#1F1C12",
+  "minimal-style@@bg2@@dark": "#2F2B20",
+  "minimal-style@@ax1@@dark": "#CCA43B",
+  "minimal-style@@h2-color@@dark": "#67561E",
+  "minimal-style@@frame-background@@dark": "#383425",
+  "minimal-style@@sidebar-tabs-style": "sidebar-tabs-default",
+  "minimal-style@@ax3@@dark": "#CCA43B"
+}

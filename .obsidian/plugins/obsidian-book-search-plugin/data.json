@@ -1,0 +1,20 @@
+{
+  "folder": "Movies",
+  "fileNameFormat": "{{title}}/{{type}}",
+  "frontmatter": "",
+  "content": "",
+  "useDefaultFrontmatter": true,
+  "defaultFrontmatterKeyType": "Camel Case",
+  "templateFile": "Templates/书籍模板.md",
+  "serviceProvider": "google",
+  "naverClientId": "",
+  "naverClientSecret": "",
+  "localePreference": "en-gb",
+  "apiKey": "AIzaSyAAEu5z2qfyfQCknN9UyiroCmVyxk2_i88",
+  "openPageOnCompletion": true,
+  "showCoverImageInSearch": true,
+  "enableCoverImageSave": true,
+  "enableCoverImageEdgeCurl": true,
+  "coverImagePath": "covers",
+  "askForLocale": true
+}
