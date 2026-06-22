@@ -10,7 +10,8 @@ isbn: "9787108050977"
 score: "9.2"
 douban_url: https://book.douban.com/subject/25935944/
 weread_url:
-status: 想读
+status:
+  - 在读
 rating:
 summary:
 genre: ""

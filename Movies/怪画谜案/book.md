@@ -10,7 +10,8 @@ isbn: "9787516838440"
 score: "7.3"
 douban_url: https://book.douban.com/subject/36858240/
 weread_url:
-status: 想读
+status:
+  - 看过
 rating:
 summary:
 genre: ""

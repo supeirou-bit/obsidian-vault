@@ -4,7 +4,6 @@ banner_y: 0.468
 cssclasses:
   - homepage
 ---
-- [ ] batch 51 onboard??  [created:: 2026-06-19] 
 ```dataviewjs
 // ── 左右分栏 ──
 const styleId = "home-layout-style";
@@ -240,8 +239,20 @@ function renderTodoSection(title, tasks, parent) {
   }
   for (const task of arr) {
     const row = parent.createDiv("home-task-item");
-    row.onclick = () => app.workspace.openLinkText(task.path, "", false);
-    row.createDiv("home-task-cb");
+  row.onclick = () => app.workspace.openLinkText(task.path, "", false);
+const cb = row.createDiv("home-task-cb");
+cb.onclick = async (e) => {
+  e.stopPropagation();
+  const file = app.vault.getAbstractFileByPath(task.path);
+  if (!file) return;
+  const content = await app.vault.read(file);
+  const lines = content.split("\n");
+  const taskLine = lines[task.line];
+  if (taskLine && taskLine.includes("- [ ]")) {
+    lines[task.line] = taskLine.replace("- [ ]", "- [x]");
+    await app.vault.modify(file, lines.join("\n"));
+  }
+};
     const text = row.createDiv("home-task-text");
     text.innerText = task.text.replace(/📅\s*\d{4}-\d{2}-\d{2}/, "").trim();
     if (task.due) {
@@ -638,65 +649,64 @@ const sections = [
     title: "最近新增",
     pages: dv.pages('"Movies"')
       .sort(p => p.file.ctime, "desc")
-      .limit(6)
+      .limit(4)
   },
   {
     title: "最近在看 / 在读",
     pages: dv.pages('"Movies"')
       .where(p => ["在读","在看","在追"].some(s => [p.status].flat().includes(s)))
       .sort(p => p.file.mtime, "desc")
-      .limit(6)
+      .limit(4)
   },
   {
     title: "看过 / 读过",
     pages: dv.pages('"Movies"')
-     .where(p => ["读过","看过"].some(s => [p.status].flat().includes(s)))
+      .where(p => ["读过","看过"].some(s => [p.status].flat().includes(s)))
       .sort(p => p.file.ctime, "desc")
-      .limit(6)
+      .limit(4)
   },
   {
     title: "高分收藏",
     pages: dv.pages('"Movies"')
       .where(p => Number(p.score || p.douban_score || 0) >= 8.5 || Number(p.rating || 0) >= 4.5)
       .sort(p => Number(p.score || p.douban_score || p.rating || 0), "desc")
-      .limit(6)
+      .limit(4)
+  },
+  {
+    title: "想看 / 想读",
+    pages: dv.pages('"Movies"')
+      .where(p => ["想读","想看"].some(s => [p.status].flat().includes(s)))
+      .sort(p => p.file.ctime, "desc")
+      .limit(4)
   }
 ];
 
 function getCoverSrc(p) {
   const raw = p.cover;
   if (!raw) return null;
-  // 清理多余引号和空格
   let str = String(raw).trim().replace(/^['"]+|['"]+$/g, "").trim();
-
-  // [[内部链接]] 格式
   const inner = str.match(/\[\[(.+?)(\|.*)?\]\]/);
   if (inner) {
     const file = app.metadataCache.getFirstLinkpathDest(inner[1], p.file.path);
     if (file) return app.vault.getResourcePath(file);
   }
-
-  // 直接路径（如 Covers/ludwig.jpg）
   const direct = app.metadataCache.getFirstLinkpathDest(str, p.file.path);
   if (direct) return app.vault.getResourcePath(direct);
-
-  // 外部 URL
   if (str.startsWith("http")) return str;
   return null;
 }
 
-// 注入样式（只注入一次）
-const styleId = "home-gallery-style-v2";
+const styleId = "home-gallery-style-v4";
 if (!document.getElementById(styleId)) {
   const style = document.createElement("style");
   style.id = styleId;
   style.textContent = `
-    .home-gallery-grid {
-      display: grid;
-      grid-template-columns: repeat(4, 1fr);
-      gap: 14px;
-      margin: 12px 0 24px;
-    }
+  .home-gallery-outer {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 14px;
+  margin: 12px 0 24px;
+}
     .home-gallery-section {
       background: rgba(255,255,255,0.045);
       border: 1px solid rgba(255,255,255,0.09);
@@ -707,41 +717,40 @@ if (!document.getElementById(styleId)) {
       font-size: 13px;
       font-weight: 700;
       color: #d8c7ff;
-      margin-bottom: 10px;
+      margin-bottom: 12px;
     }
     .home-gallery-items {
       display: grid;
       grid-template-columns: repeat(4, 1fr);
-      gap: 8px;
+      gap: 10px;
     }
     .home-gallery-item {
       display: flex;
       flex-direction: column;
       align-items: center;
-      gap: 5px;
+      gap: 6px;
       cursor: pointer;
-      text-decoration: none;
     }
     .home-gallery-img {
       width: 100%;
       aspect-ratio: 2/3;
       object-fit: cover;
-      border-radius: 6px;
+      border-radius: 7px;
       background: rgba(255,255,255,0.07);
       border: 1px solid rgba(255,255,255,0.09);
       display: block;
-      transition: border-color 0.15s;
+      transition: border-color 0.15s, transform 0.15s;
     }
     .home-gallery-placeholder {
       width: 100%;
       aspect-ratio: 2/3;
-      border-radius: 6px;
+      border-radius: 7px;
       background: rgba(255,255,255,0.07);
       border: 1px solid rgba(255,255,255,0.09);
       display: flex;
       align-items: center;
       justify-content: center;
-      font-size: 20px;
+      font-size: 24px;
       transition: border-color 0.15s;
     }
     .home-gallery-name {
@@ -758,7 +767,10 @@ if (!document.getElementById(styleId)) {
       transition: color 0.15s;
     }
     .home-gallery-item:hover .home-gallery-name { color: #e8c8e8; }
-    .home-gallery-item:hover .home-gallery-img,
+    .home-gallery-item:hover .home-gallery-img {
+      border-color: rgba(216,168,216,0.55);
+      transform: translateY(-2px);
+    }
     .home-gallery-item:hover .home-gallery-placeholder {
       border-color: rgba(216,168,216,0.55);
     }
@@ -767,29 +779,29 @@ if (!document.getElementById(styleId)) {
       color: rgba(255,255,255,0.3);
     }
     @media (max-width: 800px) {
-      .home-gallery-grid { grid-template-columns: 1fr; }
+   .home-gallery-outer { grid-template-columns: 1fr; }
     }
   `;
   document.head.appendChild(style);
 }
 
 // 渲染
-const grid = dv.container.createDiv("home-gallery-grid");
+const outer = dv.container.createDiv("home-gallery-outer");
 
-for (const section of sections) {
-  const card = grid.createDiv("home-gallery-section");
+sections.forEach((section, index) => {
+  const card = outer.createDiv("home-gallery-section");
   card.createDiv("home-gallery-title").innerText = section.title;
 
   const items = Array.from(section.pages);
-  const row = card.createDiv("home-gallery-items");
+  const grid = card.createDiv("home-gallery-items");
 
   if (items.length === 0) {
-    row.createEl("span", { cls: "home-gallery-empty", text: "暂无内容" });
-    continue;
+    grid.createEl("span", { cls: "home-gallery-empty", text: "暂无内容" });
+    return;
   }
 
   for (const p of items) {
-    const item = row.createDiv("home-gallery-item");
+    const item = grid.createDiv("home-gallery-item");
     item.onclick = () => app.workspace.openLinkText(p.file.path, "", false);
 
     const src = getCoverSrc(p);
@@ -805,5 +817,5 @@ for (const section of sections) {
     const name = item.createDiv("home-gallery-name");
     name.innerText = p.title || p.file.name;
   }
-}
+});
 ```

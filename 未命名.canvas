@@ -1,9 +1,35 @@
 {
 	"nodes":[
-		{"id":"686baa655f35cdf3","type":"text","text":"","x":-540,"y":80,"width":250,"height":246,"color":"#7d1c1c"},
-		{"id":"9887cb9dd104e37d","x":-60,"y":167,"width":250,"height":60,"type":"text","text":""}
+		{"id":"6cc4844fe897364c","x":-840,"y":-360,"width":80,"height":73,"type":"text","text":"SIP"},
+		{"id":"0d896b7a917288f8","x":-850,"y":-240,"width":100,"height":60,"type":"text","text":"Linda"},
+		{"id":"8f68fbbf326a95de","x":-1054,"y":-100,"width":115,"height":58,"type":"text","text":"gehang"},
+		{"id":"6ebdcf65db17ad94","x":-1145,"y":32,"width":123,"height":50,"type":"text","text":"swarm"},
+		{"id":"8e065a682f85e165","x":-534,"y":-67,"width":114,"height":50,"type":"text","text":"isabella"},
+		{"id":"15be6fff76affc1a","x":-477,"y":57,"width":100,"height":54,"type":"text","text":"ops"},
+		{"id":"a39234aee795ceee","x":-680,"y":-67,"width":84,"height":50,"type":"text","text":"neko"},
+		{"id":"ce6a9fee4c357be8","x":-939,"y":32,"width":92,"height":50,"type":"text","text":"liya"},
+		{"id":"f2914af15156311c","x":-918,"y":160,"width":50,"height":60,"color":"6","type":"text","text":"我"},
+		{"id":"8f72ae13fc345c7d","x":-1188,"y":-323,"width":88,"height":74,"type":"text","text":"其他正编"},
+		{"id":"b7fc4bc873f9b600","x":-1276,"y":-460,"width":88,"height":67,"type":"text","text":"其他外包"},
+		{"id":"6965d34a2e2196c6","x":-607,"y":-323,"width":107,"height":63,"type":"text","text":"natalie"},
+		{"id":"92232f06aef7aae0","x":-424,"y":-323,"width":93,"height":50,"type":"text","text":"广告"},
+		{"id":"611411dc75335202","x":-1397,"y":-273,"width":165,"height":69,"type":"text","text":"campaign、marketing"}
 	],
 	"edges":[
-		{"id":"9d81a9f52c43caef","fromNode":"686baa655f35cdf3","fromSide":"right","toNode":"9887cb9dd104e37d","toSide":"left"}
+		{"id":"47bfe2cef1070711","fromNode":"6cc4844fe897364c","fromSide":"bottom","toNode":"0d896b7a917288f8","toSide":"top"},
+		{"id":"dd1f15629e85f4db","fromNode":"0d896b7a917288f8","fromSide":"bottom","toNode":"8f68fbbf326a95de","toSide":"top"},
+		{"id":"226da73c61e93ac1","fromNode":"0d896b7a917288f8","fromSide":"bottom","toNode":"a39234aee795ceee","toSide":"top"},
+		{"id":"a8d79c0ab5a43598","fromNode":"0d896b7a917288f8","fromSide":"right","toNode":"8e065a682f85e165","toSide":"top"},
+		{"id":"b655d10ce4334e60","fromNode":"8f68fbbf326a95de","fromSide":"bottom","toNode":"6ebdcf65db17ad94","toSide":"top"},
+		{"id":"6a920d9c5b3bfc2c","fromNode":"6ebdcf65db17ad94","fromSide":"bottom","toNode":"f2914af15156311c","toSide":"top"},
+		{"id":"3f7a00bf25ff94ec","fromNode":"8e065a682f85e165","fromSide":"bottom","toNode":"15be6fff76affc1a","toSide":"top"},
+		{"id":"f0181819a8c16a16","fromNode":"0d896b7a917288f8","fromSide":"bottom","toNode":"ce6a9fee4c357be8","toSide":"top"},
+		{"id":"36b0e3f061170edc","fromNode":"ce6a9fee4c357be8","fromSide":"left","toNode":"6ebdcf65db17ad94","toSide":"right"},
+		{"id":"f7019192e4a72f70","fromNode":"ce6a9fee4c357be8","fromSide":"bottom","toNode":"f2914af15156311c","toSide":"top"},
+		{"id":"ea0dbceac8ff902b","fromNode":"0d896b7a917288f8","fromSide":"left","toNode":"8f72ae13fc345c7d","toSide":"right"},
+		{"id":"2456ce8f55eeb147","fromNode":"8f72ae13fc345c7d","fromSide":"top","toNode":"b7fc4bc873f9b600","toSide":"bottom"},
+		{"id":"6cb69cb2d27c6764","fromNode":"0d896b7a917288f8","fromSide":"right","toNode":"6965d34a2e2196c6","toSide":"left"},
+		{"id":"06f7c44bec293d61","fromNode":"6965d34a2e2196c6","fromSide":"right","toNode":"92232f06aef7aae0","toSide":"left"},
+		{"id":"823c69c9a33014df","fromNode":"8f72ae13fc345c7d","fromSide":"left","toNode":"611411dc75335202","toSide":"right"}
 	]
 }

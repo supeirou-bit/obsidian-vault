@@ -10,7 +10,8 @@ isbn: "9787541143359"
 score: "7.7"
 douban_url: https://book.douban.com/subject/26816962/
 weread_url:
-status: 想读
+status:
+  - 在读
 rating:
 summary:
 genre: ""

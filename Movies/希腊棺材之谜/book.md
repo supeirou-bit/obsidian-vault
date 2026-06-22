@@ -11,7 +11,7 @@ score: "7.9"
 douban_url: https://book.douban.com/subject/36536781/
 weread_url:
 status:
-  - 在读
+  - 看过
 rating:
 summary:
 genre: ""
