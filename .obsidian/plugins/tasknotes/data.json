@@ -501,6 +501,30 @@
       "requestedAt": 1781248596413,
       "attempts": 0,
       "lastError": "Google Calendar sync is not ready"
+    },
+    {
+      "taskPath": "TaskNotes/Tasks/健身房.md",
+      "requestedAt": 1782179684944,
+      "attempts": 0,
+      "lastError": "Google Calendar sync is not ready"
+    },
+    {
+      "taskPath": "TaskNotes/Tasks/duolingo 19pm -21pm.md",
+      "requestedAt": 1782179802360,
+      "attempts": 0,
+      "lastError": "Google Calendar sync is not ready"
+    },
+    {
+      "taskPath": "TaskNotes/Tasks/duolingo from 1900 pm to 2100 pm.md",
+      "requestedAt": 1782179906512,
+      "attempts": 0,
+      "lastError": "Google Calendar sync is not ready"
+    },
+    {
+      "taskPath": "TaskNotes/Tasks/banana.md",
+      "requestedAt": 1782379806960,
+      "attempts": 0,
+      "lastError": "Google Calendar sync is not ready"
     }
   ]
 }

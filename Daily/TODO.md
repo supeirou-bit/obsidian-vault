@@ -2,10 +2,9 @@
 not done
 ```
 
-- [x] 修复weread  [completion:: 2026-06-12]
-- [x] 修复book search  [completion:: 2026-06-15]
-- [ ] 修复homepage  [created:: 2026-06-12]
-- [x] todo放到右边栏  [completion:: 2026-06-12]
-- [i] homepage new tasks尽量不用
+- [x] 11:50去健身房  [completion:: 2026-06-23]
+- [x] 晚上多邻国  [completion:: 2026-06-24]
+- [I] 修复homepage
+- [?] homepage new tasks尽量不用
 
 

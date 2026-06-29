@@ -1,0 +1,5 @@
+views:
+  - type: cards
+    name: Table
+    image: note.cover
+    imageAspectRatio: 1.45

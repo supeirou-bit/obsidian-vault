@@ -8,20 +8,62 @@
         "type": "tabs",
         "children": [
           {
-            "id": "7fc18dd5f8c77f75",
+            "id": "331add17fea46ad2",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Galleria~.md",
+                "file": "Daily/TODO.md",
                 "mode": "preview",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Galleria~"
+              "title": "TODO"
+            }
+          },
+          {
+            "id": "e69ff54177d9245a",
+            "type": "leaf",
+            "state": {
+              "type": "bases",
+              "state": {
+                "file": "TaskNotes/Views/agenda-default.base",
+                "viewName": "Agenda"
+              },
+              "icon": "tasknotes-simple",
+              "title": "agenda-default"
+            }
+          },
+          {
+            "id": "ec3b3098bbe6cc03",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Home/Home~.md",
+                "mode": "preview",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Home~"
+            }
+          },
+          {
+            "id": "3cf2d4a5ded55608",
+            "type": "leaf",
+            "state": {
+              "type": "webviewer",
+              "state": {
+                "url": "https://www.google.com.hk/search?newwindow=1&sca_esv=8ca67e5d7398939f&udm=2&fbs=ABfTbFUhNGvvPEUFOvrsPMHwBXgOm668fbRC_a7Vhb8DCgbMq5qkXH1ll5RuIouPLh5wQpsjSPZ1jCO3RTEOVjBrKAX5aHAyKPiwK339FbCDoQhaMDsJKH7j47k_p-57zERSWrhIcfgX2gUnvgXMiDK2YNGG-EDnjKnvuhtsgQ0e9vtvdp3xshxIDPw5jgly6CtZY5dat9H5&q=%E8%89%AF%E3%81%84%E3%81%93%E3%81%A8%E6%82%AA%E3%81%84%E3%81%93%E3%81%A8&sa=X&ved=2ahUKEwibr--QnayVAxWk1zgGHRfqH78QtKgLegQIMxAB&biw=1114&bih=796&dpr=1.14#sv=CAMSURoyKhBlLWdJLW5KZXowVGcyRVVNMg5nSS1uSmV6MFRnMkVVTToOc19qTEZ6MTBwaWppc00gBCoXCgFzEhBlLWdJLW5KZXowVGcyRVVNGAEwARgHIJ6yvJUFSggQARgBIAEoAQ",
+                "title": "良いこと悪いこと - Google 搜索",
+                "mode": "webview"
+              },
+              "icon": "globe-2",
+              "title": "良いこと悪いこと - Google 搜索"
             }
           }
-        ]
+        ],
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -95,7 +137,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Galleria~.md",
+                "file": "Home/Home~.md",
                 "collapseAll": true,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -105,7 +147,7 @@
                 "unlinkedCollapsed": true
               },
               "icon": "links-coming-in",
-              "title": "Backlinks for Galleria~"
+              "title": "Backlinks for Home~"
             }
           },
           {
@@ -134,7 +176,7 @@
                 "searchQuery": ""
               },
               "icon": "lucide-tags",
-              "title": "标签"
+              "title": "Tags"
             }
           },
           {
@@ -157,13 +199,13 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Galleria~.md",
+                "file": "Home/Home~.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
               },
               "icon": "lucide-list",
-              "title": "Outline of Galleria~"
+              "title": "Outline of Home~"
             }
           },
           {
@@ -264,48 +306,48 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "7fc18dd5f8c77f75",
+  "active": "ec3b3098bbe6cc03",
   "lastOpenFiles": [
     "Galleria~.md",
-    "未命名.canvas",
-    "Home/Home~.md",
+    "Movies/好孩子坏孩子/teleplay.md",
+    "Movies/伴人而生/teleplay.md",
+    "Movies/那你来做做看啊/teleplay.md",
+    "Movies/迷宫馆事件/book.md",
+    "Movies/我们家/teleplay.md",
+    "TaskNotes/Views/agenda-default.base",
     "Daily/TODO.md",
-    "Movies/查拉图斯特拉如是说/book.md",
-    "Movies/罗杰疑案.md",
-    "Movies/X的悲剧/book.md",
-    "README.md",
-    "Movies/怪画谜案/book.md",
-    "Movies/D坂杀人案/book.md",
-    "Movies/Who Moved My Cheese.md",
-    "Movies/怪屋谜案2/book.md",
-    "Books/被讨厌的勇气：“自我启发之父”阿德勒的哲学课/被讨厌的勇气：“自我启发之父”阿德勒的哲学课.md",
-    "Books/人性的弱点（果麦经典）/人性的弱点（果麦经典）.md",
-    "Books/人性的弱点（果麦经典）",
-    "Books/被讨厌的勇气：“自我启发之父”阿德勒的哲学课",
-    "Movies/X的悲剧",
-    "Movies/Walden.md",
-    "covers/Walden.jpg",
-    "Movies/希腊棺材之谜/book.md",
-    "Movies/零点/teleplay.md",
-    "Movies/零点",
-    "covers/Who Moved My Cheese.jpg",
-    "Movies/玉森画廊的客人/book.md",
-    "Movies/玉森画廊的客人",
-    "Movies/查拉图斯特拉如是说",
-    "Movies/规训与惩罚/book.md",
-    "Movies/规训与惩罚",
-    "Movies/盐沼之下/teleplay.md",
-    "Movies/All Creatures Great and Small.md",
-    "covers/All Creatures Great and Small.jpg",
-    "Movies/Normal People.md",
-    "Templates/书籍模板.md",
-    "covers/Normal People.jpg",
-    "修复book search.md",
     "TaskNotes/Views/calendar-default.base",
     "TaskNotes/Views/kanban-default.base",
-    "Daily/修复book search&weread.md",
-    "TaskNotes/Views/tasks-default.base",
-    "Daily/batch 51 onboarding.md",
+    "Movies/迷宫馆事件",
+    "Movies/那你来做做看啊",
+    "Movies/伴人而生",
+    "Movies/好孩子坏孩子",
+    "Movies/我们家",
+    "Movies/在你被判死刑之前/teleplay.md",
+    "Home/Home~.md",
+    "Movies/D坂杀人案/book.md",
+    "TaskNotes/Tasks/嘉乐道banana+.md",
+    "TaskNotes/Tasks/健身房.md",
+    "Untitled.base",
+    "TaskNotes/Tasks/duolingo at 7pm.md",
+    "TaskNotes/Tasks/duolingo 19pm -21pm.md",
+    "TaskNotes/Tasks",
+    "Movies/博尼法斯修女探案集第一季/teleplay.md",
+    "Movies/布雷德利夫人探案/teleplay.md",
+    "Movies/沃斯克列先斯基探案/teleplay.md",
+    "Movies/呼喊与细语/movie.md",
+    "Movies/平屋慢生活/teleplay.md",
+    "Movies/银河的一票/teleplay.md",
+    "Movies/罗杰疑案.md",
+    "Movies/X的悲剧/book.md",
+    "未命名.canvas",
+    "Movies/查拉图斯特拉如是说/book.md",
+    "README.md",
+    "Movies/怪画谜案/book.md",
+    "covers/Walden.jpg",
+    "covers/Who Moved My Cheese.jpg",
+    "covers/All Creatures Great and Small.jpg",
+    "covers/Normal People.jpg",
     "covers/怪屋2.jpg",
     "Attchments/Toscana.jpg",
     "covers/触不可及.jpg",
