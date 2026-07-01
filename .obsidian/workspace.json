@@ -8,31 +8,17 @@
         "type": "tabs",
         "children": [
           {
-            "id": "331add17fea46ad2",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Daily/TODO.md",
-                "mode": "preview",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "TODO"
-            }
-          },
-          {
             "id": "75868b305c1d0881",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Galleria~.md",
+                "file": "Home/Home~.md",
                 "mode": "preview",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Galleria~"
+              "title": "Home~"
             }
           },
           {
@@ -48,23 +34,8 @@
               "icon": "lucide-file",
               "title": "随记"
             }
-          },
-          {
-            "id": "3cf2d4a5ded55608",
-            "type": "leaf",
-            "state": {
-              "type": "webviewer",
-              "state": {
-                "url": "https://translate.google.com/?sl=auto&tl=zh-CN&op=translate",
-                "title": "Google 翻译",
-                "mode": "webview"
-              },
-              "icon": "globe-2",
-              "title": "Google 翻译"
-            }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -138,7 +109,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Galleria~.md",
+                "file": "Home/Home~.md",
                 "collapseAll": true,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -148,7 +119,7 @@
                 "unlinkedCollapsed": true
               },
               "icon": "links-coming-in",
-              "title": "Backlinks for Galleria~"
+              "title": "Backlinks for Home~"
             }
           },
           {
@@ -191,7 +162,7 @@
                 "searchQuery": ""
               },
               "icon": "lucide-archive",
-              "title": "添加笔记属性"
+              "title": "All properties"
             }
           },
           {
@@ -200,13 +171,13 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Galleria~.md",
+                "file": "Home/Home~.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
               },
               "icon": "lucide-list",
-              "title": "Outline of Galleria~"
+              "title": "Outline of Home~"
             }
           },
           {
@@ -254,7 +225,7 @@
             }
           }
         ],
-        "currentTab": 2
+        "currentTab": 5
       },
       {
         "id": "a54a85b08312d4b1",
@@ -310,11 +281,12 @@
   "active": "75868b305c1d0881",
   "lastOpenFiles": [
     "Daily/随记.md",
-    "Daily/TODO.md",
     "Home/Home~.md",
-    "Galleria~.md",
-    "README.md",
+    "Daily/TODO.md",
     "Untitled.base",
+    "README.md",
+    "Galleria~.md",
+    "未命名.canvas",
     "TaskNotes/Views/calendar-default.base",
     "TaskNotes/Views/agenda-default.base",
     "TaskNotes/Views/kanban-default.base",
@@ -344,8 +316,6 @@
     "Movies/沃斯克列先斯基探案/teleplay.md",
     "Movies/呼喊与细语/movie.md",
     "Movies/平屋慢生活/teleplay.md",
-    "Movies/银河的一票/teleplay.md",
-    "未命名.canvas",
     "covers/Walden.jpg",
     "covers/Who Moved My Cheese.jpg",
     "covers/All Creatures Great and Small.jpg",
