@@ -22,16 +22,16 @@
             }
           },
           {
-            "id": "e69ff54177d9245a",
+            "id": "75868b305c1d0881",
             "type": "leaf",
             "state": {
               "type": "bases",
               "state": {
-                "file": "TaskNotes/Views/agenda-default.base",
-                "viewName": "Agenda"
+                "file": "TaskNotes/Views/calendar-default.base",
+                "viewName": "Calendar"
               },
               "icon": "tasknotes-simple",
-              "title": "agenda-default"
+              "title": "calendar-default"
             }
           },
           {
@@ -63,7 +63,7 @@
             }
           }
         ],
-        "currentTab": 2
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -137,7 +137,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Home/Home~.md",
+                "file": "TaskNotes/Views/calendar-default.base",
                 "collapseAll": true,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -147,7 +147,7 @@
                 "unlinkedCollapsed": true
               },
               "icon": "links-coming-in",
-              "title": "Backlinks for Home~"
+              "title": "Backlinks for calendar-default"
             }
           },
           {
@@ -199,13 +199,13 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Home/Home~.md",
+                "file": "TaskNotes/Views/calendar-default.base",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
               },
               "icon": "lucide-list",
-              "title": "Outline of Home~"
+              "title": "Outline of calendar-default"
             }
           },
           {
@@ -253,7 +253,7 @@
             }
           }
         ],
-        "currentTab": 5
+        "currentTab": 2
       },
       {
         "id": "a54a85b08312d4b1",
@@ -306,30 +306,30 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "ec3b3098bbe6cc03",
+  "active": "75868b305c1d0881",
   "lastOpenFiles": [
+    "TaskNotes/Views/agenda-default.base",
+    "TaskNotes/Views/calendar-default.base",
+    "Home/Home~.md",
+    "TaskNotes/Views/kanban-default.base",
+    "TaskNotes/Views/tasks-default.base",
+    "Daily/TODO.md",
     "Galleria~.md",
     "Movies/克拉克森的农场第五季/teleplay.md",
     "Movies/绝叫/book.md",
     "Movies/占星术杀人魔法/book.md",
     "Movies/阴兽/book.md",
-    "TaskNotes/Views/agenda-default.base",
-    "TaskNotes/Views/calendar-default.base",
     "Movies/克拉克森的农场第五季",
     "Movies/绝叫",
     "Movies/占星术杀人魔法",
     "Movies/阴兽",
-    "Home/Home~.md",
     "Movies/好孩子坏孩子/teleplay.md",
     "Movies/伴人而生/teleplay.md",
     "Movies/那你来做做看啊/teleplay.md",
     "Movies/迷宫馆事件/book.md",
     "Movies/我们家/teleplay.md",
-    "Daily/TODO.md",
-    "TaskNotes/Views/kanban-default.base",
     "Movies/迷宫馆事件",
     "Movies/那你来做做看啊",
-    "Movies/伴人而生",
     "Movies/在你被判死刑之前/teleplay.md",
     "Movies/D坂杀人案/book.md",
     "TaskNotes/Tasks/嘉乐道banana+.md",
