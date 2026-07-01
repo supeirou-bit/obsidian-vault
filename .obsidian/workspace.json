@@ -27,12 +27,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Home/Home~.md",
+                "file": "Galleria~.md",
                 "mode": "preview",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Home~"
+              "title": "Galleria~"
             }
           },
           {
@@ -42,7 +42,7 @@
               "type": "markdown",
               "state": {
                 "file": "Daily/随记.md",
-                "mode": "source",
+                "mode": "preview",
                 "source": false
               },
               "icon": "lucide-file",
@@ -55,16 +55,16 @@
             "state": {
               "type": "webviewer",
               "state": {
-                "url": "https://www.google.com.hk/search?q=clarkson%27s+farm&newwindow=1&sca_esv=8ca67e5d7398939f&udm=2&biw=1114&bih=796&ei=kzNDaqmcHNGNseMPxuOh2Q4&oq=clarson&gs_lp=Egtnd3Mtd2l6LWltZyIHY2xhcnNvbioCCAAyCRAAGIAEGAoYCzIJEAAYgAQYChgLMgkQABiABBgKGAsyCRAAGIAEGAoYCzIJEAAYgAQYChgLMgkQABiABBgKGAsyCRAAGIAEGAoYCzIJEAAYgAQYChgLMgUQABiABDIHEAAYgAQYCkiPP1DjBlisL3ACeACQAQCYAWmgAZ4GqgEDOC4xuAEByAEA-AEBmAIJoALYBagCAJgDAJIHATmgB4AVsgcBOLgH1QXCBwUwLjYuM8gHGoAIAQ&sclient=gws-wiz-img#sv=CAMSURoyKhBlLTloS0V1LVljaFRJUWhNMg45aEtFdS1ZY2hUSVFoTToOWlJQT29UdlFQUkNzY00gBCoXCgFzEhBlLTloS0V1LVljaFRJUWhNGAEwARgHILyj3bkLSggQARgBIAEoAQ",
-                "title": "clarkson's farm - Google 搜索",
+                "url": "https://translate.google.com/?sl=auto&tl=zh-CN&op=translate",
+                "title": "Google 翻译",
                 "mode": "webview"
               },
               "icon": "globe-2",
-              "title": "clarkson's farm - Google 搜索"
+              "title": "Google 翻译"
             }
           }
         ],
-        "currentTab": 3
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -138,6 +138,7 @@
             "state": {
               "type": "backlink",
               "state": {
+                "file": "Galleria~.md",
                 "collapseAll": true,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -147,7 +148,7 @@
                 "unlinkedCollapsed": true
               },
               "icon": "links-coming-in",
-              "title": "Backlinks"
+              "title": "Backlinks for Galleria~"
             }
           },
           {
@@ -199,12 +200,13 @@
             "state": {
               "type": "outline",
               "state": {
+                "file": "Galleria~.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
               },
               "icon": "lucide-list",
-              "title": "Outline"
+              "title": "Outline of Galleria~"
             }
           },
           {
@@ -305,10 +307,11 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "3cf2d4a5ded55608",
+  "active": "75868b305c1d0881",
   "lastOpenFiles": [
-    "Home/Home~.md",
     "Daily/随记.md",
+    "Daily/TODO.md",
+    "Home/Home~.md",
     "Galleria~.md",
     "README.md",
     "Untitled.base",
@@ -316,7 +319,6 @@
     "TaskNotes/Views/agenda-default.base",
     "TaskNotes/Views/kanban-default.base",
     "TaskNotes/Views/tasks-default.base",
-    "Daily/TODO.md",
     "Movies/克拉克森的农场第五季/teleplay.md",
     "Movies/绝叫/book.md",
     "Movies/占星术杀人魔法/book.md",
