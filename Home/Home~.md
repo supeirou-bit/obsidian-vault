@@ -16,7 +16,7 @@ if (!document.getElementById(styleId)) {
       grid-template-columns: 38% 1fr;
       gap: 16px;
       margin: 12px 0 20px;
-      align-items: start;
+      align-items: stretch;
     }
     .home-col {
       display: flex;
@@ -221,6 +221,7 @@ motto.innerHTML = `Just Do It.<span>每一天都算数</span>`;
 
 // ── 左栏 2：Todo ──
 const todoPanel = leftCol.createDiv("home-panel");
+todoPanel.style.cssText = "flex: 1; overflow: hidden; display: flex; flex-direction: column;";
 
 const now = dv.date("today");
 const tomorrow = now.plus({days: 1});
@@ -232,7 +233,7 @@ const monthTasks = allTasks.where(t => t.due && dv.date(t.due) >= tomorrow && dv
 function renderTodoSection(title, tasks, parent) {
   const h = parent.createDiv("home-tasks-section-title");
   h.innerText = title;
-  const arr = Array.from(tasks);
+  const arr = Array.from(tasks).slice(0, 3);
   if (arr.length === 0) {
     parent.createDiv("home-tasks-empty").innerText = "0 tasks";
     return;
