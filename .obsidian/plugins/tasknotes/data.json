@@ -526,5 +526,6 @@
       "attempts": 0,
       "lastError": "Google Calendar sync is not ready"
     }
-  ]
+  ],
+  "lastNotifiedReleaseVersion": "4.11.1"
 }
