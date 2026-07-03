@@ -13,12 +13,26 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Galleria~.md",
+                "file": "Home/Home~.md",
                 "mode": "preview",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Galleria~"
+              "title": "Home~"
+            }
+          },
+          {
+            "id": "b8abb44255ca26c4",
+            "type": "leaf",
+            "state": {
+              "type": "webviewer",
+              "state": {
+                "url": "https://www.google.com/search?q=Le%20Deuxi%C3%A8me%20Sexe#sv=CAMSaxoyKhBlLW9TVm9lOEhnVi1GZVhNMg5vU1ZvZThIZ1YtRmVYTToONEtQZHRPZXRldnVoUU0gBCoxChtfSXhOSGFxLWNMdnZCdnIwUDk3cWh3QTRfNjESEGUtb1NWb2U4SGdWLUZlWE0YADABGAcgs7XfiQVKCBABGAEgASgB",
+                "title": "Le Deuxième Sexe - Google 搜索",
+                "mode": "webview"
+              },
+              "icon": "globe-2",
+              "title": "Le Deuxième Sexe - Google 搜索"
             }
           }
         ]
@@ -266,18 +280,20 @@
   },
   "active": "e7a7b303c61786dc",
   "lastOpenFiles": [
-    "Movies/迷宫馆事件/book.md",
-    "Galleria~.md",
+    "Daily/TODO.md",
     "Home/Home~.md",
+    "Galleria~.md",
+    "Movies/第二性/book.md",
+    "Movies/第二性",
+    "Movies/绝叫/book.md",
+    "Movies/迷宫馆事件/book.md",
     "Movies/惡之教典(上)/book.md",
     "Movies/杀戮之病/book.md",
     "TaskNotes/Views/kanban-default.base",
     "Movies/惡之教典(上)",
     "Movies/杀戮之病",
     "TaskNotes/Views/calendar-default.base",
-    "Daily/TODO.md",
     "Daily/随记.md",
-    "Movies/绝叫/book.md",
     "Untitled.base",
     "README.md",
     "未命名.canvas",
@@ -288,7 +304,6 @@
     "Movies/阴兽/book.md",
     "Movies/克拉克森的农场第五季",
     "Movies/绝叫",
-    "Movies/占星术杀人魔法",
     "Movies/好孩子坏孩子/teleplay.md",
     "Movies/伴人而生/teleplay.md",
     "Movies/那你来做做看啊/teleplay.md",

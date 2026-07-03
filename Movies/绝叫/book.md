@@ -10,7 +10,8 @@ isbn: "9787559641182"
 score: "8.9"
 douban_url: https://book.douban.com/subject/35031587/
 weread_url:
-status: 想读
+status:
+  - 在读
 rating:
 summary:
 genre: ""
