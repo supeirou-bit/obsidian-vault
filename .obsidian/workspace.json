@@ -13,26 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Home/Home~.md",
+                "file": "Daily/随记.md",
                 "mode": "preview",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Home~"
-            }
-          },
-          {
-            "id": "b8abb44255ca26c4",
-            "type": "leaf",
-            "state": {
-              "type": "webviewer",
-              "state": {
-                "url": "https://www.google.com/search?q=Le%20Deuxi%C3%A8me%20Sexe#sv=CAMSaxoyKhBlLW9TVm9lOEhnVi1GZVhNMg5vU1ZvZThIZ1YtRmVYTToONEtQZHRPZXRldnVoUU0gBCoxChtfSXhOSGFxLWNMdnZCdnIwUDk3cWh3QTRfNjESEGUtb1NWb2U4SGdWLUZlWE0YADABGAcgs7XfiQVKCBABGAEgASgB",
-                "title": "Le Deuxième Sexe - Google 搜索",
-                "mode": "webview"
-              },
-              "icon": "globe-2",
-              "title": "Le Deuxième Sexe - Google 搜索"
+              "title": "随记"
             }
           }
         ]
@@ -280,15 +266,17 @@
   },
   "active": "e7a7b303c61786dc",
   "lastOpenFiles": [
-    "Daily/TODO.md",
-    "Home/Home~.md",
     "Galleria~.md",
+    "Movies/杀戮之病/book.md",
+    "Movies/弥留之国的爱丽丝第二季/teleplay.md",
+    "Movies/弥留之国的爱丽丝第二季",
+    "Home/Home~.md",
+    "Daily/TODO.md",
     "Movies/第二性/book.md",
     "Movies/第二性",
     "Movies/绝叫/book.md",
     "Movies/迷宫馆事件/book.md",
     "Movies/惡之教典(上)/book.md",
-    "Movies/杀戮之病/book.md",
     "TaskNotes/Views/kanban-default.base",
     "Movies/惡之教典(上)",
     "Movies/杀戮之病",
@@ -303,7 +291,6 @@
     "Movies/占星术杀人魔法/book.md",
     "Movies/阴兽/book.md",
     "Movies/克拉克森的农场第五季",
-    "Movies/绝叫",
     "Movies/好孩子坏孩子/teleplay.md",
     "Movies/伴人而生/teleplay.md",
     "Movies/那你来做做看啊/teleplay.md",
@@ -316,7 +303,6 @@
     "TaskNotes/Tasks/duolingo 19pm -21pm.md",
     "Movies/博尼法斯修女探案集第一季/teleplay.md",
     "Movies/布雷德利夫人探案/teleplay.md",
-    "Movies/沃斯克列先斯基探案/teleplay.md",
     "covers/Walden.jpg",
     "covers/Who Moved My Cheese.jpg",
     "covers/All Creatures Great and Small.jpg",
