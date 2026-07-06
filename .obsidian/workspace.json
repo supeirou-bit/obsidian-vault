@@ -48,8 +48,7 @@
               "title": "calendar-default"
             }
           }
-        ],
-        "currentTab": 2
+        ]
       }
     ],
     "direction": "vertical"
@@ -292,11 +291,12 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "208296b7faf0a05c",
+  "active": "e7a7b303c61786dc",
   "lastOpenFiles": [
+    "TaskNotes/Views/calendar-default.base",
+    "TaskNotes/Tasks/duolingo.md",
     "TaskNotes/Tasks/攀岩.md",
     "2026-07-04.md",
-    "TaskNotes/Views/calendar-default.base",
     "Home/Home~.md",
     "Galleria~.md",
     "Daily/TODO.md",
@@ -329,8 +329,6 @@
     "Movies/那你来做做看啊/teleplay.md",
     "Movies/我们家/teleplay.md",
     "Movies/在你被判死刑之前/teleplay.md",
-    "Movies/D坂杀人案/book.md",
-    "TaskNotes/Tasks/嘉乐道banana+.md",
     "covers/Walden.jpg",
     "covers/Who Moved My Cheese.jpg",
     "covers/All Creatures Great and Small.jpg",
