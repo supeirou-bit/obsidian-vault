@@ -543,6 +543,24 @@
       "requestedAt": 1783395862218,
       "attempts": 0,
       "lastError": "Google Calendar sync is not ready"
+    },
+    {
+      "taskPath": "TaskNotes/Tasks/健身房-2.md",
+      "requestedAt": 1783477249609,
+      "attempts": 0,
+      "lastError": "Google Calendar sync is not ready"
+    },
+    {
+      "taskPath": "TaskNotes/Tasks/健身房-3.md",
+      "requestedAt": 1783477268878,
+      "attempts": 0,
+      "lastError": "Google Calendar sync is not ready"
+    },
+    {
+      "taskPath": "TaskNotes/Tasks/南山大道出入境.md",
+      "requestedAt": 1783477307346,
+      "attempts": 0,
+      "lastError": "Google Calendar sync is not ready"
     }
   ],
   "lastNotifiedReleaseVersion": "4.11.1"
