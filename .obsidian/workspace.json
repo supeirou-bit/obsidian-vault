@@ -49,7 +49,7 @@
             }
           }
         ],
-        "currentTab": 2
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -292,11 +292,11 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "208296b7faf0a05c",
+  "active": "6e178033b1c9b1c6",
   "lastOpenFiles": [
+    "TaskNotes/Views/calendar-default.base",
     "Home/Home~.md",
     "Galleria~.md",
-    "TaskNotes/Views/calendar-default.base",
     "Movies/鬼入侵/teleplay.md",
     "Movies/鬼庄园/teleplay.md",
     "Movies/午夜弥撒/teleplay.md",
