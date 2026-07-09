@@ -27,12 +27,12 @@
             "state": {
               "type": "webviewer",
               "state": {
-                "url": "https://www.apple.com/tv-pr/news/2026/06/apples-global-hit-and-broadly-acclaimed-genre-bending-series-widows-bay-lands-season-two-renewal/",
-                "title": "Apple’s global hit series “Widow’s Bay” lands season two renewal - Apple TV Press",
+                "url": "https://www.google.com.hk/search?q=%E3%81%AF%E3%81%BE%E3%81%AA%E3%81%8B%E3%81%82%E3%81%8D&newwindow=1&sca_esv=aa6571dcf4a14cb4&ei=TgBPaoXkB6664-EPuIPZ6Qw&biw=1114&bih=796&ved=0ahUKEwiFw6Czv8SVAxUu3TgGHbhBNs0Q4dUDCBA&uact=5&oq=%E3%81%AF%E3%81%BE%E3%81%AA%E3%81%8B%E3%81%82%E3%81%8D&gs_lp=Egxnd3Mtd2l6LXNlcnAiEuOBr-OBvuOBquOBi-OBguOBjTIGEAAYBBgeMgYQABgEGB4yBBAAGB4yBBAAGB4yBBAAGB4yBBAAGB4yBBAAGB4yBBAAGB4yBhAAGAQYHjIGEAAYBBgeSOw3UPcIWMUkcAN4AZABAJgBd6ABwQiqAQM2LjW4AQPIAQD4AQGYAg2gArAIwgIKEAAYRxjWBBiwA8ICBRAAGIAEwgILEC4YgAQYxwEY0QPCAg0QLhiABBgNGMcBGNEDwgIHEAAYgAQYDcICDRAuGA0YxwEY0QMYgASYAwCIBgGQBgqSBwM2LjegB7EtsgcDMy43uAecCMIHCDAuMS4xMS4xyAc-gAgB&sclient=gws-wiz-serp",
+                "title": "はまなかあき - Google 搜索",
                 "mode": "webview"
               },
               "icon": "globe-2",
-              "title": "Apple’s global hit series “Widow’s Bay” lands season two renewal - Apple TV Press"
+              "title": "はまなかあき - Google 搜索"
             }
           },
           {
@@ -49,7 +49,7 @@
             }
           }
         ],
-        "currentTab": 1
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -292,8 +292,10 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "6e178033b1c9b1c6",
+  "active": "208296b7faf0a05c",
   "lastOpenFiles": [
+    "TaskNotes/Tasks/攀岩吗.md",
+    "TaskNotes/Tasks/南山出入境南山大道-拿护照.md",
     "TaskNotes/Views/calendar-default.base",
     "Home/Home~.md",
     "Galleria~.md",
@@ -328,7 +330,6 @@
     "Movies/第二性",
     "Movies/绝叫/book.md",
     "Movies/迷宫馆事件/book.md",
-    "Movies/惡之教典(上)/book.md",
     "未命名.canvas",
     "covers/Walden.jpg",
     "covers/Who Moved My Cheese.jpg",

@@ -561,6 +561,18 @@
       "requestedAt": 1783477307346,
       "attempts": 0,
       "lastError": "Google Calendar sync is not ready"
+    },
+    {
+      "taskPath": "TaskNotes/Tasks/南山出入境南山大道-拿护照.md",
+      "requestedAt": 1783568723574,
+      "attempts": 0,
+      "lastError": "Google Calendar sync is not ready"
+    },
+    {
+      "taskPath": "TaskNotes/Tasks/攀岩吗.md",
+      "requestedAt": 1783568758788,
+      "attempts": 0,
+      "lastError": "Google Calendar sync is not ready"
     }
   ],
   "lastNotifiedReleaseVersion": "4.11.1"
