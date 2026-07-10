@@ -573,6 +573,18 @@
       "requestedAt": 1783568758788,
       "attempts": 0,
       "lastError": "Google Calendar sync is not ready"
+    },
+    {
+      "taskPath": "TaskNotes/Tasks/健身房-4.md",
+      "requestedAt": 1783678034923,
+      "attempts": 0,
+      "lastError": "Google Calendar sync is not ready"
+    },
+    {
+      "taskPath": "TaskNotes/Tasks/duolingo-4.md",
+      "requestedAt": 1783678052384,
+      "attempts": 0,
+      "lastError": "Google Calendar sync is not ready"
     }
   ],
   "lastNotifiedReleaseVersion": "4.11.1",
