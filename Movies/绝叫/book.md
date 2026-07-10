@@ -15,14 +15,14 @@ status:
 rating:
 summary:
 genre: ""
-cover: https://upload.wikimedia.org/wikipedia/zh/5/53/2017zekkyo.jpg
+cover: https://shoplineimg.com/64d0d2a255b63e0022d2c5ea/69f85978b1d2c7cdea6e8ec9/800x.webp?source_format=png
 finish_date:
 tags:
   - 书籍
 ---
 
 ## 💡 一句话总结
-
+给我看绝叫了...
 
 ## 📝 读书笔记
 
