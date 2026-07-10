@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Movies/大理石厅谋杀案/teleplay.md",
+                "file": "Home/Home~.md",
                 "mode": "preview",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "teleplay"
+              "title": "Home~"
             }
           },
           {
@@ -290,9 +290,9 @@
   },
   "active": "e7a7b303c61786dc",
   "lastOpenFiles": [
-    "Movies/大理石厅谋杀案/teleplay.md",
-    "Home/Home~.md",
     "Galleria~.md",
+    "Home/Home~.md",
+    "Movies/大理石厅谋杀案/teleplay.md",
     "Movies/大理石厅谋杀案",
     "TaskNotes/Views/calendar-default.base",
     "Movies/绝叫/book.md",
