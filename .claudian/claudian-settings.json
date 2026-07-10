@@ -48,7 +48,8 @@
       "environmentHash": "",
       "installationMethodsByHost": {
         "device:2eb37e4e-c87f-4eaa-b830-96ba0aeba61c": "native-windows",
-        "device:226ef5d5-3cfa-4a05-affe-cdc9a0b6dd0d": "native-windows"
+        "device:226ef5d5-3cfa-4a05-affe-cdc9a0b6dd0d": "native-windows",
+        "device:db136e1c-967f-4832-871b-65dc8507628b": "native-windows"
       },
       "wslDistroOverridesByHost": {}
     },
@@ -94,6 +95,7 @@
   "tabBarPosition": "input",
   "enableAutoScroll": true,
   "deferMathRenderingDuringStreaming": true,
+  "expandFileEditsByDefault": false,
   "chatViewPlacement": "main-tab",
   "hiddenProviderCommands": {}
 }

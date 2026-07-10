@@ -488,7 +488,7 @@
     "defaultReminderMinutes": null
   },
   "enableDebugLogging": false,
-  "lastSeenVersion": "4.11.0",
+  "lastSeenVersion": "4.11.1",
   "googleCalendarSyncQueue": [
     {
       "taskPath": "Daily/修复.md",
@@ -575,5 +575,10 @@
       "lastError": "Google Calendar sync is not ready"
     }
   ],
-  "lastNotifiedReleaseVersion": "4.11.1"
+  "lastNotifiedReleaseVersion": "4.11.1",
+  "pomodoroState": {
+    "isRunning": false,
+    "timeRemaining": 1500
+  },
+  "lastPomodoroDate": "2026-07-09"
 }
