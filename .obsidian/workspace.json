@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Galleria~.md",
+                "file": "Home/Home~.md",
                 "mode": "preview",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Galleria~"
+              "title": "Home~"
             }
           },
           {
@@ -39,17 +39,17 @@
             "id": "72540345a4549ed2",
             "type": "leaf",
             "state": {
-              "type": "bases",
+              "type": "markdown",
               "state": {
-                "file": "TaskNotes/Views/calendar-default.base",
-                "viewName": "Calendar"
+                "file": "Home/Home~.md",
+                "mode": "preview",
+                "source": false
               },
-              "icon": "tasknotes-simple",
-              "title": "calendar-default"
+              "icon": "lucide-file",
+              "title": "Home~"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -302,16 +302,19 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "41719e095e62b0ce",
+  "active": "e7a7b303c61786dc",
   "lastOpenFiles": [
+    "Daily/TODO.md",
+    "Home/Home~.md",
+    "Galleria~.md",
+    "Movies/绝叫/book.md",
     "TaskNotes/Views/calendar-default.base",
+    "TaskNotes/Tasks/duolingo-5.md",
+    "TaskNotes/Tasks/健身房-5.md",
     "TaskNotes/Tasks/duolingo-4.md",
     "TaskNotes/Tasks/健身房-4.md",
-    "Galleria~.md",
     "Movies/人类灭绝/book.md",
     "Movies/人类灭绝",
-    "Home/Home~.md",
-    "Movies/绝叫/book.md",
     "Movies/大理石厅谋杀案/teleplay.md",
     "Movies/大理石厅谋杀案",
     "TaskNotes/Tasks/攀岩吗.md",
@@ -328,16 +331,13 @@
     "TaskNotes/Tasks/南山大道出入境.md",
     "TaskNotes/Tasks/健身房-3.md",
     "TaskNotes/Tasks/健身房-2.md",
-    "Daily/TODO.md",
     "TaskNotes/Tasks/duolingo-3.md",
     "TaskNotes/Tasks/攀岩.md",
     "Movies/寡妇湾第一季/teleplay.md",
     "Movies/寡妇湾第一季",
     "Movies/谁的尸体/book.md",
-    "Movies/三口棺材/book.md",
     "Movies/谁的尸体",
     "Movies/三口棺材",
-    "README.md",
     "TaskNotes/Views/mini-calendar-default.base",
     "未命名.canvas",
     "covers/Walden.jpg",
