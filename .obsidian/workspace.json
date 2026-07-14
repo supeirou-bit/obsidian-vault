@@ -27,12 +27,12 @@
             "state": {
               "type": "webviewer",
               "state": {
-                "url": "https://www.google.com.hk/search?sca_esv=408a1f4615fc204a&q=%E3%82%B8%E3%82%A7%E3%83%8E%E3%82%B5%E3%82%A4%E3%83%89+%E9%AB%98%E9%87%8E+%E5%92%8C+%E6%98%8E&sa=X&ved=2ahUKEwj47sev7ceVAxWk4DgGHTbhCSwQ1QJ6BAg2EAE&biw=1119&bih=799&dpr=1.14#sv=CAMSOBoyKhBlLWpqMWlxT18zT01vNnFNMg5qajFpcU9fM09NbzZxTToOeWNrVm1lT25nSmktYk0gBDgAGAcg04S98Q46AEoIEAEYASABKAE",
-                "title": "ジェノサイド 高野 和 明 - Google 搜索",
+                "url": "https://www.rottentomatoes.com/tv/widows_bay",
+                "title": "Widow's Bay | Rotten Tomatoes",
                 "mode": "webview"
               },
               "icon": "globe-2",
-              "title": "ジェノサイド 高野 和 明 - Google 搜索"
+              "title": "Widow's Bay | Rotten Tomatoes"
             }
           },
           {
@@ -42,14 +42,15 @@
               "type": "markdown",
               "state": {
                 "file": "Home/Home~.md",
-                "mode": "preview",
-                "source": false
+                "mode": "source",
+                "source": true
               },
               "icon": "lucide-file",
               "title": "Home~"
             }
           }
-        ]
+        ],
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -270,7 +271,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 286.5
+    "width": 275.5
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -302,12 +303,16 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "e7a7b303c61786dc",
+  "active": "72540345a4549ed2",
   "lastOpenFiles": [
-    "Movies/人类灭绝/book.md",
     "Galleria~.md",
-    "Home/Home~.md",
     "Movies/寡妇湾第一季/teleplay.md",
+    "Movies/盐沼之下/teleplay.md",
+    "covers/寡妇湾.png",
+    "Attchments/italy.jpg",
+    "Movies/潜伏/teleplay.md",
+    "Movies/人类灭绝/book.md",
+    "Home/Home~.md",
     "Daily/TODO.md",
     "Movies/绝叫/book.md",
     "TaskNotes/Views/calendar-default.base",
@@ -335,7 +340,6 @@
     "TaskNotes/Tasks/duolingo-3.md",
     "TaskNotes/Tasks/攀岩.md",
     "Movies/寡妇湾第一季",
-    "Movies/谁的尸体/book.md",
     "Movies/谁的尸体",
     "Movies/三口棺材",
     "TaskNotes/Views/mini-calendar-default.base",
@@ -347,8 +351,6 @@
     "covers/怪屋2.jpg",
     "Attchments/Toscana.jpg",
     "covers/触不可及.jpg",
-    "covers/miu404.jpg",
-    "covers/奇巧计程车.jpg",
-    "covers/Olive_Kitteridge_poster.jpg"
+    "covers/miu404.jpg"
   ]
 }

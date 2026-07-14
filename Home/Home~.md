@@ -1,5 +1,5 @@
 ---
-banner: "![[Toscana.jpg]]"
+banner: "![[italy.jpg]]"
 banner_y: 0.468
 cssclasses:
   - homepage
