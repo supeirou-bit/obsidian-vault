@@ -10,7 +10,8 @@ isbn: "9787547744048"
 score: "8.1"
 douban_url: https://book.douban.com/subject/36136689/
 weread_url:
-status: 想读
+status:
+  - 在看
 rating:
 summary:
 genre: ""

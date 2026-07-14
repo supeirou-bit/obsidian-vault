@@ -12,7 +12,7 @@ episodes:
 platform:
 status:
   - 看过
-rating:
+rating: "8.8"
 summary:
 cover: https://www.apple.com/tv-pr/articles/2026/06/apples-global-hit-and-broadly-acclaimed-genre-bending-series-widows-bay-lands-season-two-renewal/images/big-image/big-image-01/061126_Apples_genre_bending_series_Widows_Bay_lands_season_two_renewal_Big_Image_01_big_image_post.jpg.large_2x.jpg
 douban_url: https://movie.douban.com/subject/37032135/
