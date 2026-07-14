@@ -48,8 +48,7 @@
               "title": "calendar-default"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -302,11 +301,14 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "41719e095e62b0ce",
+  "active": "e7a7b303c61786dc",
   "lastOpenFiles": [
-    "Home/Home~.md",
     "TaskNotes/Views/calendar-default.base",
+    "covers/The Fall of the House of Usher.jpg",
     "Galleria~.md",
+    "Movies/厄舍府的崩塌/teleplay.md",
+    "Movies/厄舍府的崩塌",
+    "Home/Home~.md",
     "Attchments/camping.jpg",
     "Attchments/camping3.jpg",
     "Attchments/camping2.jpg",
@@ -316,7 +318,6 @@
     "Attchments/油画.jpg",
     "Attchments/italy.jpg",
     "Attchments/Toscana.jpg",
-    "Attchments/yellow stone.jpg",
     "Movies/寡妇湾第一季/teleplay.md",
     "Movies/盐沼之下/teleplay.md",
     "Movies/潜伏/teleplay.md",
@@ -344,11 +345,9 @@
     "TaskNotes/Tasks/南山大道出入境.md",
     "TaskNotes/Tasks/健身房-3.md",
     "TaskNotes/Tasks/健身房-2.md",
-    "TaskNotes/Tasks/duolingo-3.md",
     "Movies/寡妇湾第一季",
     "Movies/谁的尸体",
     "Movies/三口棺材",
-    "TaskNotes/Views/mini-calendar-default.base",
     "未命名.canvas"
   ]
 }
