@@ -34,21 +34,8 @@
               "icon": "globe-2",
               "title": "Widow's Bay | Rotten Tomatoes"
             }
-          },
-          {
-            "id": "72540345a4549ed2",
-            "type": "leaf",
-            "state": {
-              "type": "image",
-              "state": {
-                "file": "Attchments/camping.jpg"
-              },
-              "icon": "lucide-image",
-              "title": "camping"
-            }
           }
-        ],
-        "currentTab": 2
+        ]
       }
     ],
     "direction": "vertical"
@@ -301,12 +288,12 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "7f15a52471023354",
+  "active": "e7a7b303c61786dc",
   "lastOpenFiles": [
+    "Attchments/camping.jpg",
     "Attchments/camping3.jpg",
     "Attchments/camping2.jpg",
     "Attchments/Yosemite.jpg",
-    "Attchments/camping.jpg",
     "Attchments/zion.jpg",
     "Attchments/yellow stione.jpg",
     "Attchments/油画.jpg",
