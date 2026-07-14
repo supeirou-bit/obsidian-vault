@@ -1,6 +1,6 @@
 ---
 banner: "![[italy.jpg]]"
-banner_y: 0.468
+banner_y: 0.416
 cssclasses:
   - homepage
 ---

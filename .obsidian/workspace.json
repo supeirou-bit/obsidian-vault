@@ -39,14 +39,12 @@
             "id": "72540345a4549ed2",
             "type": "leaf",
             "state": {
-              "type": "markdown",
+              "type": "image",
               "state": {
-                "file": "Home/Home~.md",
-                "mode": "source",
-                "source": true
+                "file": "Attchments/doctor-tinieblas-GX8Dz8ppj-U-unsplash.jpg"
               },
-              "icon": "lucide-file",
-              "title": "Home~"
+              "icon": "lucide-image",
+              "title": "doctor-tinieblas-GX8Dz8ppj-U-unsplash"
             }
           }
         ],
@@ -305,14 +303,19 @@
   },
   "active": "72540345a4549ed2",
   "lastOpenFiles": [
+    "Attchments/油画.jpg",
+    "Attchments/doctor-tinieblas-GX8Dz8ppj-U-unsplash.jpg",
+    "Attchments/italy.jpg",
+    "Attchments/Toscana.jpg",
+    "Attchments/yellow stone.jpg",
+    "Attchments/Yosemite.jpg",
+    "Home/Home~.md",
     "Galleria~.md",
     "Movies/寡妇湾第一季/teleplay.md",
     "Movies/盐沼之下/teleplay.md",
     "covers/寡妇湾.png",
-    "Attchments/italy.jpg",
     "Movies/潜伏/teleplay.md",
     "Movies/人类灭绝/book.md",
-    "Home/Home~.md",
     "Daily/TODO.md",
     "Movies/绝叫/book.md",
     "TaskNotes/Views/calendar-default.base",
@@ -338,7 +341,6 @@
     "TaskNotes/Tasks/健身房-3.md",
     "TaskNotes/Tasks/健身房-2.md",
     "TaskNotes/Tasks/duolingo-3.md",
-    "TaskNotes/Tasks/攀岩.md",
     "Movies/寡妇湾第一季",
     "Movies/谁的尸体",
     "Movies/三口棺材",
@@ -347,10 +349,6 @@
     "covers/Walden.jpg",
     "covers/Who Moved My Cheese.jpg",
     "covers/All Creatures Great and Small.jpg",
-    "covers/Normal People.jpg",
-    "covers/怪屋2.jpg",
-    "Attchments/Toscana.jpg",
-    "covers/触不可及.jpg",
-    "covers/miu404.jpg"
+    "covers/Normal People.jpg"
   ]
 }
