@@ -41,10 +41,10 @@
             "state": {
               "type": "image",
               "state": {
-                "file": "Attchments/doctor-tinieblas-GX8Dz8ppj-U-unsplash.jpg"
+                "file": "Attchments/camping.jpg"
               },
               "icon": "lucide-image",
-              "title": "doctor-tinieblas-GX8Dz8ppj-U-unsplash"
+              "title": "camping"
             }
           }
         ],
@@ -301,14 +301,18 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "72540345a4549ed2",
+  "active": "7f15a52471023354",
   "lastOpenFiles": [
+    "Attchments/camping3.jpg",
+    "Attchments/camping2.jpg",
+    "Attchments/Yosemite.jpg",
+    "Attchments/camping.jpg",
+    "Attchments/zion.jpg",
+    "Attchments/yellow stione.jpg",
     "Attchments/油画.jpg",
-    "Attchments/doctor-tinieblas-GX8Dz8ppj-U-unsplash.jpg",
     "Attchments/italy.jpg",
     "Attchments/Toscana.jpg",
     "Attchments/yellow stone.jpg",
-    "Attchments/Yosemite.jpg",
     "Home/Home~.md",
     "Galleria~.md",
     "Movies/寡妇湾第一季/teleplay.md",
@@ -345,10 +349,6 @@
     "Movies/谁的尸体",
     "Movies/三口棺材",
     "TaskNotes/Views/mini-calendar-default.base",
-    "未命名.canvas",
-    "covers/Walden.jpg",
-    "covers/Who Moved My Cheese.jpg",
-    "covers/All Creatures Great and Small.jpg",
-    "covers/Normal People.jpg"
+    "未命名.canvas"
   ]
 }
