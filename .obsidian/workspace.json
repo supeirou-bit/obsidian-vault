@@ -25,17 +25,31 @@
             "id": "41719e095e62b0ce",
             "type": "leaf",
             "state": {
-              "type": "webviewer",
+              "type": "markdown",
               "state": {
-                "url": "https://www.rottentomatoes.com/tv/widows_bay",
-                "title": "Widow's Bay | Rotten Tomatoes",
-                "mode": "webview"
+                "file": "Galleria~.md",
+                "mode": "preview",
+                "source": false
               },
-              "icon": "globe-2",
-              "title": "Widow's Bay | Rotten Tomatoes"
+              "icon": "lucide-file",
+              "title": "Galleria~"
+            }
+          },
+          {
+            "id": "39245d1b8514a868",
+            "type": "leaf",
+            "state": {
+              "type": "bases",
+              "state": {
+                "file": "TaskNotes/Views/calendar-default.base",
+                "viewName": "Calendar"
+              },
+              "icon": "tasknotes-simple",
+              "title": "calendar-default"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -288,8 +302,11 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "e7a7b303c61786dc",
+  "active": "41719e095e62b0ce",
   "lastOpenFiles": [
+    "Home/Home~.md",
+    "TaskNotes/Views/calendar-default.base",
+    "Galleria~.md",
     "Attchments/camping.jpg",
     "Attchments/camping3.jpg",
     "Attchments/camping2.jpg",
@@ -300,16 +317,12 @@
     "Attchments/italy.jpg",
     "Attchments/Toscana.jpg",
     "Attchments/yellow stone.jpg",
-    "Home/Home~.md",
-    "Galleria~.md",
     "Movies/寡妇湾第一季/teleplay.md",
     "Movies/盐沼之下/teleplay.md",
-    "covers/寡妇湾.png",
     "Movies/潜伏/teleplay.md",
     "Movies/人类灭绝/book.md",
     "Daily/TODO.md",
     "Movies/绝叫/book.md",
-    "TaskNotes/Views/calendar-default.base",
     "TaskNotes/Tasks/duolingo-5.md",
     "TaskNotes/Tasks/健身房-5.md",
     "TaskNotes/Tasks/duolingo-4.md",
