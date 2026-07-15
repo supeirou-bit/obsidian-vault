@@ -27,12 +27,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Galleria~.md",
+                "file": "Home/Home~.md",
                 "mode": "preview",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Galleria~"
+              "title": "Home~"
             }
           },
           {
@@ -47,8 +47,23 @@
               "icon": "tasknotes-simple",
               "title": "calendar-default"
             }
+          },
+          {
+            "id": "14a3405552df5657",
+            "type": "leaf",
+            "state": {
+              "type": "webviewer",
+              "state": {
+                "url": "https://www.google.com.hk/search?q=%E6%9C%89%E6%A0%96%E5%B7%9D%E6%9C%89%E6%A0%96",
+                "title": "有栖川有栖 - Google 搜索",
+                "mode": "webview"
+              },
+              "icon": "globe-2",
+              "title": "有栖川有栖 - Google 搜索"
+            }
           }
-        ]
+        ],
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -301,14 +316,16 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "e7a7b303c61786dc",
+  "active": "39245d1b8514a868",
   "lastOpenFiles": [
+    "TaskNotes/Tasks/健身房-6.md",
+    "Galleria~.md",
+    "Home/Home~.md",
+    "Daily/TODO.md",
     "TaskNotes/Views/calendar-default.base",
     "covers/The Fall of the House of Usher.jpg",
-    "Galleria~.md",
     "Movies/厄舍府的崩塌/teleplay.md",
     "Movies/厄舍府的崩塌",
-    "Home/Home~.md",
     "Attchments/camping.jpg",
     "Attchments/camping3.jpg",
     "Attchments/camping2.jpg",
@@ -322,7 +339,6 @@
     "Movies/盐沼之下/teleplay.md",
     "Movies/潜伏/teleplay.md",
     "Movies/人类灭绝/book.md",
-    "Daily/TODO.md",
     "Movies/绝叫/book.md",
     "TaskNotes/Tasks/duolingo-5.md",
     "TaskNotes/Tasks/健身房-5.md",
