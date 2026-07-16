@@ -11,14 +11,12 @@
             "id": "e7a7b303c61786dc",
             "type": "leaf",
             "state": {
-              "type": "markdown",
+              "type": "image",
               "state": {
-                "file": "Galleria~.md",
-                "mode": "preview",
-                "source": false
+                "file": "Attchments/camping3.jpg"
               },
-              "icon": "lucide-file",
-              "title": "Galleria~"
+              "icon": "lucide-image",
+              "title": "camping3"
             }
           },
           {
@@ -315,11 +313,14 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "e7a7b303c61786dc",
+  "active": "7f15a52471023354",
   "lastOpenFiles": [
+    "Attchments/camping4.jpg",
+    "Attchments/camping2.jpg",
+    "Attchments/camping.jpg",
+    "Galleria~.md",
     "TaskNotes/Views/calendar-default.base",
     "Home/Home~.md",
-    "Galleria~.md",
     "Movies/冰血暴第一季/teleplay.md",
     "Movies/冰血暴第一季",
     "简历/peirou260707EN 1.docx",
@@ -333,9 +334,7 @@
     "covers/The Fall of the House of Usher.jpg",
     "Movies/厄舍府的崩塌/teleplay.md",
     "Movies/厄舍府的崩塌",
-    "Attchments/camping.jpg",
     "Attchments/camping3.jpg",
-    "Attchments/camping2.jpg",
     "Attchments/Yosemite.jpg",
     "Attchments/zion.jpg",
     "Attchments/yellow stione.jpg",
