@@ -54,12 +54,12 @@
             "state": {
               "type": "webviewer",
               "state": {
-                "url": "https://www.google.com.hk/search?q=%E6%9C%89%E6%A0%96%E5%B7%9D%E6%9C%89%E6%A0%96",
-                "title": "有栖川有栖 - Google 搜索",
+                "url": "https://zh.wikipedia.org/wiki/%E5%86%B0%E8%A1%80%E6%9A%B4_(%E7%AC%AC%E4%B8%80%E5%AD%A3)",
+                "title": "冰血暴 (第一季) - 维基百科，自由的百科全书",
                 "mode": "webview"
               },
               "icon": "globe-2",
-              "title": "有栖川有栖 - Google 搜索"
+              "title": "冰血暴 (第一季) - 维基百科，自由的百科全书"
             }
           }
         ]
@@ -318,6 +318,10 @@
   "active": "e7a7b303c61786dc",
   "lastOpenFiles": [
     "TaskNotes/Views/calendar-default.base",
+    "Home/Home~.md",
+    "Galleria~.md",
+    "Movies/冰血暴第一季/teleplay.md",
+    "Movies/冰血暴第一季",
     "简历/peirou260707EN 1.docx",
     "简历/未命名",
     "简历/peirou260707EN.docx",
@@ -325,8 +329,6 @@
     "简历",
     "peirou260707EN.docx",
     "TaskNotes/Tasks/健身房-6.md",
-    "Galleria~.md",
-    "Home/Home~.md",
     "Daily/TODO.md",
     "covers/The Fall of the House of Usher.jpg",
     "Movies/厄舍府的崩塌/teleplay.md",
@@ -351,18 +353,15 @@
     "TaskNotes/Tasks/健身房-4.md",
     "Movies/人类灭绝",
     "Movies/大理石厅谋杀案/teleplay.md",
-    "Movies/大理石厅谋杀案",
     "TaskNotes/Tasks/攀岩吗.md",
     "TaskNotes/Tasks/南山出入境南山大道-拿护照.md",
     "Movies/鬼入侵/teleplay.md",
     "Movies/鬼庄园/teleplay.md",
     "Movies/午夜弥撒/teleplay.md",
-    "Movies/鬼入侵",
     "2026-07-04.md",
     "TaskNotes/Tasks/duolingo-2.md",
     "TaskNotes/Tasks/duolingo.md",
     "TaskNotes/Tasks/南山大道出入境.md",
-    "TaskNotes/Tasks/健身房-3.md",
     "未命名.canvas"
   ]
 }
