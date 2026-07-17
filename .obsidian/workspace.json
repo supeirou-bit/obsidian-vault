@@ -11,12 +11,14 @@
             "id": "e7a7b303c61786dc",
             "type": "leaf",
             "state": {
-              "type": "image",
+              "type": "markdown",
               "state": {
-                "file": "Attchments/camping3.jpg"
+                "file": "Galleria~.md",
+                "mode": "preview",
+                "source": false
               },
-              "icon": "lucide-image",
-              "title": "camping3"
+              "icon": "lucide-file",
+              "title": "Galleria~"
             }
           },
           {
@@ -60,7 +62,8 @@
               "title": "冰血暴 (第一季) - 维基百科，自由的百科全书"
             }
           }
-        ]
+        ],
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -313,14 +316,16 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "7f15a52471023354",
+  "active": "39245d1b8514a868",
   "lastOpenFiles": [
-    "Attchments/camping4.jpg",
-    "Attchments/camping2.jpg",
-    "Attchments/camping.jpg",
-    "Galleria~.md",
-    "TaskNotes/Views/calendar-default.base",
     "Home/Home~.md",
+    "Daily/TODO.md",
+    "TaskNotes/Views/calendar-default.base",
+    "Galleria~.md",
+    "Attchments/camping.jpg",
+    "Attchments/camping2.jpg",
+    "Attchments/camping3.jpg",
+    "Attchments/camping4.jpg",
     "Movies/冰血暴第一季/teleplay.md",
     "Movies/冰血暴第一季",
     "简历/peirou260707EN 1.docx",
@@ -330,17 +335,14 @@
     "简历",
     "peirou260707EN.docx",
     "TaskNotes/Tasks/健身房-6.md",
-    "Daily/TODO.md",
     "covers/The Fall of the House of Usher.jpg",
     "Movies/厄舍府的崩塌/teleplay.md",
     "Movies/厄舍府的崩塌",
-    "Attchments/camping3.jpg",
     "Attchments/Yosemite.jpg",
     "Attchments/zion.jpg",
     "Attchments/yellow stione.jpg",
     "Attchments/油画.jpg",
     "Attchments/italy.jpg",
-    "Attchments/Toscana.jpg",
     "Movies/寡妇湾第一季/teleplay.md",
     "Movies/盐沼之下/teleplay.md",
     "Movies/潜伏/teleplay.md",
