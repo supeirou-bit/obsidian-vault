@@ -47,20 +47,6 @@
               "icon": "tasknotes-simple",
               "title": "calendar-default"
             }
-          },
-          {
-            "id": "14a3405552df5657",
-            "type": "leaf",
-            "state": {
-              "type": "webviewer",
-              "state": {
-                "url": "https://zh.wikipedia.org/wiki/%E5%86%B0%E8%A1%80%E6%9A%B4_(%E7%AC%AC%E4%B8%80%E5%AD%A3)",
-                "title": "冰血暴 (第一季) - 维基百科，自由的百科全书",
-                "mode": "webview"
-              },
-              "icon": "globe-2",
-              "title": "冰血暴 (第一季) - 维基百科，自由的百科全书"
-            }
           }
         ],
         "currentTab": 2
@@ -318,9 +304,9 @@
   },
   "active": "39245d1b8514a868",
   "lastOpenFiles": [
+    "TaskNotes/Views/calendar-default.base",
     "Home/Home~.md",
     "Daily/TODO.md",
-    "TaskNotes/Views/calendar-default.base",
     "Galleria~.md",
     "Attchments/camping.jpg",
     "Attchments/camping2.jpg",
