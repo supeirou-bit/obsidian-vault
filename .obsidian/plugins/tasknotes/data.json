@@ -603,6 +603,24 @@
       "requestedAt": 1784084453170,
       "attempts": 0,
       "lastError": "Google Calendar sync is not ready"
+    },
+    {
+      "taskPath": "TaskNotes/Tasks/健身.md",
+      "requestedAt": 1784269422066,
+      "attempts": 0,
+      "lastError": "Google Calendar sync is not ready"
+    },
+    {
+      "taskPath": "TaskNotes/Tasks/下午4点去医院.md",
+      "requestedAt": 1784269484922,
+      "attempts": 0,
+      "lastError": "Google Calendar sync is not ready"
+    },
+    {
+      "taskPath": "TaskNotes/Tasks/网上预约韩国签证.md",
+      "requestedAt": 1784269684302,
+      "attempts": 0,
+      "lastError": "Google Calendar sync is not ready"
     }
   ],
   "lastNotifiedReleaseVersion": "4.11.1",
