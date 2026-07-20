@@ -47,8 +47,23 @@
               "icon": "tasknotes-simple",
               "title": "calendar-default"
             }
+          },
+          {
+            "id": "621aff1d63f51679",
+            "type": "leaf",
+            "state": {
+              "type": "webviewer",
+              "state": {
+                "url": "https://www.google.com/search?q=%E7%BB%BF%E7%AE%AD%E4%BE%A0#sv=CAMScxoyKg9OeEo0dzREMERadkR2TToyD054SjR3NEQwRFp2RHZNOjoOOENMUmFzVC0zQTQ0dU0gBCo5CiQxMjhBQUZGRi05RkJELTRGMDktOUNCMS05NkU4RDZFRTA1NzgSD054SjR3NEQwRFp2RHZNOhgBMAEYByDF273pCkoIEAEYASABKAE",
+                "title": "绿箭侠 - Google 搜索",
+                "mode": "webview"
+              },
+              "icon": "globe-2",
+              "title": "绿箭侠 - Google 搜索"
+            }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -301,14 +316,17 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "e7a7b303c61786dc",
+  "active": "41719e095e62b0ce",
   "lastOpenFiles": [
-    "TaskNotes/Views/calendar-default.base",
+    "Galleria~.md",
     "Home/Home~.md",
+    "Movies/绿箭侠第一季/teleplay.md",
+    "TaskNotes/Views/calendar-default.base",
+    "Movies/潜伏/teleplay.md",
+    "Movies/绿箭侠第一季",
     "TaskNotes/Tasks/网上预约韩国签证.md",
     "TaskNotes/Tasks/下午4点去医院.md",
     "TaskNotes/Tasks/健身.md",
-    "Galleria~.md",
     "Daily/TODO.md",
     "Attchments/camping.jpg",
     "Attchments/camping2.jpg",
@@ -333,21 +351,18 @@
     "Attchments/italy.jpg",
     "Movies/寡妇湾第一季/teleplay.md",
     "Movies/盐沼之下/teleplay.md",
-    "Movies/潜伏/teleplay.md",
     "Movies/人类灭绝/book.md",
     "Movies/绝叫/book.md",
     "TaskNotes/Tasks/duolingo-5.md",
     "TaskNotes/Tasks/健身房-5.md",
     "TaskNotes/Tasks/duolingo-4.md",
     "TaskNotes/Tasks/健身房-4.md",
-    "Movies/人类灭绝",
     "Movies/大理石厅谋杀案/teleplay.md",
     "TaskNotes/Tasks/攀岩吗.md",
     "TaskNotes/Tasks/南山出入境南山大道-拿护照.md",
     "Movies/鬼入侵/teleplay.md",
     "Movies/鬼庄园/teleplay.md",
     "Movies/午夜弥撒/teleplay.md",
-    "2026-07-04.md",
     "未命名.canvas"
   ]
 }

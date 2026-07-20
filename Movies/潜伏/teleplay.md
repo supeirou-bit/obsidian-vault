@@ -11,7 +11,7 @@ episodes:
   "{ episodes }":
 platform:
 status:
-  - 在看
+  - 看过
 rating:
 summary:
 cover: https://upload.wikimedia.org/wikipedia/zh/thumb/3/39/%E6%BD%9C%E4%BC%8F.jpg/250px-%E6%BD%9C%E4%BC%8F.jpg
