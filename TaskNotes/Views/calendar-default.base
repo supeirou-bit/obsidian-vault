@@ -71,3 +71,5 @@ views:
       firstDay: 0
       slotDuration: 00:30:00
     calendarView: dayGridMonth
+  - type: table
+    name: 视图

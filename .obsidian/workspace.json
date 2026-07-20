@@ -47,22 +47,8 @@
               "icon": "tasknotes-simple",
               "title": "calendar-default"
             }
-          },
-          {
-            "id": "52bc36a39b49eaf5",
-            "type": "leaf",
-            "state": {
-              "type": "webviewer",
-              "state": {
-                "url": "about:blank",
-                "mode": "blank"
-              },
-              "icon": "globe-2",
-              "title": "新建 Web viewer"
-            }
           }
-        ],
-        "currentTab": 3
+        ]
       }
     ],
     "direction": "vertical"
@@ -315,15 +301,15 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "52bc36a39b49eaf5",
+  "active": "e7a7b303c61786dc",
   "lastOpenFiles": [
     "TaskNotes/Views/calendar-default.base",
+    "Home/Home~.md",
     "TaskNotes/Tasks/网上预约韩国签证.md",
     "TaskNotes/Tasks/下午4点去医院.md",
     "TaskNotes/Tasks/健身.md",
     "Galleria~.md",
     "Daily/TODO.md",
-    "Home/Home~.md",
     "Attchments/camping.jpg",
     "Attchments/camping2.jpg",
     "Attchments/camping3.jpg",
