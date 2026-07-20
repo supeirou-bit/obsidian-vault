@@ -47,20 +47,6 @@
               "icon": "tasknotes-simple",
               "title": "calendar-default"
             }
-          },
-          {
-            "id": "621aff1d63f51679",
-            "type": "leaf",
-            "state": {
-              "type": "webviewer",
-              "state": {
-                "url": "https://www.google.com/search?q=%E7%BB%BF%E7%AE%AD%E4%BE%A0#sv=CAMScxoyKg9OeEo0dzREMERadkR2TToyD054SjR3NEQwRFp2RHZNOjoOOENMUmFzVC0zQTQ0dU0gBCo5CiQxMjhBQUZGRi05RkJELTRGMDktOUNCMS05NkU4RDZFRTA1NzgSD054SjR3NEQwRFp2RHZNOhgBMAEYByDF273pCkoIEAEYASABKAE",
-                "title": "绿箭侠 - Google 搜索",
-                "mode": "webview"
-              },
-              "icon": "globe-2",
-              "title": "绿箭侠 - Google 搜索"
-            }
           }
         ],
         "currentTab": 1
@@ -318,10 +304,10 @@
   },
   "active": "41719e095e62b0ce",
   "lastOpenFiles": [
-    "Galleria~.md",
-    "Home/Home~.md",
-    "Movies/绿箭侠第一季/teleplay.md",
     "TaskNotes/Views/calendar-default.base",
+    "Home/Home~.md",
+    "Galleria~.md",
+    "Movies/绿箭侠第一季/teleplay.md",
     "Movies/潜伏/teleplay.md",
     "Movies/绿箭侠第一季",
     "TaskNotes/Tasks/网上预约韩国签证.md",
