@@ -10,7 +10,8 @@ isbn: "9787532737284"
 score: "8.7"
 douban_url: https://book.douban.com/subject/1420507/
 weread_url:
-status: 想读
+status:
+  - 在读
 rating:
 summary:
 genre: ""

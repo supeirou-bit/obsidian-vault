@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Home/Home~.md",
+                "file": "Galleria~.md",
                 "mode": "preview",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Home~"
+              "title": "Galleria~"
             }
           },
           {
@@ -40,12 +40,12 @@
             "state": {
               "type": "webviewer",
               "state": {
-                "url": "https://www.google.com.hk/search?sca_esv=75280e57e4653e14&q=%E5%90%8C%E4%B9%90%E8%80%85&uds=AJ5uw1_a2D0D09lxm8gpKKOTUn4r6wuwbwO5mCeYYo_y5gmmD772a6woZZCUvhlh7VBo-Z6zdHoz5Di9kQdeDPnYYBC3P2MhvxWSEvYpdaBbK3k-laVWA3Q&udm=2&sa=X&ved=2ahUKEwinmemJ6ueVAxVhwTgGHY3kGv0Qkc0JKAB6BAgREAE&ictx=0&biw=1130&bih=799&dpr=1.14#sv=CAMSURoyKhBlLUdzdXduVEVOUk5mZWpNMg5Hc3V3blRFTlJOZmVqTToOSTJ3T1NLZjlvblFwck0gBCoXCgFzEhBlLUdzdXduVEVOUk5mZWpNGAEwARgHIPuf8IUBSggQARgBIAEoAQ",
-                "title": "同乐者 - Google 搜索",
+                "url": "https://www.google.com.hk/search?q=bookish&sca_esv=75280e57e4653e14&udm=2&biw=1130&bih=799&ei=ibxmauuIJImq4-EPyqKD-AQ&uact=5&oq=bookish&gs_lp=Egtnd3Mtd2l6LWltZyIHYm9va2lzaDIFEAAYgAQyBRAAGIAEMgUQABiABDIFEAAYgAQyBRAAGIAEMgUQABiABDIFEAAYgAQyBRAAGIAEMgUQABiABDIFEAAYgARI3R9QxwhY6RRwAXgAkAEAmAF6oAGSBaoBAzYuMbgBA8gBAPgBAZgCB6ACsAWoAgDCAgsQABiABBixAxiDAcICCBAAGIAEGLEDwgILEAAYgAQYigUYsQPCAgcQABiABBgKmAMBkgcDNS4yoAeCDrIHAzUuMrgHsAXCBwUwLjMuNMgHFoAIAQ&sclient=gws-wiz-img#sv=CAMSURoyKhBlLVRKbUxtVjRMOXh4dkZNMg5USm1MbVY0TDl4eHZGTToOajFKR2Yyd2s4cUpXcU0gBCoXCgFzEhBlLVRKbUxtVjRMOXh4dkZNGAEwARgHIIf466UPSggQARgBIAEoAQ",
+                "title": "bookish - Google 搜索",
                 "mode": "webview"
               },
               "icon": "globe-2",
-              "title": "同乐者 - Google 搜索"
+              "title": "bookish - Google 搜索"
             }
           }
         ]
@@ -303,10 +303,15 @@
   },
   "active": "e7a7b303c61786dc",
   "lastOpenFiles": [
-    "Daily/TODO.md",
-    "Home/Home~.md",
+    "Movies/摩格街谋杀案/book.md",
     "Galleria~.md",
+    "Movies/书虫侦探第一季/teleplay.md",
+    "Movies/书虫侦探第一季",
     "TaskNotes/Views/calendar-default.base",
+    "Movies/恶女的告白/book.md",
+    "Movies/恶女的告白",
+    "Home/Home~.md",
+    "Daily/TODO.md",
     "Movies/同乐者第一季/teleplay.md",
     "Movies/同乐者第一季",
     "TaskNotes/Tasks/邮寄资料.md",
@@ -326,8 +331,6 @@
     "简历/未命名",
     "简历/peirou260707EN.docx",
     "简历",
-    "简历",
-    "peirou260707EN.docx",
     "TaskNotes/Tasks/健身房-6.md",
     "covers/The Fall of the House of Usher.jpg",
     "Movies/厄舍府的崩塌/teleplay.md",
@@ -346,8 +349,6 @@
     "TaskNotes/Tasks/健身房-4.md",
     "Movies/大理石厅谋杀案/teleplay.md",
     "TaskNotes/Tasks/攀岩吗.md",
-    "TaskNotes/Tasks/南山出入境南山大道-拿护照.md",
-    "Movies/鬼入侵/teleplay.md",
     "未命名.canvas"
   ]
 }
