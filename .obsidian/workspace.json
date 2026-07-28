@@ -40,12 +40,12 @@
             "state": {
               "type": "webviewer",
               "state": {
-                "url": "https://www.google.com.hk/search?q=bookish&sca_esv=75280e57e4653e14&udm=2&biw=1130&bih=799&ei=ibxmauuIJImq4-EPyqKD-AQ&uact=5&oq=bookish&gs_lp=Egtnd3Mtd2l6LWltZyIHYm9va2lzaDIFEAAYgAQyBRAAGIAEMgUQABiABDIFEAAYgAQyBRAAGIAEMgUQABiABDIFEAAYgAQyBRAAGIAEMgUQABiABDIFEAAYgARI3R9QxwhY6RRwAXgAkAEAmAF6oAGSBaoBAzYuMbgBA8gBAPgBAZgCB6ACsAWoAgDCAgsQABiABBixAxiDAcICCBAAGIAEGLEDwgILEAAYgAQYigUYsQPCAgcQABiABBgKmAMBkgcDNS4yoAeCDrIHAzUuMrgHsAXCBwUwLjMuNMgHFoAIAQ&sclient=gws-wiz-img#sv=CAMSURoyKhBlLVRKbUxtVjRMOXh4dkZNMg5USm1MbVY0TDl4eHZGTToOajFKR2Yyd2s4cUpXcU0gBCoXCgFzEhBlLVRKbUxtVjRMOXh4dkZNGAEwARgHIIf466UPSggQARgBIAEoAQ",
-                "title": "bookish - Google 搜索",
+                "url": "https://www.google.com.hk/search?q=%E7%8A%AF%E7%BD%AA%E8%80%85&sca_esv=75280e57e4653e14&udm=2&biw=1130&bih=799&ei=gmJoau6lI4TF4-EPx8K-oQ0&ved=0ahUKEwju7pPJ9PSVAxWE4jgGHUehL9QQ4dUDCBE&uact=5&oq=%E7%8A%AF%E7%BD%AA%E8%80%85&gs_lp=Egtnd3Mtd2l6LWltZyIJ54qv572q6ICFMgUQABiABDIFEAAYgAQyBRAAGIAEMgUQABiABDIFEAAYgAQyBRAAGIAEMgUQABiABDIFEAAYgAQyBRAAGIAEMgUQABiABEjIWlCXDVidOHADeACQAQCYAXugAdoFqgEDMy40uAEDyAEA-AEBmAIIoAKFBqgCAMICCxAAGIAEGLEDGIMBwgIIEAAYgAQYsQPCAgYQABgEGB7CAgcQABiABBgKmAMBkgcDMy41oAeuELIHAzIuNbgHgQbCBwUwLjIuNsgHIoAIAQ&sclient=gws-wiz-img#sv=CAMSURoyKhBlLWJHcDZfRVo1VmNvRUpNMg5iR3A2X0VaNVZjb0VKTToOYVRuOXp3SnZQM0dvNk0gBCoXCgFzEhBlLWJHcDZfRVo1VmNvRUpNGAEwARgHILfFktoISggQARgBIAEoAQ",
+                "title": "犯罪者 - Google 搜索",
                 "mode": "webview"
               },
               "icon": "globe-2",
-              "title": "bookish - Google 搜索"
+              "title": "犯罪者 - Google 搜索"
             }
           }
         ]
@@ -303,9 +303,16 @@
   },
   "active": "e7a7b303c61786dc",
   "lastOpenFiles": [
-    "TaskNotes/Views/calendar-default.base",
-    "TaskNotes/Tasks/安猪邮寄资料.md",
+    "Movies/犯罪者/teleplay.md",
     "Galleria~.md",
+    "Movies/直到T恤干透/teleplay.md",
+    "Movies/犯罪者",
+    "Movies/直到T恤干透",
+    "TaskNotes/Views/calendar-default.base",
+    "Movies/监狱星级餐厅/teleplay.md",
+    "Movies/监狱星级餐厅",
+    "Movies/银河的一票/teleplay.md",
+    "TaskNotes/Tasks/安猪邮寄资料.md",
     "Movies/摩格街谋杀案/book.md",
     "Movies/书虫侦探第一季/teleplay.md",
     "Movies/书虫侦探第一季",
@@ -329,9 +336,6 @@
     "Movies/冰血暴第一季/teleplay.md",
     "Movies/冰血暴第一季",
     "简历/peirou260707EN 1.docx",
-    "简历/未命名",
-    "简历/peirou260707EN.docx",
-    "简历",
     "TaskNotes/Tasks/健身房-6.md",
     "covers/The Fall of the House of Usher.jpg",
     "Movies/厄舍府的崩塌/teleplay.md",
@@ -345,9 +349,6 @@
     "Movies/人类灭绝/book.md",
     "Movies/绝叫/book.md",
     "TaskNotes/Tasks/duolingo-5.md",
-    "TaskNotes/Tasks/健身房-5.md",
-    "TaskNotes/Tasks/duolingo-4.md",
-    "TaskNotes/Tasks/健身房-4.md",
     "未命名.canvas"
   ]
 }
