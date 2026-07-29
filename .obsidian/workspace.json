@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Galleria~.md",
+                "file": "Home/Home~.md",
                 "mode": "preview",
-                "source": false
+                "source": true
               },
               "icon": "lucide-file",
-              "title": "Galleria~"
+              "title": "Home~"
             }
           },
           {
@@ -40,12 +40,12 @@
             "state": {
               "type": "webviewer",
               "state": {
-                "url": "https://www.google.com.hk/search?q=%E7%8A%AF%E7%BD%AA%E8%80%85&sca_esv=75280e57e4653e14&udm=2&biw=1130&bih=799&ei=gmJoau6lI4TF4-EPx8K-oQ0&ved=0ahUKEwju7pPJ9PSVAxWE4jgGHUehL9QQ4dUDCBE&uact=5&oq=%E7%8A%AF%E7%BD%AA%E8%80%85&gs_lp=Egtnd3Mtd2l6LWltZyIJ54qv572q6ICFMgUQABiABDIFEAAYgAQyBRAAGIAEMgUQABiABDIFEAAYgAQyBRAAGIAEMgUQABiABDIFEAAYgAQyBRAAGIAEMgUQABiABEjIWlCXDVidOHADeACQAQCYAXugAdoFqgEDMy40uAEDyAEA-AEBmAIIoAKFBqgCAMICCxAAGIAEGLEDGIMBwgIIEAAYgAQYsQPCAgYQABgEGB7CAgcQABiABBgKmAMBkgcDMy41oAeuELIHAzIuNbgHgQbCBwUwLjIuNsgHIoAIAQ&sclient=gws-wiz-img#sv=CAMSURoyKhBlLWJHcDZfRVo1VmNvRUpNMg5iR3A2X0VaNVZjb0VKTToOYVRuOXp3SnZQM0dvNk0gBCoXCgFzEhBlLWJHcDZfRVo1VmNvRUpNGAEwARgHILfFktoISggQARgBIAEoAQ",
-                "title": "犯罪者 - Google 搜索",
+                "url": "https://www.google.com/search?q=%E6%99%9A%E9%85%8C%E7%9A%84%E6%B5%81%E6%B4%BE#sv=CAMScxoyKg9ubHc4TFVsNXp0QWsyTToyD25sdzhMVWw1enRBazJNOjoOWlltXzNsaGRaTFRudk0gBCo5CiQwMUE3Qjc1Mi1FNTBBLTRFMDYtQkZEQy0xRjM0NkEwNUM3QUQSD25sdzhMVWw1enRBazJNOhgBMAEYByCakt-GCkoIEAEYASABKAE",
+                "title": "晚酌的流派 - Google 搜索",
                 "mode": "webview"
               },
               "icon": "globe-2",
-              "title": "犯罪者 - Google 搜索"
+              "title": "晚酌的流派 - Google 搜索"
             }
           }
         ]
@@ -303,29 +303,34 @@
   },
   "active": "e7a7b303c61786dc",
   "lastOpenFiles": [
-    "Movies/犯罪者/teleplay.md",
     "Galleria~.md",
+    "TaskNotes/Views/calendar-default.base",
+    "Movies/晚酌的流派5：夏篇/teleplay.md",
+    "Movies/晚酌的流派5：夏篇",
+    "Movies/监狱星级餐厅/teleplay.md",
+    "Movies/犯罪者/teleplay.md",
+    "Movies/书虫侦探第一季/teleplay.md",
+    "Movies/在你灿烂的季节/teleplay.md",
+    "Movies/聪明镇/teleplay.md",
+    "Movies/在你灿烂的季节",
+    "Movies/聪明镇",
+    "Home/Home~.md",
     "Movies/直到T恤干透/teleplay.md",
     "Movies/犯罪者",
     "Movies/直到T恤干透",
-    "TaskNotes/Views/calendar-default.base",
-    "Movies/监狱星级餐厅/teleplay.md",
     "Movies/监狱星级餐厅",
     "Movies/银河的一票/teleplay.md",
     "TaskNotes/Tasks/安猪邮寄资料.md",
     "Movies/摩格街谋杀案/book.md",
-    "Movies/书虫侦探第一季/teleplay.md",
     "Movies/书虫侦探第一季",
     "Movies/恶女的告白/book.md",
     "Movies/恶女的告白",
-    "Home/Home~.md",
     "Daily/TODO.md",
     "Movies/同乐者第一季/teleplay.md",
     "Movies/同乐者第一季",
     "TaskNotes/Tasks/邮寄资料.md",
     "Movies/绿箭侠第一季/teleplay.md",
     "Movies/潜伏/teleplay.md",
-    "Movies/绿箭侠第一季",
     "TaskNotes/Tasks/网上预约韩国签证.md",
     "TaskNotes/Tasks/下午4点去医院.md",
     "TaskNotes/Tasks/健身.md",
@@ -334,8 +339,6 @@
     "Attchments/camping3.jpg",
     "Attchments/camping4.jpg",
     "Movies/冰血暴第一季/teleplay.md",
-    "Movies/冰血暴第一季",
-    "简历/peirou260707EN 1.docx",
     "TaskNotes/Tasks/健身房-6.md",
     "covers/The Fall of the House of Usher.jpg",
     "Movies/厄舍府的崩塌/teleplay.md",
@@ -345,10 +348,6 @@
     "Attchments/油画.jpg",
     "Attchments/italy.jpg",
     "Movies/寡妇湾第一季/teleplay.md",
-    "Movies/盐沼之下/teleplay.md",
-    "Movies/人类灭绝/book.md",
-    "Movies/绝叫/book.md",
-    "TaskNotes/Tasks/duolingo-5.md",
     "未命名.canvas"
   ]
 }

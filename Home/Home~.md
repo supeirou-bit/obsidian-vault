@@ -1,6 +1,6 @@
 ---
-banner: "![[italy.jpg]]"
-banner_y: 0.416
+banner: "![[油画.jpg]]"
+banner_y: 1
 cssclasses:
   - homepage
 ---
