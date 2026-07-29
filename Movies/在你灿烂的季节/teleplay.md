@@ -10,7 +10,8 @@ genre:
 episodes:
   "{ episodes }":
 platform:
-status: 想看
+status:
+  - 在看
 rating:
 summary:
 cover: https://upload.wikimedia.org/wikipedia/zh/4/42/%EC%B0%AC%EB%9E%80%ED%95%9C_%EB%84%88%EC%9D%98_%EA%B3%84%EC%A0%88%EC%97%90_poster.png

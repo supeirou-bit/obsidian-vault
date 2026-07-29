@@ -13,25 +13,26 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Home/Home~.md",
+                "file": "Galleria~.md",
                 "mode": "preview",
                 "source": true
               },
               "icon": "lucide-file",
-              "title": "Home~"
+              "title": "Galleria~"
             }
           },
           {
             "id": "39245d1b8514a868",
             "type": "leaf",
             "state": {
-              "type": "bases",
+              "type": "markdown",
               "state": {
-                "file": "TaskNotes/Views/calendar-default.base",
-                "viewName": "Calendar"
+                "file": "Daily/TODO.md",
+                "mode": "preview",
+                "source": true
               },
-              "icon": "tasknotes-simple",
-              "title": "calendar-default"
+              "icon": "lucide-file",
+              "title": "TODO"
             }
           },
           {
@@ -40,15 +41,16 @@
             "state": {
               "type": "webviewer",
               "state": {
-                "url": "https://www.google.com/search?q=%E6%99%9A%E9%85%8C%E7%9A%84%E6%B5%81%E6%B4%BE#sv=CAMScxoyKg9ubHc4TFVsNXp0QWsyTToyD25sdzhMVWw1enRBazJNOjoOWlltXzNsaGRaTFRudk0gBCo5CiQwMUE3Qjc1Mi1FNTBBLTRFMDYtQkZEQy0xRjM0NkEwNUM3QUQSD25sdzhMVWw1enRBazJNOhgBMAEYByCakt-GCkoIEAEYASABKAE",
-                "title": "晚酌的流派 - Google 搜索",
+                "url": "https://www.google.com.hk/search?q=%E4%BA%8C%E9%8A%AD%E9%8A%85%E8%B2%A8+%E6%B1%9F%E6%88%B8%E5%B7%9D%E4%B9%B1%E6%AD%A9&sca_esv=5fc228418363e72d&ei=P7RpasXfHfKhseMPxLPyuA0&biw=1130&bih=799&oq=%E4%BA%8C%E9%8A%AD%E9%8A%85%E8%B2%A8&gs_lp=Egxnd3Mtd2l6LXNlcnAiDOS6jOmKremKheiyqCoCCAAyBBAAGB4yBBAAGB4yBBAAGB4yBBAAGB4yBBAAGB4yBBAAGB4yBBAAGB4yBBAAGB4yBBAAGB4yBBAAGB5IxxtQvwRYvwRwAXgBkAEAmAFkoAFkqgEDMC4xuAEByAEA-AEB-AECmAICoAJ3qAIIwgIdEC4YgAQYigUYtwMY5QIY5wYY6gIYtAIYigPYAQHCAh0QABiABBiKBRi3AxjlAhjnBhjqAhi0AhiKA9gBAZgDBfEFY4MTxYEfX9y6BgQIARgHkgcDMS4xoAeGA7IHAzAuMbgHccIHBTItMS4xyAcRgAgB&sclient=gws-wiz-serp#sv=CAMSXhoyKhBlLVJDbndlbG5GNmtrRzNNMg5SQ253ZWxuRjZra0czTToOQWgwNDktZzdXSi1MVE0gBCokCg5OdEpJanFKQVcydUdkTRIQZS1SQ253ZWxuRjZra0czTRgAMAEYByC-643aBUoIEAEYASABKAE",
+                "title": "二銭銅貨 江戸川乱歩 - Google 搜索",
                 "mode": "webview"
               },
               "icon": "globe-2",
-              "title": "晚酌的流派 - Google 搜索"
+              "title": "二銭銅貨 江戸川乱歩 - Google 搜索"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -301,20 +303,27 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "e7a7b303c61786dc",
+  "active": "39245d1b8514a868",
   "lastOpenFiles": [
-    "Galleria~.md",
     "TaskNotes/Views/calendar-default.base",
+    "Galleria~.md",
+    "Daily/TODO.md",
+    "Movies/聪明镇/teleplay.md",
+    "Movies/在你灿烂的季节/teleplay.md",
+    "Movies/两分铜币/book.md",
+    "Home/Home~.md",
+    "Movies/象首迷宮/book.md",
+    "Movies/消失的13级台阶/book.md",
+    "Movies/两分铜币",
+    "Movies/象首迷宮",
+    "Movies/消失的13级台阶",
     "Movies/晚酌的流派5：夏篇/teleplay.md",
     "Movies/晚酌的流派5：夏篇",
     "Movies/监狱星级餐厅/teleplay.md",
     "Movies/犯罪者/teleplay.md",
     "Movies/书虫侦探第一季/teleplay.md",
-    "Movies/在你灿烂的季节/teleplay.md",
-    "Movies/聪明镇/teleplay.md",
     "Movies/在你灿烂的季节",
     "Movies/聪明镇",
-    "Home/Home~.md",
     "Movies/直到T恤干透/teleplay.md",
     "Movies/犯罪者",
     "Movies/直到T恤干透",
@@ -322,12 +331,8 @@
     "Movies/银河的一票/teleplay.md",
     "TaskNotes/Tasks/安猪邮寄资料.md",
     "Movies/摩格街谋杀案/book.md",
-    "Movies/书虫侦探第一季",
     "Movies/恶女的告白/book.md",
-    "Movies/恶女的告白",
-    "Daily/TODO.md",
     "Movies/同乐者第一季/teleplay.md",
-    "Movies/同乐者第一季",
     "TaskNotes/Tasks/邮寄资料.md",
     "Movies/绿箭侠第一季/teleplay.md",
     "Movies/潜伏/teleplay.md",
@@ -339,15 +344,12 @@
     "Attchments/camping3.jpg",
     "Attchments/camping4.jpg",
     "Movies/冰血暴第一季/teleplay.md",
-    "TaskNotes/Tasks/健身房-6.md",
     "covers/The Fall of the House of Usher.jpg",
-    "Movies/厄舍府的崩塌/teleplay.md",
     "Attchments/Yosemite.jpg",
     "Attchments/zion.jpg",
     "Attchments/yellow stione.jpg",
     "Attchments/油画.jpg",
     "Attchments/italy.jpg",
-    "Movies/寡妇湾第一季/teleplay.md",
     "未命名.canvas"
   ]
 }
