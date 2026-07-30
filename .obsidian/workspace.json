@@ -11,46 +11,13 @@
             "id": "e7a7b303c61786dc",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Galleria~.md",
-                "mode": "preview",
-                "source": true
-              },
+              "type": "empty",
+              "state": {},
               "icon": "lucide-file",
-              "title": "Galleria~"
-            }
-          },
-          {
-            "id": "39245d1b8514a868",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Daily/TODO.md",
-                "mode": "preview",
-                "source": true
-              },
-              "icon": "lucide-file",
-              "title": "TODO"
-            }
-          },
-          {
-            "id": "20cab8d8aac43f06",
-            "type": "leaf",
-            "state": {
-              "type": "webviewer",
-              "state": {
-                "url": "https://www.google.com.hk/search?q=%E4%BA%8C%E9%8A%AD%E9%8A%85%E8%B2%A8+%E6%B1%9F%E6%88%B8%E5%B7%9D%E4%B9%B1%E6%AD%A9&sca_esv=5fc228418363e72d&ei=P7RpasXfHfKhseMPxLPyuA0&biw=1130&bih=799&oq=%E4%BA%8C%E9%8A%AD%E9%8A%85%E8%B2%A8&gs_lp=Egxnd3Mtd2l6LXNlcnAiDOS6jOmKremKheiyqCoCCAAyBBAAGB4yBBAAGB4yBBAAGB4yBBAAGB4yBBAAGB4yBBAAGB4yBBAAGB4yBBAAGB4yBBAAGB4yBBAAGB5IxxtQvwRYvwRwAXgBkAEAmAFkoAFkqgEDMC4xuAEByAEA-AEB-AECmAICoAJ3qAIIwgIdEC4YgAQYigUYtwMY5QIY5wYY6gIYtAIYigPYAQHCAh0QABiABBiKBRi3AxjlAhjnBhjqAhi0AhiKA9gBAZgDBfEFY4MTxYEfX9y6BgQIARgHkgcDMS4xoAeGA7IHAzAuMbgHccIHBTItMS4xyAcRgAgB&sclient=gws-wiz-serp#sv=CAMSXhoyKhBlLVJDbndlbG5GNmtrRzNNMg5SQ253ZWxuRjZra0czTToOQWgwNDktZzdXSi1MVE0gBCokCg5OdEpJanFKQVcydUdkTRIQZS1SQ253ZWxuRjZra0czTRgAMAEYByC-643aBUoIEAEYASABKAE",
-                "title": "二銭銅貨 江戸川乱歩 - Google 搜索",
-                "mode": "webview"
-              },
-              "icon": "globe-2",
-              "title": "二銭銅貨 江戸川乱歩 - Google 搜索"
+              "title": "新标签页"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -303,15 +270,16 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "39245d1b8514a868",
+  "active": "e7a7b303c61786dc",
   "lastOpenFiles": [
-    "TaskNotes/Views/calendar-default.base",
+    "Home/Home~.md",
     "Galleria~.md",
+    "Movies/厄舍府的崩塌/teleplay.md",
     "Daily/TODO.md",
+    "TaskNotes/Views/calendar-default.base",
     "Movies/聪明镇/teleplay.md",
     "Movies/在你灿烂的季节/teleplay.md",
     "Movies/两分铜币/book.md",
-    "Home/Home~.md",
     "Movies/象首迷宮/book.md",
     "Movies/消失的13级台阶/book.md",
     "Movies/两分铜币",
