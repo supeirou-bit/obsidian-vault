@@ -11,10 +11,28 @@
             "id": "e7a7b303c61786dc",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "Home/Home~.md",
+                "mode": "preview",
+                "source": false
+              },
               "icon": "lucide-file",
-              "title": "新标签页"
+              "title": "Home~"
+            }
+          },
+          {
+            "id": "ce2d138d06f9820c",
+            "type": "leaf",
+            "state": {
+              "type": "webviewer",
+              "state": {
+                "url": "https://www.google.com.hk/search?newwindow=1&sca_esv=e6f5da5899513930&udm=2&fbs=ABfTbFUhNGvvPEUFOvrsPMHwBXgOm668fbRC_a7Vhb8DCgbMq5qkXH1ll5RuIouPLh5wQpv2NH08xK2bNi_ui2XCXQhOwsE-uCwTTJBjQj6yJsn0mBIcMYV79NCo2SzzRkBGVl33Pux8rqxfXgzyMuMFP3rOPI_CB_hAd7oF9BCyiN9D3tBJUKo7Yv_GA2iX2Hj2Gip0uBUF&q=%E5%B8%B7%E5%B9%95+%E6%B3%A2%E6%B4%9B%E7%9A%84%E6%9C%80%E5%90%8E%E4%B8%80%E6%A1%88&sa=X&sqi=2&ved=2ahUKEwidxve9ivyVAxVi3jgGHQFlOSsQtKgLegQIFxAB&cshid=1785472278900543&biw=1130&bih=799&dpr=1.14#sv=CAMSURoyKhBlLVpMdmc3cnhYdWNPQXdNMg5aTHZnN3J4WHVjT0F3TToOdzdOdVJWNFM2YjRiV00gBCoXCgFzEhBlLVpMdmc3cnhYdWNPQXdNGAEwARgHIO_8_7ILSggQARgBIAEoAQ",
+                "title": "帷幕 波洛的最后一案 - Google 搜索",
+                "mode": "webview"
+              },
+              "icon": "globe-2",
+              "title": "帷幕 波洛的最后一案 - Google 搜索"
             }
           }
         ]
@@ -272,8 +290,12 @@
   },
   "active": "e7a7b303c61786dc",
   "lastOpenFiles": [
-    "Home/Home~.md",
     "Galleria~.md",
+    "Movies/帷幕：波洛的最后一案/movie.md",
+    "Movies/帷幕：波洛的最后一案",
+    "Movies/银河的一票/teleplay.md",
+    "Home/Home~.md",
+    "Movies/消失的13级台阶/book.md",
     "Movies/厄舍府的崩塌/teleplay.md",
     "Daily/TODO.md",
     "TaskNotes/Views/calendar-default.base",
@@ -281,7 +303,6 @@
     "Movies/在你灿烂的季节/teleplay.md",
     "Movies/两分铜币/book.md",
     "Movies/象首迷宮/book.md",
-    "Movies/消失的13级台阶/book.md",
     "Movies/两分铜币",
     "Movies/象首迷宮",
     "Movies/消失的13级台阶",
@@ -295,8 +316,6 @@
     "Movies/直到T恤干透/teleplay.md",
     "Movies/犯罪者",
     "Movies/直到T恤干透",
-    "Movies/监狱星级餐厅",
-    "Movies/银河的一票/teleplay.md",
     "TaskNotes/Tasks/安猪邮寄资料.md",
     "Movies/摩格街谋杀案/book.md",
     "Movies/恶女的告白/book.md",
@@ -311,7 +330,6 @@
     "Attchments/camping2.jpg",
     "Attchments/camping3.jpg",
     "Attchments/camping4.jpg",
-    "Movies/冰血暴第一季/teleplay.md",
     "covers/The Fall of the House of Usher.jpg",
     "Attchments/Yosemite.jpg",
     "Attchments/zion.jpg",

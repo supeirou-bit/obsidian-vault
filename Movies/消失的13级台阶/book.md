@@ -10,7 +10,8 @@ isbn: "9787532175512"
 score: "8.5"
 douban_url: https://book.douban.com/subject/34996429/
 weread_url:
-status: 想读
+status:
+  - 在读
 rating:
 summary:
 genre: ""

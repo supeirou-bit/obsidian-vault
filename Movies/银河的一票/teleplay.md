@@ -13,7 +13,7 @@ platform:
 status: 想看
 rating:
 summary:
-cover: https://vbmspic.video.friday.tw/DRAMA/4903/4903_59985.jpg
+cover: https://media.themoviedb.org/t/p/w116_and_h174_face/goU5BxUsRn2w4lui9iw8DVOYaQJ.jpg
 douban_url: https://movie.douban.com/subject/38246500/
 finish_date:
 tags:
