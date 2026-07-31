@@ -11,6 +11,7 @@ episodes:
   "{ episodes }":
 platform:
 status:
+  - 看过
 rating:
 summary:
 cover: https://upload.wikimedia.org/wikipedia/zh/8/84/%E8%81%B0%E6%98%8E%E9%8E%AE%E6%B5%B7%E5%A0%B1.jpg

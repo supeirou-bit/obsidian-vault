@@ -1,6 +1,6 @@
 ---
 banner: "![[油画.jpg]]"
-banner_y: 1
+banner_y: 0.856
 cssclasses:
   - homepage
 ---
