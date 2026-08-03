@@ -10,7 +10,8 @@ genre:
 episodes:
   "{ episodes }":
 platform:
-status: 想看
+status:
+  - 在看
 rating:
 summary:
 cover: https://pic.youkupic.com/upload/vod/20260717-1/9bd5c4b933b5dce50c871a705510db93.jpg
