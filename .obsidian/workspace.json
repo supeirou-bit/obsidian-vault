@@ -27,12 +27,12 @@
             "state": {
               "type": "webviewer",
               "state": {
-                "url": "https://en.wikipedia.org/wiki/Vince_Gilligan#Filmography",
-                "title": "Vince Gilligan - Wikipedia",
+                "url": "https://www.amazon.com/-/zh_TW/%E6%97%A5-%E7%99%BD%E4%BA%95%E6%99%BA%E4%B9%8B-ebook/dp/B0CR9GXLGX",
+                "title": "Amazon.com: 名侦探的献祭 (Chinese Edition) eBook : [日]白井智之: Kindle商店",
                 "mode": "webview"
               },
               "icon": "globe-2",
-              "title": "Vince Gilligan - Wikipedia"
+              "title": "Amazon.com: 名侦探的献祭 (Chinese Edition) eBook : [日]白井智之: Kindle商店"
             }
           }
         ]
@@ -290,9 +290,11 @@
   },
   "active": "e7a7b303c61786dc",
   "lastOpenFiles": [
-    "Daily/TODO.md",
-    "Home/Home~.md",
     "Galleria~.md",
+    "Movies/名侦探的献祭/book.md",
+    "Movies/名侦探的献祭",
+    "Home/Home~.md",
+    "Daily/TODO.md",
     "Movies/银河的一票/teleplay.md",
     "Movies/喜鹊谋杀案/teleplay.md",
     "Movies/控方证人/movie.md",
@@ -318,14 +320,12 @@
     "Movies/聪明镇",
     "Movies/直到T恤干透/teleplay.md",
     "Movies/犯罪者",
-    "Movies/直到T恤干透",
     "TaskNotes/Tasks/安猪邮寄资料.md",
     "Movies/摩格街谋杀案/book.md",
     "Movies/恶女的告白/book.md",
     "Movies/同乐者第一季/teleplay.md",
     "TaskNotes/Tasks/邮寄资料.md",
     "Movies/绿箭侠第一季/teleplay.md",
-    "TaskNotes/Tasks/网上预约韩国签证.md",
     "Attchments/camping.jpg",
     "Attchments/camping2.jpg",
     "Attchments/camping3.jpg",
