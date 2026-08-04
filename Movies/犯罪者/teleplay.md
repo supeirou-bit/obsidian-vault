@@ -11,7 +11,7 @@ episodes:
   "{ episodes }":
 platform:
 status:
-  - 在看
+  - 看过
 rating:
 summary:
 cover: https://pic.youkupic.com/upload/vod/20260717-1/9bd5c4b933b5dce50c871a705510db93.jpg
