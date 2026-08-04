@@ -10,7 +10,8 @@ genre:
 episodes:
   "{ episodes }":
 platform:
-status: 想看
+status:
+  - 在看
 rating:
 summary:
 cover: https://media.themoviedb.org/t/p/w116_and_h174_face/goU5BxUsRn2w4lui9iw8DVOYaQJ.jpg
