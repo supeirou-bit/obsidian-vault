@@ -22,7 +22,7 @@
             }
           },
           {
-            "id": "e4f6baebf0b34da7",
+            "id": "e47d3ae04130774f",
             "type": "leaf",
             "state": {
               "type": "bases",
@@ -48,7 +48,8 @@
               "title": "犬神家一族 横沟正史 - Google 搜索"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -301,12 +302,18 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "e7a7b303c61786dc",
+  "active": "e47d3ae04130774f",
   "lastOpenFiles": [
-    "Movies/厄舍府的崩塌/teleplay.md",
     "Galleria~.md",
-    "Movies/惡之教典(上)/book.md",
+    "2026-08-10.md",
     "TaskNotes/Views/calendar-default.base",
+    "TaskNotes/Tasks/安猪提交资料.md",
+    "2026-07-04.md",
+    "2026-08-18.md",
+    "TaskNotes/Tasks/theo韩签10年下签.md",
+    "Movies/喜鹊谋杀案/teleplay.md",
+    "Movies/厄舍府的崩塌/teleplay.md",
+    "Movies/惡之教典(上)/book.md",
     "Movies/福尔摩斯历险记第一季/teleplay.md",
     "Movies/名侦探柯南：贝克街的亡灵/movie.md",
     "Movies/金田一少年事件簿/teleplay.md",
@@ -320,7 +327,6 @@
     "Movies/東京結合人間",
     "Daily/TODO.md",
     "Movies/银河的一票/teleplay.md",
-    "Movies/喜鹊谋杀案/teleplay.md",
     "Movies/控方证人/movie.md",
     "Movies/犯罪者/teleplay.md",
     "Movies/潜伏/teleplay.md",
@@ -328,15 +334,10 @@
     "Movies/帷幕：波洛的最后一案/movie.md",
     "Movies/帷幕：波洛的最后一案",
     "Movies/消失的13级台阶/book.md",
-    "Movies/在你灿烂的季节/teleplay.md",
-    "Movies/两分铜币/book.md",
-    "Movies/象首迷宮/book.md",
     "Movies/两分铜币",
     "Movies/象首迷宮",
     "Movies/消失的13级台阶",
-    "Movies/晚酌的流派5：夏篇/teleplay.md",
     "Movies/晚酌的流派5：夏篇",
-    "Movies/监狱星级餐厅/teleplay.md",
     "Movies/在你灿烂的季节",
     "Attchments/camping.jpg",
     "Attchments/camping2.jpg",
