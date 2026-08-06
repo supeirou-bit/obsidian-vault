@@ -14,7 +14,7 @@ status: 想读
 rating:
 summary:
 genre: ""
-cover: https://raw.githubusercontent.com/sun-cube/mystery/main/%E7%99%BD%E4%BA%95%E6%99%BA%E4%B9%8B/images/2015_cover.jpg
+cover: '"Covers/东京结合人间.jpg"'
 finish_date:
 tags:
   - 书籍

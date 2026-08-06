@@ -22,6 +22,20 @@
             }
           },
           {
+            "id": "4d82a92026e13a58",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Movies/双头恶魔/book.md",
+                "mode": "preview",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "book"
+            }
+          },
+          {
             "id": "e47d3ae04130774f",
             "type": "leaf",
             "state": {
@@ -40,16 +54,15 @@
             "state": {
               "type": "webviewer",
               "state": {
-                "url": "https://www.google.com.hk/search?q=%E7%8A%AC%E7%A5%9E%E5%AE%B6%E4%B8%80%E6%97%8F+%E6%A8%AA%E6%B2%9F%E6%AD%A3%E5%8F%B2&sca_esv=da0da0d6da6c68d3&udm=2&biw=1130&bih=799&ei=ttVyatnWJImjseMP3Yvx8Q8&ved=0ahUKEwjZiYbs64iWAxWJUWwGHd1FPP4Q4dUDCBE&uact=5&oq=%E7%8A%AC%E7%A5%9E%E5%AE%B6%E4%B8%80%E6%97%8F+%E6%A8%AA%E6%B2%9F%E6%AD%A3%E5%8F%B2&gs_lp=Egtnd3Mtd2l6LWltZyIc54qs56We5a625LiA5pePIOaoquayn-ato-WPskimQFCYDFipO3ABeACQAQCYAXKgAbYMqgEEMTMuNLgBA8gBAPgBAZgCAqACY8ICBhAAGAcYHsICBRAAGIAEwgIHEAAYgAQYDJgDAIgGAZIHATKgB4QFsgcBMbgHX8IHBTAuMS4xyAcGgAgB&sclient=gws-wiz-img#sv=CAMSURoyKhBlLVBPb0Z6bXVvZFhFbV9NMg5QT29Gem11b2RYRW1fTToOSXZVd2o3VE1LVVdPOE0gBCoXCgFzEhBlLVBPb0Z6bXVvZFhFbV9NGAEwARgHINLguagBSggQARgBIAEoAQ",
-                "title": "犬神家一族 横沟正史 - Google 搜索",
+                "url": "https://www.google.com.hk/search?q=%E5%8F%8C%E5%A4%B4%E3%81%AE%E6%82%AA%E9%AD%94+%E6%9C%89%E6%A0%96%E5%B7%9D%E6%9C%89%E6%A0%96&sca_esv=f7245e0a63eedf28&biw=1130&bih=799&ei=-f5zaqSlNczH4-EPtIShwQw&ved=0ahUKEwjkhYGrh4uWAxXM4zgGHTRCKMg4ChDh1QMIEA&uact=5&oq=%E5%8F%8C%E5%A4%B4%E3%81%AE%E6%82%AA%E9%AD%94+%E6%9C%89%E6%A0%96%E5%B7%9D%E6%9C%89%E6%A0%96&gs_lp=Egxnd3Mtd2l6LXNlcnAiH-WPjOWktOOBruaCqumtlCDmnInmoJblt53mnInmoJZIgwZQAFgAcAB4AJABAJgBiAGgAYgBqgEDMC4xuAEDyAEA-AEC-AEBmAIAoAIAmAMAkgcAoAc3sgcAuAcAwgcAyAcAgAgB&sclient=gws-wiz-serp",
+                "title": "双头の悪魔 有栖川有栖 - Google 搜索",
                 "mode": "webview"
               },
               "icon": "globe-2",
-              "title": "犬神家一族 横沟正史 - Google 搜索"
+              "title": "双头の悪魔 有栖川有栖 - Google 搜索"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -302,11 +315,17 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "e47d3ae04130774f",
+  "active": "e7a7b303c61786dc",
   "lastOpenFiles": [
+    "Home/Home~.md",
     "Galleria~.md",
-    "2026-08-10.md",
+    "covers/双头の悪魔.jpg",
+    "Movies/双头恶魔/book.md",
+    "Movies/双头恶魔",
+    "Movies/東京結合人間/book.md",
+    "covers/东京结合人间.jpg",
     "TaskNotes/Views/calendar-default.base",
+    "2026-08-10.md",
     "TaskNotes/Tasks/安猪提交资料.md",
     "2026-07-04.md",
     "2026-08-18.md",
@@ -318,12 +337,10 @@
     "Movies/名侦探柯南：贝克街的亡灵/movie.md",
     "Movies/金田一少年事件簿/teleplay.md",
     "Movies/钟表馆事件.md",
-    "Home/Home~.md",
     "Movies/犬神家一族/book.md",
     "Movies/名侦探的献祭/book.md",
     "Movies/犬神家一族",
     "Movies/名侦探的献祭",
-    "Movies/東京結合人間/book.md",
     "Movies/東京結合人間",
     "Daily/TODO.md",
     "Movies/银河的一票/teleplay.md",
@@ -333,12 +350,10 @@
     "Movies/聪明镇/teleplay.md",
     "Movies/帷幕：波洛的最后一案/movie.md",
     "Movies/帷幕：波洛的最后一案",
-    "Movies/消失的13级台阶/book.md",
     "Movies/两分铜币",
     "Movies/象首迷宮",
     "Movies/消失的13级台阶",
     "Movies/晚酌的流派5：夏篇",
-    "Movies/在你灿烂的季节",
     "Attchments/camping.jpg",
     "Attchments/camping2.jpg",
     "Attchments/camping3.jpg",
@@ -347,8 +362,6 @@
     "Attchments/Yosemite.jpg",
     "Attchments/zion.jpg",
     "Attchments/yellow stione.jpg",
-    "Attchments/油画.jpg",
-    "Attchments/italy.jpg",
     "未命名.canvas"
   ]
 }
