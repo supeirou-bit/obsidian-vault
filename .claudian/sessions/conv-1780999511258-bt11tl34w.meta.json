@@ -4,8 +4,6 @@
   "title": "hi",
   "titleGenerationStatus": "failed",
   "createdAt": 1780999511274,
-  "updatedAt": 1781089074348,
-  "lastResponseAt": 1781089074348,
-  "sessionId": null,
-  "providerState": {}
+  "lastActivityAt": 1781089074348,
+  "sessionId": null
 }

@@ -146,6 +146,7 @@
     "scheduled": "scheduled",
     "contexts": "contexts",
     "projects": "projects",
+    "attachments": "attachments",
     "timeEstimate": "timeEstimate",
     "completedDate": "completedDate",
     "dateCreated": "dateCreated",
@@ -460,10 +461,6 @@
   "maintainDueDateOffsetInRecurring": false,
   "resetCheckboxesOnRecurrence": false,
   "useFrontmatterMarkdownLinks": false,
-  "googleOAuthClientId": "",
-  "googleOAuthClientSecret": "",
-  "microsoftOAuthClientId": "",
-  "microsoftOAuthClientSecret": "",
   "enableGoogleCalendar": false,
   "enableMicrosoftCalendar": false,
   "disableCalendarOnMobile": false,
@@ -488,7 +485,7 @@
     "defaultReminderMinutes": null
   },
   "enableDebugLogging": false,
-  "lastSeenVersion": "4.11.1",
+  "lastSeenVersion": "4.12.3",
   "googleCalendarSyncQueue": [
     {
       "taskPath": "Daily/修复.md",
@@ -652,5 +649,7 @@
     "isRunning": false,
     "timeRemaining": 1500
   },
-  "lastPomodoroDate": "2026-07-09"
+  "lastPomodoroDate": "2026-07-09",
+  "occurrenceFilenameTemplate": "",
+  "occurrenceFilenameTemplateProperty": "occurrenceFilenameTemplate"
 }

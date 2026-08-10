@@ -74,7 +74,7 @@
     }
   ],
   "loginCookiesContent": "",
-  "loginHeadersContent": "{\"Accept\":\"text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7\",\"Accept-Encoding\":\"gzip, deflate, br, zstd\",\"Accept-Language\":\"zh-CN\",\"Cookie\":\"bid=TYkBOlsiwiE; dbcl2=\\\"186746962:t5zi+baCSPY\\\"\",\"Sec-Fetch-Mode\":\"navigate\",\"Sec-Fetch-Site\":\"cross-site\",\"Upgrade-Insecure-Requests\":\"1\",\"User-Agent\":\"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) obsidian/1.12.7 Chrome/142.0.7444.265 Electron/39.8.3 Safari/537.36\"}",
+  "loginHeadersContent": "{\"Accept\":\"text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7\",\"Accept-Encoding\":\"gzip, deflate, br, zstd\",\"Accept-Language\":\"zh-CN\",\"Cookie\":\"bid=rVgS8vXDB_Q; dbcl2=\\\"186746962:4/GLSl9ndz4\\\"\",\"Sec-Fetch-Mode\":\"navigate\",\"Sec-Fetch-Site\":\"cross-site\",\"Upgrade-Insecure-Requests\":\"1\",\"User-Agent\":\"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) obsidian/1.12.7 Chrome/142.0.7444.265 Electron/39.8.3 Safari/537.36\"}",
   "cacheImage": false,
   "cacheHighQuantityImage": true,
   "attachmentPath": "Movies/",
