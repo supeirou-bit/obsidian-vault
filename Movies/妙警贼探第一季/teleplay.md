@@ -10,7 +10,8 @@ genre:
 episodes:
   "{ episodes }":
 platform:
-status: 想看
+status:
+  - 看过
 rating:
 summary:
 cover: https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p8266195_b_v8_aa.jpg

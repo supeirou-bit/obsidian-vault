@@ -15,7 +15,7 @@
               "state": {
                 "file": "Galleria~.md",
                 "mode": "preview",
-                "source": true
+                "source": false
               },
               "icon": "lucide-file",
               "title": "Galleria~"
@@ -315,15 +315,18 @@
   },
   "active": "e7a7b303c61786dc",
   "lastOpenFiles": [
+    "Movies/妙警贼探第一季/teleplay.md",
     "Galleria~.md",
+    "TaskNotes/Start Here.md",
+    "TaskNotes/Views/agenda-default.base",
+    "TaskNotes/Views/tasks-default.base",
+    "Movies/我们这一天第六季/teleplay.md",
     "Movies/不合适也要有个限度！/teleplay.md",
     "Movies/不合适也要有个限度！",
     "TaskNotes/Views/calendar-default.base",
     "Home/Home~.md",
-    "Movies/我们这一天第六季/teleplay.md",
     "Movies/我们这一天第六季",
     "Daily/随记.md",
-    "Movies/妙警贼探第一季/teleplay.md",
     "Movies/妙警贼探第一季",
     "Daily/TODO.md",
     "Movies/香水/movie.md",
@@ -349,10 +352,7 @@
     "Movies/名侦探的献祭/book.md",
     "Movies/犬神家一族",
     "Movies/名侦探的献祭",
-    "Movies/東京結合人間",
     "Movies/银河的一票/teleplay.md",
-    "Movies/控方证人/movie.md",
-    "Movies/帷幕：波洛的最后一案",
     "Attchments/camping.jpg",
     "Attchments/camping2.jpg",
     "Attchments/camping3.jpg",
