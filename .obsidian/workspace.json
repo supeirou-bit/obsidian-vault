@@ -22,31 +22,30 @@
             }
           },
           {
-            "id": "fe093c924b1d8357",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Movies/我们这一天第六季/teleplay.md",
-                "mode": "preview",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "teleplay"
-            }
-          },
-          {
             "id": "9cd158543fc7f637",
             "type": "leaf",
             "state": {
               "type": "webviewer",
               "state": {
-                "url": "https://www.google.com/search?q=this%20is%20us#sv=CAMSXhoyKhBlLWRuVlRyUDhIN2s0MWtNMg5kblZUclA4SDdrNDFrTToOZVoyUUZlYkR1eEcxV00gBCokCg5rY0tjNHF0eWNpUFZjTRIQZS1kblZUclA4SDdrNDFrTRgAMAEYByCMjeiMAUoIEAEYASABKAE",
-                "title": "this is us - Google 搜索",
+                "url": "https://www.google.com.hk/search?newwindow=1&sca_esv=0071a9eab8dfb645&q=%E6%9E%81%E5%BA%A6%E4%B8%8D%E9%80%82+%E6%97%A5%E5%89%A7&source=lnms&fbs=ABfTbFUhNGvvPEUFOvrsPMHwBXgO5pJ2ROERAFrb15qpZFNMhsRSmp6-hFETunnF8nx8jMYUFxY_F_NPgur5VwJN2CmNT8IBx2fAWtOv-4pZ9wBW5Kh8tGF96a5OCdEpEFJ66n0b7S6mG6frMV2t3Sv4LD30ji7IKIDqWOwgDkPB42_V0KjBZY2Mt474roaxV_9v6L7h-40f&sa=X&ved=2ahUKEwjr2ebC4peWAxXOi2MGHe0NG0YQ0pQJegQICxAB&biw=1132&bih=799&dpr=1.14",
+                "title": "极度不适 日剧 - Google 搜索",
                 "mode": "webview"
               },
               "icon": "globe-2",
-              "title": "this is us - Google 搜索"
+              "title": "极度不适 日剧 - Google 搜索"
+            }
+          },
+          {
+            "id": "52d6816567727432",
+            "type": "leaf",
+            "state": {
+              "type": "bases",
+              "state": {
+                "file": "TaskNotes/Views/calendar-default.base",
+                "viewName": "Calendar"
+              },
+              "icon": "tasknotes-simple",
+              "title": "calendar-default"
             }
           }
         ]
@@ -69,7 +68,7 @@
               "type": "file-explorer",
               "state": {
                 "sortOrder": "alphabetical",
-                "autoReveal": false,
+                "autoReveal": true,
                 "showSearch": false,
                 "searchQuery": ""
               },
@@ -316,14 +315,16 @@
   },
   "active": "e7a7b303c61786dc",
   "lastOpenFiles": [
-    "Movies/我们这一天第六季/teleplay.md",
     "Galleria~.md",
-    "Movies/我们这一天第六季",
+    "Movies/不合适也要有个限度！/teleplay.md",
+    "Movies/不合适也要有个限度！",
+    "TaskNotes/Views/calendar-default.base",
     "Home/Home~.md",
+    "Movies/我们这一天第六季/teleplay.md",
+    "Movies/我们这一天第六季",
     "Daily/随记.md",
     "Movies/妙警贼探第一季/teleplay.md",
     "Movies/妙警贼探第一季",
-    "TaskNotes/Views/calendar-default.base",
     "Daily/TODO.md",
     "Movies/香水/movie.md",
     "Movies/香水",
@@ -351,9 +352,7 @@
     "Movies/東京結合人間",
     "Movies/银河的一票/teleplay.md",
     "Movies/控方证人/movie.md",
-    "Movies/犯罪者/teleplay.md",
     "Movies/帷幕：波洛的最后一案",
-    "Movies/两分铜币",
     "Attchments/camping.jpg",
     "Attchments/camping2.jpg",
     "Attchments/camping3.jpg",
