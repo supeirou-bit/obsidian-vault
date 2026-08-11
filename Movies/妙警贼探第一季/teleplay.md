@@ -13,7 +13,7 @@ platform:
 status: 想看
 rating:
 summary:
-cover: https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSOvp5Tq89q9cEkYPOWRDLBLy51bbAsrDPfHXZHvLVEdZUbHHz8uuWGk2fq5bsEWJvb7HZeymQQDOiLeaHYCJMZhJ6jKSA3fgX1Ut6ZWQ&s=10
+cover: https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p8266195_b_v8_aa.jpg
 douban_url: https://movie.douban.com/subject/3620686/
 finish_date:
 tags:
