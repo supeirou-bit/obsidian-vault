@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Galleria~.md",
+                "file": "Home/Home~.md",
                 "mode": "preview",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Galleria~"
+              "title": "Home~"
             }
           },
           {
@@ -48,7 +48,8 @@
               "title": "calendar-default"
             }
           }
-        ]
+        ],
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -313,10 +314,13 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "e7a7b303c61786dc",
+  "active": "52d6816567727432",
   "lastOpenFiles": [
-    "Movies/局外人/teleplay.md",
+    "TaskNotes/Tasks/安猪下签.md",
+    "Home/Home~.md",
+    "Daily/TODO.md",
     "Galleria~.md",
+    "Movies/局外人/teleplay.md",
     "Movies/局外人",
     "Movies/妙警贼探第一季/teleplay.md",
     "TaskNotes/Start Here.md",
@@ -326,11 +330,9 @@
     "Movies/不合适也要有个限度！/teleplay.md",
     "Movies/不合适也要有个限度！",
     "TaskNotes/Views/calendar-default.base",
-    "Home/Home~.md",
     "Movies/我们这一天第六季",
     "Daily/随记.md",
     "Movies/妙警贼探第一季",
-    "Daily/TODO.md",
     "Movies/香水/movie.md",
     "Movies/香水",
     "Movies/双头恶魔/book.md",
@@ -351,7 +353,6 @@
     "Movies/金田一少年事件簿/teleplay.md",
     "Movies/钟表馆事件.md",
     "Movies/犬神家一族/book.md",
-    "Movies/名侦探的献祭/book.md",
     "Movies/犬神家一族",
     "Attchments/camping.jpg",
     "Attchments/camping2.jpg",
