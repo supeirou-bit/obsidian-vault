@@ -27,12 +27,12 @@
             "state": {
               "type": "webviewer",
               "state": {
-                "url": "https://www.google.com.hk/search?newwindow=1&sca_esv=0071a9eab8dfb645&sxsrf=APpeQnsiaWKIob4hd55Dx3uXSqXgMI9kSg:1786531447829&udm=2&fbs=ABfTbFUhNGvvPEUFOvrsPMHwBXgOm668fbRC_a7Vhb8DCgbMq5qkXH1ll5RuIouPLh5wQpsjSPZ1jCO3RTEOVjBrKAX5AsfTglJbQ2B9m2zgerMbs_YxBW10El7wTnID2YMeZ9aK73z3ey7cO6W7rxOhxDOhdk9tBUMWy2306LtLMrnyCk3hP1XJUtsTJ0UWLv-wJcP3xTHYIym2fnU-IFFmh8-qntTZEg&q=%E3%82%AC%E3%82%B9%E4%BA%BA%E9%96%93&sa=X&ved=2ahUKEwiopc-i9JqWAxV6hGMGHb28JYkQtKgLegQIKhAB&biw=1132&bih=799&dpr=1.14",
-                "title": "ガス人間 - Google 搜索",
+                "url": "https://www.google.com.hk/search?q=%E5%85%AB%E5%A2%93%E6%9D%912026&newwindow=1&sca_esv=0071a9eab8dfb645&udm=2&biw=1132&bih=799&sxsrf=APpeQnvAEog9Rofu5Tp7p0V6qKfcfdx7cA%3A1786531457337&ei=gU58ao2QFPfd4-EP8-q_2Ac&ved=0ahUKEwjN1JOn9JqWAxX37jgGHXP1D3sQ4dUDCBE&uact=5&oq=%E5%85%AB%E5%A2%93%E6%9D%912026&gs_lp=Egtnd3Mtd2l6LWltZyIN5YWr5aKT5p2RMjAyNjIFEAAYgARIyTNQqA1YizBwAngAkAEAmAGHAaAB3AiqAQM5LjO4AQPIAQD4AQGYAgygArQJqAIAwgILEAAYgAQYsQMYgwHCAggQABiABBixA8ICDhAAGIAEGIoFGLEDGIMBmAMSkgcDOC40oAf3FLIHAzguNLgHtAnCBwkyLjMuMy4zLjHIB0mACAE&sclient=gws-wiz-img#sv=CAMSURoyKhBlLUphVVRKSHcyTlZwLTdNMg5KYVVUSkh3Mk5WcC03TToOWDkySlQtT0hiSWhZbk0gBCoXCgFzEhBlLUphVVRKSHcyTlZwLTdNGAEwARgHIOWs-ZEJSggQARgBIAEoAQ",
+                "title": "八墓村2026 - Google 搜索",
                 "mode": "webview"
               },
               "icon": "globe-2",
-              "title": "ガス人間 - Google 搜索"
+              "title": "八墓村2026 - Google 搜索"
             }
           },
           {
@@ -316,9 +316,11 @@
   "active": "e7a7b303c61786dc",
   "lastOpenFiles": [
     "Galleria~.md",
+    "Movies/八墓村/movie.md",
+    "Movies/八墓村",
+    "Home/Home~.md",
     "Movies/气体人第一号/teleplay.md",
     "Movies/气体人第一号",
-    "Home/Home~.md",
     "TaskNotes/Views/calendar-default.base",
     "TaskNotes/Tasks/安猪下签.md",
     "Daily/TODO.md",
@@ -338,7 +340,6 @@
     "Movies/香水",
     "Movies/双头恶魔/book.md",
     "covers/双头の悪魔.jpg",
-    "Movies/双头恶魔",
     "Movies/東京結合人間/book.md",
     "covers/东京结合人间.jpg",
     "Daily/2026-08-10.md",
@@ -352,7 +353,6 @@
     "Movies/福尔摩斯历险记第一季/teleplay.md",
     "Movies/名侦探柯南：贝克街的亡灵/movie.md",
     "Movies/金田一少年事件簿/teleplay.md",
-    "Movies/钟表馆事件.md",
     "Attchments/camping.jpg",
     "Attchments/camping2.jpg",
     "Attchments/camping3.jpg",
