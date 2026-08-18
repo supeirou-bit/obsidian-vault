@@ -70,6 +70,6 @@ views:
       customDayCount: 3
       firstDay: 0
       slotDuration: 00:30:00
-    calendarView: multiMonthYear
+    calendarView: dayGridMonth
   - type: table
     name: 视图
