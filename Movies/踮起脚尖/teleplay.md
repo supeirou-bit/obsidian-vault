@@ -11,7 +11,7 @@ episodes:
   "{ episodes }":
 platform:
 status:
-  - 在看
+  - 看过
 rating:
 summary:
 cover: https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p33155749_b_v12_ad.jpg
