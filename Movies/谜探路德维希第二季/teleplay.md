@@ -10,7 +10,8 @@ genre:
 episodes:
   "{ episodes }":
 platform:
-status: 想看
+status:
+  - 在看
 rating:
 summary:
 cover: https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTW5Qp76mMfwPnA0iRYvFUVpIJr9z6cyGKLhVyIEz7qy5A15LHBs1bhWeo&s=10

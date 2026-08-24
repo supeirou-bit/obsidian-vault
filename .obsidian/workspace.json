@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Galleria~.md",
+                "file": "Home/Home~.md",
                 "mode": "preview",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Galleria~"
+              "title": "Home~"
             }
           },
           {
@@ -27,12 +27,12 @@
             "state": {
               "type": "webviewer",
               "state": {
-                "url": "https://www.google.com.hk/search?q=ludwig+season+2&newwindow=1&sca_esv=0071a9eab8dfb645&udm=2&biw=1132&bih=799&sxsrf=APpeQnsX3dtQHJRQwvFoEnE_zyAeyt-sBg%3A1787219608709&ei=mM6Gasv0KsK2hvcPpbea8Qc&oq=ludwig+&gs_lp=Egtnd3Mtd2l6LWltZyIHbHVkd2lnICoCCAMyBRAAGIAEMgUQABiABDIFEAAYgAQyBRAAGIAEMgUQABiABDIFEAAYgAQyBRAAGIAEMgUQABiABDIFEAAYgAQyBRAAGIAESNEYUJ4KWJ4KcAF4AJABAJgBT6ABT6oBATG4AQHIAQD4AQGYAgKgAljCAgYQABgHGB6YAwCIBgGSBwEyoAfLArIHATG4B1PCBwUwLjEuMcgHBoAIAQ&sclient=gws-wiz-img#sv=CAMSURoyKhBlLVRELXNOM3RLQWFTYjVNMg5URC1zTjN0S0FhU2I1TToORkktbzZzcEcwU09tQU0gBCoXCgFzEhBlLVRELXNOM3RLQWFTYjVNGAEwARgHIMLw2okFSggQARgBIAEoAQ",
-                "title": "ludwig season 2 - Google 搜索",
+                "url": "https://www.google.com.hk/search?newwindow=1&sca_esv=0071a9eab8dfb645&sxsrf=APpeQns2K_9tdl2C8FwkpeFMnRIXw4h_xg:1787551520231&q=%E7%B6%BE%E8%BE%BB%E8%A1%8C%E4%BA%BA+%E6%B0%B4%E8%BD%A6%E9%A6%86%E4%BA%8B%E4%BB%B6&uds=AJ5uw1_a2D0D09lxm8gpKKOTUn4rt11Oc1rCwVOV971F8PT8zTvpx_KOsAVrh9SWo5NHHj2BN7bzvXDV-Tx4zA52IvvQ5pB9ohAWynhqm6sLuOW3xVUBZZT8lXmhjbawZNV9pp583Qq5ValLlai273Ab2DsVgP25cwc4ZxU7gBrJCoOJf85Aoyw&udm=2&sa=X&ved=2ahUKEwiKn4WrzLiWAxU8kuEIHV8eGqMQxKsJKAZ6BQjjBRAB&ictx=0&biw=1132&bih=799&dpr=1.14#sv=CAMSURoyKhBlLXJsZFJ6YkpoU1ZvRm9NMg5ybGRSemJKaFNWb0ZvTToOOUFDSG1yTGgxVklWS00gBCoXCgFzEhBlLXJsZFJ6YkpoU1ZvRm9NGAEwARgHIOqpwqELSggQARgBIAEoAQ",
+                "title": "綾辻行人 水车馆事件 - Google 搜索",
                 "mode": "webview"
               },
               "icon": "globe-2",
-              "title": "ludwig season 2 - Google 搜索"
+              "title": "綾辻行人 水车馆事件 - Google 搜索"
             }
           },
           {
@@ -315,10 +315,14 @@
   },
   "active": "e7a7b303c61786dc",
   "lastOpenFiles": [
-    "Movies/踮起脚尖/teleplay.md",
+    "Daily/随记.md",
     "Galleria~.md",
-    "Home/Home~.md",
+    "Movies/水车馆事件/book.md",
+    "Movies/水车馆事件",
     "Movies/谜探路德维希第二季/teleplay.md",
+    "Movies/局外人/teleplay.md",
+    "Movies/踮起脚尖/teleplay.md",
+    "Home/Home~.md",
     "Movies/谜探路德维希第二季",
     "Movies/踮起脚尖",
     "TaskNotes/Views/calendar-default.base",
@@ -334,15 +338,12 @@
     "Movies/气体人第一号",
     "TaskNotes/Tasks/安猪下签.md",
     "Daily/TODO.md",
-    "Movies/局外人/teleplay.md",
     "Movies/局外人",
     "Movies/妙警贼探第一季/teleplay.md",
     "TaskNotes/Start Here.md",
     "TaskNotes/Views/agenda-default.base",
-    "TaskNotes/Views/tasks-default.base",
     "Movies/我们这一天第六季/teleplay.md",
     "Movies/不合适也要有个限度！/teleplay.md",
-    "Daily/随记.md",
     "Movies/香水/movie.md",
     "Movies/双头恶魔/book.md",
     "covers/双头の悪魔.jpg",
@@ -352,7 +353,6 @@
     "TaskNotes/Tasks/安猪提交资料.md",
     "2026-07-04.md",
     "2026-08-18.md",
-    "TaskNotes/Tasks/theo韩签10年下签.md",
     "Attchments/camping.jpg",
     "Attchments/camping2.jpg",
     "Attchments/camping3.jpg",
