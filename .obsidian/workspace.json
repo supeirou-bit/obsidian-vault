@@ -13,39 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Home/Home~.md",
+                "file": "Galleria~.md",
                 "mode": "preview",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Home~"
-            }
-          },
-          {
-            "id": "9cd158543fc7f637",
-            "type": "leaf",
-            "state": {
-              "type": "webviewer",
-              "state": {
-                "url": "https://www.google.com.hk/search?newwindow=1&sca_esv=0071a9eab8dfb645&sxsrf=APpeQns2K_9tdl2C8FwkpeFMnRIXw4h_xg:1787551520231&q=%E7%B6%BE%E8%BE%BB%E8%A1%8C%E4%BA%BA+%E6%B0%B4%E8%BD%A6%E9%A6%86%E4%BA%8B%E4%BB%B6&uds=AJ5uw1_a2D0D09lxm8gpKKOTUn4rt11Oc1rCwVOV971F8PT8zTvpx_KOsAVrh9SWo5NHHj2BN7bzvXDV-Tx4zA52IvvQ5pB9ohAWynhqm6sLuOW3xVUBZZT8lXmhjbawZNV9pp583Qq5ValLlai273Ab2DsVgP25cwc4ZxU7gBrJCoOJf85Aoyw&udm=2&sa=X&ved=2ahUKEwiKn4WrzLiWAxU8kuEIHV8eGqMQxKsJKAZ6BQjjBRAB&ictx=0&biw=1132&bih=799&dpr=1.14#sv=CAMSURoyKhBlLXJsZFJ6YkpoU1ZvRm9NMg5ybGRSemJKaFNWb0ZvTToOOUFDSG1yTGgxVklWS00gBCoXCgFzEhBlLXJsZFJ6YkpoU1ZvRm9NGAEwARgHIOqpwqELSggQARgBIAEoAQ",
-                "title": "綾辻行人 水车馆事件 - Google 搜索",
-                "mode": "webview"
-              },
-              "icon": "globe-2",
-              "title": "綾辻行人 水车馆事件 - Google 搜索"
-            }
-          },
-          {
-            "id": "52d6816567727432",
-            "type": "leaf",
-            "state": {
-              "type": "bases",
-              "state": {
-                "file": "TaskNotes/Views/calendar-default.base",
-                "viewName": "Calendar"
-              },
-              "icon": "tasknotes-simple",
-              "title": "calendar-default"
+              "title": "Galleria~"
             }
           }
         ]
@@ -315,6 +288,7 @@
   },
   "active": "e7a7b303c61786dc",
   "lastOpenFiles": [
+    "Home/Home~.md",
     "Daily/随记.md",
     "Galleria~.md",
     "Movies/水车馆事件/book.md",
@@ -322,7 +296,6 @@
     "Movies/谜探路德维希第二季/teleplay.md",
     "Movies/局外人/teleplay.md",
     "Movies/踮起脚尖/teleplay.md",
-    "Home/Home~.md",
     "Movies/谜探路德维希第二季",
     "Movies/踮起脚尖",
     "TaskNotes/Views/calendar-default.base",
