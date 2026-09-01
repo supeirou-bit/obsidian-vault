@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Home/Home~.md",
-                "mode": "source",
+                "file": "Galleria~.md",
+                "mode": "preview",
                 "source": true
               },
               "icon": "lucide-file",
-              "title": "Home~"
+              "title": "Galleria~"
             }
           },
           {
@@ -302,8 +302,8 @@
   },
   "active": "e7a7b303c61786dc",
   "lastOpenFiles": [
-    "Daily/TODO.md",
     "Home/Home~.md",
+    "Daily/TODO.md",
     "Galleria~.md",
     "Movies/罪与罚/book.md",
     "Movies/消失的13级台阶/book.md",
