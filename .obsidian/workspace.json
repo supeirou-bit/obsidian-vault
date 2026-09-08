@@ -11,28 +11,10 @@
             "id": "e7a7b303c61786dc",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Galleria~.md",
-                "mode": "preview",
-                "source": true
-              },
+              "type": "empty",
+              "state": {},
               "icon": "lucide-file",
-              "title": "Galleria~"
-            }
-          },
-          {
-            "id": "ef453e852377faa2",
-            "type": "leaf",
-            "state": {
-              "type": "webviewer",
-              "state": {
-                "url": "https://zh.wikipedia.org/wiki/%E7%BD%AA%E4%B8%8E%E7%BD%9A",
-                "title": "罪与罚 - 维基百科，自由的百科全书",
-                "mode": "webview"
-              },
-              "icon": "globe-2",
-              "title": "罪与罚 - 维基百科，自由的百科全书"
+              "title": "新标签页"
             }
           }
         ]
@@ -302,9 +284,14 @@
   },
   "active": "e7a7b303c61786dc",
   "lastOpenFiles": [
+    "Galleria~.md",
+    "Movies/Marble Hall Murders.md",
+    "Movies/大理石厅谋杀案/teleplay.md",
+    "Movies/翠鸟谋杀案/book.md",
+    "covers/Marble Hall Murders.jpg",
+    "Movies/翠鸟谋杀案",
     "Home/Home~.md",
     "Daily/TODO.md",
-    "Galleria~.md",
     "Movies/罪与罚/book.md",
     "Movies/消失的13级台阶/book.md",
     "Movies/罪与罚",
@@ -328,7 +315,6 @@
     "Movies/气体人第一号/teleplay.md",
     "Movies/气体人第一号",
     "TaskNotes/Tasks/安猪下签.md",
-    "Movies/局外人",
     "Movies/妙警贼探第一季/teleplay.md",
     "TaskNotes/Start Here.md",
     "Movies/我们这一天第六季/teleplay.md",
@@ -336,10 +322,7 @@
     "Movies/香水/movie.md",
     "Movies/双头恶魔/book.md",
     "covers/双头の悪魔.jpg",
-    "Movies/東京結合人間/book.md",
     "covers/东京结合人间.jpg",
-    "Daily/2026-08-10.md",
-    "TaskNotes/Tasks/安猪提交资料.md",
     "Attchments/camping.jpg",
     "Attchments/camping2.jpg",
     "Attchments/camping3.jpg",
@@ -347,7 +330,6 @@
     "covers/The Fall of the House of Usher.jpg",
     "Attchments/Yosemite.jpg",
     "Attchments/zion.jpg",
-    "Attchments/yellow stione.jpg",
     "未命名.canvas"
   ]
 }
