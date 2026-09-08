@@ -11,10 +11,14 @@
             "id": "e7a7b303c61786dc",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "Galleria~.md",
+                "mode": "preview",
+                "source": false
+              },
               "icon": "lucide-file",
-              "title": "新标签页"
+              "title": "Galleria~"
             }
           }
         ]
@@ -284,13 +288,14 @@
   },
   "active": "e7a7b303c61786dc",
   "lastOpenFiles": [
+    "Home/Home~.md",
     "Galleria~.md",
+    "Movies/双头恶魔/book.md",
     "Movies/Marble Hall Murders.md",
     "Movies/大理石厅谋杀案/teleplay.md",
     "Movies/翠鸟谋杀案/book.md",
     "covers/Marble Hall Murders.jpg",
     "Movies/翠鸟谋杀案",
-    "Home/Home~.md",
     "Daily/TODO.md",
     "Movies/罪与罚/book.md",
     "Movies/消失的13级台阶/book.md",
@@ -320,7 +325,6 @@
     "Movies/我们这一天第六季/teleplay.md",
     "Movies/不合适也要有个限度！/teleplay.md",
     "Movies/香水/movie.md",
-    "Movies/双头恶魔/book.md",
     "covers/双头の悪魔.jpg",
     "covers/东京结合人间.jpg",
     "Attchments/camping.jpg",

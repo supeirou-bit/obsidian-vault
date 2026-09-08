@@ -10,7 +10,8 @@ isbn: "9787513306287"
 score: "7.4"
 douban_url: https://book.douban.com/subject/10565084/
 weread_url:
-status: 想读
+status:
+  - 在读
 rating:
 summary:
 genre: ""
