@@ -20,6 +20,20 @@
               "icon": "lucide-file",
               "title": "Galleria~"
             }
+          },
+          {
+            "id": "bffc4861540c3de4",
+            "type": "leaf",
+            "state": {
+              "type": "webviewer",
+              "state": {
+                "url": "https://en.wikipedia.org/wiki/Gannibal_(TV_series)",
+                "title": "Gannibal (TV series) - Wikipedia",
+                "mode": "webview"
+              },
+              "icon": "globe-2",
+              "title": "Gannibal (TV series) - Wikipedia"
+            }
           }
         ]
       }
@@ -288,8 +302,10 @@
   },
   "active": "e7a7b303c61786dc",
   "lastOpenFiles": [
-    "Home/Home~.md",
+    "Movies/噬亡村第二季/teleplay.md",
     "Galleria~.md",
+    "Movies/噬亡村第二季",
+    "Home/Home~.md",
     "Movies/双头恶魔/book.md",
     "Movies/Marble Hall Murders.md",
     "Movies/大理石厅谋杀案/teleplay.md",
@@ -318,13 +334,11 @@
     "Movies/八墓村/movie.md",
     "Movies/八墓村",
     "Movies/气体人第一号/teleplay.md",
-    "Movies/气体人第一号",
     "TaskNotes/Tasks/安猪下签.md",
     "Movies/妙警贼探第一季/teleplay.md",
     "TaskNotes/Start Here.md",
     "Movies/我们这一天第六季/teleplay.md",
     "Movies/不合适也要有个限度！/teleplay.md",
-    "Movies/香水/movie.md",
     "covers/双头の悪魔.jpg",
     "covers/东京结合人间.jpg",
     "Attchments/camping.jpg",
