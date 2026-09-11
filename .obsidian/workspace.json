@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Home/Home~.md",
+                "file": "Galleria~.md",
                 "mode": "preview",
                 "source": true
               },
               "icon": "lucide-file",
-              "title": "Home~"
+              "title": "Galleria~"
             }
           },
           {
@@ -302,10 +302,10 @@
   },
   "active": "e7a7b303c61786dc",
   "lastOpenFiles": [
+    "Home/Home~.md",
     "Galleria~.md",
     "Movies/噬亡村第二季/teleplay.md",
     "Movies/噬亡村第二季",
-    "Home/Home~.md",
     "Movies/双头恶魔/book.md",
     "Movies/Marble Hall Murders.md",
     "Movies/大理石厅谋杀案/teleplay.md",
