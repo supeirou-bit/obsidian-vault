@@ -102,6 +102,8 @@
     }
   ],
   "bookshelfSortMode": "recent",
+  "bookshelfViewMode": "list",
+  "bookshelfShowCoverTitle": true,
   "bookshelfGroupByYear": true,
   "bookshelfDefaultSyncStatusFilter": "all",
   "themes": [

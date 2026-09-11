@@ -33,6 +33,7 @@
       "enableChrome": false,
       "enableBangBash": false,
       "customModels": "",
+      "defaultModel": "opus",
       "lastModel": "sonnet",
       "modelEnvironmentType": "",
       "titleModelEnvironmentType": "",
@@ -45,21 +46,21 @@
       "cliPath": "",
       "cliPathsByHost": {},
       "customModels": "",
+      "discoveredModels": [],
+      "modelAliases": {},
+      "visibleModels": null,
+      "enableUltraEffort": false,
       "reasoningSummary": "detailed",
       "environmentVariables": "",
-      "environmentHash": "",
+      "environmentHash": "runtime-input:v1:ed54f4f5238abeec7f65a5da1e468c9a639e157a7d1c7753b53f54ba1196e8a0",
+      "catalogTimestamp": 0,
+      "catalogFingerprint": "",
       "installationMethodsByHost": {
         "device:2eb37e4e-c87f-4eaa-b830-96ba0aeba61c": "native-windows",
         "device:226ef5d5-3cfa-4a05-affe-cdc9a0b6dd0d": "native-windows",
         "device:db136e1c-967f-4832-871b-65dc8507628b": "native-windows"
       },
-      "wslDistroOverridesByHost": {},
-      "discoveredModels": [],
-      "modelAliases": {},
-      "visibleModels": null,
-      "enableUltraEffort": false,
-      "catalogTimestamp": 0,
-      "catalogFingerprint": ""
+      "wslDistroOverridesByHost": {}
     },
     "opencode": {
       "cliPath": "",
@@ -99,16 +100,23 @@
     }
   },
   "settingsProvider": "claude",
+  "lastSelectedChatModel": {
+    "providerId": "claude",
+    "model": "sonnet"
+  },
   "savedProviderModel": {
-    "claude": "sonnet"
+    "claude": "sonnet",
+    "codex": "sonnet"
   },
   "savedProviderEffort": {
-    "claude": "low"
+    "claude": "low",
+    "codex": "high"
   },
   "savedProviderServiceTier": {},
   "savedProviderThinkingBudget": {},
   "savedProviderPermissionMode": {
-    "claude": "normal"
+    "claude": "normal",
+    "codex": "normal"
   },
   "pendingProviderSessionInvalidations": {},
   "lastCustomModel": "",
@@ -119,9 +127,13 @@
   "chatViewPlacement": "main-tab",
   "enableDualPane": true,
   "dualPaneSide": "right",
+  "restoreTabsOnStartup": true,
+  "collabEnabled": false,
+  "collabProjectsFolder": "workspace",
+  "collabGitPath": "",
   "sessionManagerOrganization": "list",
   "sessionManagerSort": "last-updated",
-  "pinnedLinkedNotePaths": [],
+  "pinnedLinkedContentPaths": [],
   "hiddenProviderCommands": {},
   "maxTabs": 3,
   "tabBarPosition": "input"
