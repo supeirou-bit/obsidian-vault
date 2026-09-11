@@ -1,6 +1,6 @@
 ---
-banner: "![[yellow stione.jpg]]"
-banner_y: 0
+banner: "![[camping4.jpg]]"
+banner_y: 0.504
 cssclasses:
   - homepage
 ---
