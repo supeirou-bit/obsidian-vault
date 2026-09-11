@@ -3,7 +3,7 @@
 ```button
 name add something...
 type command
-action Douban: search and create file
+action Douban: 搜索并创建文档
 color purple
 size 8
 ```

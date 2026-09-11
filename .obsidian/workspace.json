@@ -13,26 +13,40 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Templates/电视剧模板.md",
-                "mode": "source",
+                "file": "Galleria~.md",
+                "mode": "preview",
                 "source": true
               },
               "icon": "lucide-file",
-              "title": "电视剧模板"
+              "title": "Galleria~"
             }
           },
           {
-            "id": "2ed9f44e09944da8",
+            "id": "599936ad93da3f99",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
                 "file": "Movies/绅士们 第二季/teleplay.md",
-                "mode": "source",
+                "mode": "preview",
                 "source": false
               },
               "icon": "lucide-file",
               "title": "teleplay"
+            }
+          },
+          {
+            "id": "a47cfb9f4331147e",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Templates/电影模板.md",
+                "mode": "source",
+                "source": true
+              },
+              "icon": "lucide-file",
+              "title": "电影模板"
             }
           },
           {
@@ -41,12 +55,12 @@
             "state": {
               "type": "webviewer",
               "state": {
-                "url": "https://en.wikipedia.org/wiki/Gannibal_(TV_series)",
-                "title": "Gannibal (TV series) - Wikipedia",
+                "url": "https://www.rottentomatoes.com/tv/the_gentlemen",
+                "title": "The Gentlemen | Rotten Tomatoes",
                 "mode": "webview"
               },
               "icon": "globe-2",
-              "title": "Gannibal (TV series) - Wikipedia"
+              "title": "The Gentlemen | Rotten Tomatoes"
             }
           }
         ]
@@ -68,7 +82,7 @@
             "state": {
               "type": "file-explorer",
               "state": {
-                "sortOrder": "alphabetical",
+                "sortOrder": "byModifiedTime",
                 "autoReveal": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -259,9 +273,21 @@
               "icon": "dices",
               "title": "Dice Tray"
             }
+          },
+          {
+            "id": "4802c56847c75b16",
+            "type": "leaf",
+            "state": {
+              "type": "file-properties",
+              "state": {
+                "file": "Galleria~.md"
+              },
+              "icon": "lucide-info",
+              "title": "笔记属性"
+            }
           }
         ],
-        "currentTab": 5
+        "currentTab": 11
       },
       {
         "id": "a54a85b08312d4b1",
@@ -316,11 +342,14 @@
   },
   "active": "e7a7b303c61786dc",
   "lastOpenFiles": [
+    "Movies/噬亡村第二季/teleplay.md",
     "Galleria~.md",
     "Movies/绅士们 第二季/teleplay.md",
-    "Movies/绅士们 第二季",
     "Home/Home~.md",
-    "Movies/噬亡村第二季/teleplay.md",
+    "Templates/电影模板.md",
+    "Templates/书籍模板.md",
+    "Templates/电视剧模板.md",
+    "Movies/绅士们 第二季",
     "Movies/噬亡村第二季",
     "Movies/双头恶魔/book.md",
     "Movies/Marble Hall Murders.md",
@@ -350,9 +379,6 @@
     "Movies/八墓村/movie.md",
     "Movies/气体人第一号/teleplay.md",
     "TaskNotes/Tasks/安猪下签.md",
-    "Movies/妙警贼探第一季/teleplay.md",
-    "TaskNotes/Start Here.md",
-    "Movies/我们这一天第六季/teleplay.md",
     "covers/双头の悪魔.jpg",
     "covers/东京结合人间.jpg",
     "Attchments/camping.jpg",
