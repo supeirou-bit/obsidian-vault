@@ -13,40 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Galleria~.md",
+                "file": "Home/Home~.md",
                 "mode": "preview",
                 "source": true
               },
               "icon": "lucide-file",
-              "title": "Galleria~"
-            }
-          },
-          {
-            "id": "599936ad93da3f99",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Movies/绅士们 第二季/teleplay.md",
-                "mode": "preview",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "teleplay"
-            }
-          },
-          {
-            "id": "a47cfb9f4331147e",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Templates/电影模板.md",
-                "mode": "source",
-                "source": true
-              },
-              "icon": "lucide-file",
-              "title": "电影模板"
+              "title": "Home~"
             }
           },
           {
@@ -55,12 +27,12 @@
             "state": {
               "type": "webviewer",
               "state": {
-                "url": "https://www.rottentomatoes.com/tv/the_gentlemen",
-                "title": "The Gentlemen | Rotten Tomatoes",
+                "url": "https://www.google.com.hk/search?q=%E5%A4%B1%E6%8E%A7%E7%9A%84%E7%85%A7%E6%8A%A4",
+                "title": "失控的照护 - Google 搜索",
                 "mode": "webview"
               },
               "icon": "globe-2",
-              "title": "The Gentlemen | Rotten Tomatoes"
+              "title": "失控的照护 - Google 搜索"
             }
           }
         ]
@@ -280,7 +252,7 @@
             "state": {
               "type": "file-properties",
               "state": {
-                "file": "Galleria~.md"
+                "file": "Home/Home~.md"
               },
               "icon": "lucide-info",
               "title": "笔记属性"
@@ -342,15 +314,22 @@
   },
   "active": "e7a7b303c61786dc",
   "lastOpenFiles": [
-    "Templates/电影模板.md",
     "Galleria~.md",
+    "Templates/电影模板.md",
+    "Templates/书籍模板.md",
+    "Movies/絕叫【日本推理四大獎、現象級小說經典復活！】.md",
+    "covers/絕叫【日本推理四大獎、現象級小說經典復活！】.jpg",
+    "Movies/失控的照护.md",
+    "README.md",
+    "covers/失控的照护.jpg",
+    "Movies/失控的照护/book.md",
+    "Movies/绅士们 第二季/teleplay.md",
+    "Movies/失控的照护",
     "Home/Home~.md",
     "Daily/TODO.md",
     "Attchments/camping4.jpg",
     "Attchments/camping3.jpg",
-    "Movies/绅士们 第二季/teleplay.md",
     "Movies/噬亡村第二季/teleplay.md",
-    "Templates/书籍模板.md",
     "Templates/电视剧模板.md",
     "Movies/绅士们 第二季",
     "Movies/噬亡村第二季",
@@ -376,17 +355,11 @@
     "2026-08-27.md",
     "Movies/八部半/movie.md",
     "Movies/八部半",
-    "Movies/杀戮/movie.md",
-    "Movies/杀戮",
-    "Movies/八墓村/movie.md",
-    "Movies/气体人第一号/teleplay.md",
     "covers/双头の悪魔.jpg",
     "covers/东京结合人间.jpg",
     "Attchments/camping.jpg",
     "Attchments/camping2.jpg",
     "covers/The Fall of the House of Usher.jpg",
-    "Attchments/Yosemite.jpg",
-    "Attchments/zion.jpg",
     "未命名.canvas"
   ]
 }
