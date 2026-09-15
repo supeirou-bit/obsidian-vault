@@ -27,12 +27,12 @@
             "state": {
               "type": "webviewer",
               "state": {
-                "url": "https://www.google.com.hk/search?q=%E5%A4%B1%E6%8E%A7%E7%9A%84%E7%85%A7%E6%8A%A4",
-                "title": "失控的照护 - Google 搜索",
+                "url": "https://www.google.com.hk/search?newwindow=1&sca_esv=fab733c34cb0c075&sxsrf=APpeQnv_6vxFCsHHJ_vivQ9PU6GV1NHr_w:1789466674608&udm=2&fbs=ABfTbFUhNGvvPEUFOvrsPMHwBXgOm668fbRC_a7Vhb8DCgbMq5qkXH1ll5RuIouPLh5wQpv2NH08xK2bNi_ui2XCXQhO25kEIQTHeh2iU16bUTvtp96_DXUwR_8ACTWq5N12dk79lp42svMk48p_Hbw8ga441VfBGhJEXomj3GupNl7HQSyIT8I&q=%E7%AC%AC%E4%B8%83%E9%87%8D%E8%A7%A3%E7%AD%94&sa=X&ved=2ahUKEwikuujrqvCWAxUP4TgGHZl3OrgQtKgLegQIGRAB&biw=1132&bih=799&dpr=1.14",
+                "title": "第七重解答 - Google 搜索",
                 "mode": "webview"
               },
               "icon": "globe-2",
-              "title": "失控的照护 - Google 搜索"
+              "title": "第七重解答 - Google 搜索"
             }
           }
         ]
@@ -315,6 +315,9 @@
   "active": "e7a7b303c61786dc",
   "lastOpenFiles": [
     "Galleria~.md",
+    "Movies/第七重解答/book.md",
+    "Movies/第七重解答",
+    "Home/Home~.md",
     "Templates/电影模板.md",
     "Templates/书籍模板.md",
     "Movies/絕叫【日本推理四大獎、現象級小說經典復活！】.md",
@@ -325,7 +328,6 @@
     "Movies/失控的照护/book.md",
     "Movies/绅士们 第二季/teleplay.md",
     "Movies/失控的照护",
-    "Home/Home~.md",
     "Daily/TODO.md",
     "Attchments/camping4.jpg",
     "Attchments/camping3.jpg",
@@ -353,8 +355,6 @@
     "TaskNotes/Views/calendar-default.base",
     "TaskNotes/Tasks/韩国.md",
     "2026-08-27.md",
-    "Movies/八部半/movie.md",
-    "Movies/八部半",
     "covers/双头の悪魔.jpg",
     "covers/东京结合人间.jpg",
     "Attchments/camping.jpg",
