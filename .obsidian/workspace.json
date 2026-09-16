@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Home/Home~.md",
+                "file": "Galleria~.md",
                 "mode": "preview",
                 "source": true
               },
               "icon": "lucide-file",
-              "title": "Home~"
+              "title": "Galleria~"
             }
           },
           {
@@ -27,12 +27,12 @@
             "state": {
               "type": "webviewer",
               "state": {
-                "url": "https://www.google.com.hk/search?newwindow=1&sca_esv=fab733c34cb0c075&sxsrf=APpeQnv_6vxFCsHHJ_vivQ9PU6GV1NHr_w:1789466674608&udm=2&fbs=ABfTbFUhNGvvPEUFOvrsPMHwBXgOm668fbRC_a7Vhb8DCgbMq5qkXH1ll5RuIouPLh5wQpv2NH08xK2bNi_ui2XCXQhO25kEIQTHeh2iU16bUTvtp96_DXUwR_8ACTWq5N12dk79lp42svMk48p_Hbw8ga441VfBGhJEXomj3GupNl7HQSyIT8I&q=%E7%AC%AC%E4%B8%83%E9%87%8D%E8%A7%A3%E7%AD%94&sa=X&ved=2ahUKEwikuujrqvCWAxUP4TgGHZl3OrgQtKgLegQIGRAB&biw=1132&bih=799&dpr=1.14",
-                "title": "第七重解答 - Google 搜索",
+                "url": "https://www.google.com.hk/search?q=Folie+et+deraison&newwindow=1&sca_esv=fab733c34cb0c075&biw=1132&bih=799&sxsrf=APpeQntxAoPLGAsKTkXZx3F-9vamlgKuaQ%3A1789533361639&ei=sRyqasHEJqvBjuMPj97XkQM&ved=2ahUKEwiB4dWio_KWAxWroGMGHQ_vNTIQ4dUDegQIBhAM&uact=5&oq=Folie+et+deraison&gs_lp=Egxnd3Mtd2l6LXNlcnAiEUZvbGllIGV0IGRlcmFpc29uMgcQLhiABBgTMgcQABiABBgTMgoQABiABBgTGLQHMgcQABiABBgTMgYQABgeGBMyBhAAGB4YEzIGEAAYHhgTMgYQABgeGBMyBhAAGB4YEzIGEAAYHhgTSPUWUNELWNELcAF4AZABAJgBmgGgAZoBqgEDMC4xuAEDyAEA-AEB-AECmAICoAK7AagCCsICFBAAGOUGGIoDGOcGGOoCGLQC2AEBwgIUEC4YigMY5QYY5wYY6gIYtALYAQHCAhQQLhjlBhiKAxjnBhjqAhi0AtgBAZgDE_EF2oYTZEPUWGC6BgQIARgHkgcDMS4xoAfQBrIHAzAuMbgHqAHCBwMzLTLIBxuACAE&sclient=gws-wiz-serp#sv=CAMSOBoyKg9qR0l4eUlwcncxajFtTToyD2pHSXh5SXBydzFqMW1NOjoOOHNTV0paSFFLUWpkT00gBDgAGAcg55S0xAo6AEoIEAEYASABKAE",
+                "title": "Folie et deraison - Google 搜索",
                 "mode": "webview"
               },
               "icon": "globe-2",
-              "title": "第七重解答 - Google 搜索"
+              "title": "Folie et deraison - Google 搜索"
             }
           }
         ]
@@ -252,7 +252,7 @@
             "state": {
               "type": "file-properties",
               "state": {
-                "file": "Home/Home~.md"
+                "file": "Galleria~.md"
               },
               "icon": "lucide-info",
               "title": "笔记属性"
@@ -314,10 +314,14 @@
   },
   "active": "e7a7b303c61786dc",
   "lastOpenFiles": [
+    "Movies/Folie et déraison.md",
     "Galleria~.md",
+    "Movies/疯癫与文明/book.md",
+    "covers/Folie et déraison.jpg",
+    "Movies/疯癫与文明",
+    "Home/Home~.md",
     "Movies/第七重解答/book.md",
     "Movies/第七重解答",
-    "Home/Home~.md",
     "Templates/电影模板.md",
     "Templates/书籍模板.md",
     "Movies/絕叫【日本推理四大獎、現象級小說經典復活！】.md",
@@ -352,14 +356,10 @@
     "Movies/踮起脚尖/teleplay.md",
     "Movies/谜探路德维希第二季",
     "Movies/踮起脚尖",
-    "TaskNotes/Views/calendar-default.base",
-    "TaskNotes/Tasks/韩国.md",
-    "2026-08-27.md",
     "covers/双头の悪魔.jpg",
     "covers/东京结合人间.jpg",
     "Attchments/camping.jpg",
     "Attchments/camping2.jpg",
-    "covers/The Fall of the House of Usher.jpg",
     "未命名.canvas"
   ]
 }
