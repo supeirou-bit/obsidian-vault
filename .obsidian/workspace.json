@@ -25,17 +25,18 @@
             "id": "bffc4861540c3de4",
             "type": "leaf",
             "state": {
-              "type": "webviewer",
+              "type": "markdown",
               "state": {
-                "url": "https://www.google.com.hk/search?q=%E7%8A%AC%E7%A5%9E%E5%AE%B6%E4%B8%80%E6%97%8F&newwindow=1&sca_esv=fab733c34cb0c075&biw=1132&bih=799&sxsrf=APpeQnu9T763bjF9vUUzQiHmfOt0X77Xzw%3A1789533470923&ei=Hh2qasb0N7WI4-EP27ydwAg&gs_ssp=eJzj4tLP1TfIS0pPLrM0YPTif9615vnSeU_XbXuyo-HZ9H4AsqIOmw&oq=%E7%8A%AC%E7%A5%9E%E5%AE%B6%E4%B8%80%E6%97%8F&gs_lp=Egxnd3Mtd2l6LXNlcnAiD-eKrOelnuWutuS4gOaXjyoFCAAYgAQyBRAuGIAEMgUQABiABDIFEAAYgAQyBRAAGIAEMgUQABiABDIFEAAYgAQyBRAAGIAEMgUQABiABDIEEAAYHjIEEAAYHkjKywFQzxlYw8QBcBN4AZABAJgBpQKgAcoYqgEGNC4xNC4zuAEByAEA-AEBmAImoAL3GagCBcICFBAuGIoDGOUGGOcGGOoCGLQC2AEBwgIUEC4Y5QYYigMY5wYY6gIYtALYAQHCAhQQABjlBhiKAxjnBhjqAhi0AtgBAcICChAAGIAEGIoFGEPCAgsQLhiABBjHARjRA8ICChAuGIAEGIoFGEPCAgsQLhiABBjHARivAcICBxAuGIAEGAzCAgcQABiABBgMmAMO8QVphcXPsLjMvboGBAgBGAeSBwkyMS4xMi40LjGgB-GnAbIHCDIuMTIuNC4xuAfEGMIHCzAuMS4xNy4xNy4zyAf8AoAIAQ&sclient=gws-wiz-serp#sv=CAMScxoyKg9sTW94QU1XR1FSOGdVTToyD2xNb3hBTVdHUVI4Z1VNOjoOQWVMQmc4ZEFlS0YtZ00gBCo5CiQ2RkY3NUU2MC0zNDAyLTRCQTUtQUI1RC04ODJCQkUxNDUzRjgSD2xNb3hBTVdHUVI4Z1VNOhgBMAEYByC_1tPfBkoIEAEYASABKAE",
-                "title": "犬神家一族 - Google 搜索",
-                "mode": "webview"
+                "file": "Projects/travel list/United States.md",
+                "mode": "source",
+                "source": false
               },
-              "icon": "globe-2",
-              "title": "犬神家一族 - Google 搜索"
+              "icon": "lucide-file",
+              "title": "United States"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -252,7 +253,7 @@
             "state": {
               "type": "file-properties",
               "state": {
-                "file": "Home/Home~.md"
+                "file": "Projects/travel list/United States.md"
               },
               "icon": "lucide-info",
               "title": "笔记属性"
@@ -312,13 +313,18 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "e7a7b303c61786dc",
+  "active": "bffc4861540c3de4",
   "lastOpenFiles": [
-    "Galleria~.md",
+    "一些链接.base",
+    "Projects/travel list/United States.md",
+    "未命名 1.base",
+    "未命名.base",
     "Daily/随记.md",
+    "Projects/travel list",
+    "Galleria~.md",
+    "Home/Home~.md",
     "Daily/TODO.md",
     "Daily/2026-08-10.md",
-    "Home/Home~.md",
     "Movies/犬神家の一族.md",
     "Movies/犬神家一族/book.md",
     "covers/犬神家の一族.jpg",
@@ -351,12 +357,6 @@
     "covers/Marble Hall Murders.jpg",
     "Movies/翠鸟谋杀案",
     "Movies/罪与罚/book.md",
-    "Movies/消失的13级台阶/book.md",
-    "Movies/罪与罚",
-    "Movies/水车馆事件/book.md",
-    "Movies/水车馆事件",
-    "Movies/谜探路德维希第二季",
-    "Movies/踮起脚尖",
     "covers/双头の悪魔.jpg",
     "covers/东京结合人间.jpg",
     "Attchments/camping.jpg",
