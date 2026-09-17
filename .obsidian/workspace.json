@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Galleria~.md",
+                "file": "Home/Home~.md",
                 "mode": "preview",
                 "source": true
               },
               "icon": "lucide-file",
-              "title": "Galleria~"
+              "title": "Home~"
             }
           },
           {
@@ -27,12 +27,12 @@
             "state": {
               "type": "webviewer",
               "state": {
-                "url": "https://www.google.com.hk/search?q=Folie+et+deraison&newwindow=1&sca_esv=fab733c34cb0c075&biw=1132&bih=799&sxsrf=APpeQntxAoPLGAsKTkXZx3F-9vamlgKuaQ%3A1789533361639&ei=sRyqasHEJqvBjuMPj97XkQM&ved=2ahUKEwiB4dWio_KWAxWroGMGHQ_vNTIQ4dUDegQIBhAM&uact=5&oq=Folie+et+deraison&gs_lp=Egxnd3Mtd2l6LXNlcnAiEUZvbGllIGV0IGRlcmFpc29uMgcQLhiABBgTMgcQABiABBgTMgoQABiABBgTGLQHMgcQABiABBgTMgYQABgeGBMyBhAAGB4YEzIGEAAYHhgTMgYQABgeGBMyBhAAGB4YEzIGEAAYHhgTSPUWUNELWNELcAF4AZABAJgBmgGgAZoBqgEDMC4xuAEDyAEA-AEB-AECmAICoAK7AagCCsICFBAAGOUGGIoDGOcGGOoCGLQC2AEBwgIUEC4YigMY5QYY5wYY6gIYtALYAQHCAhQQLhjlBhiKAxjnBhjqAhi0AtgBAZgDE_EF2oYTZEPUWGC6BgQIARgHkgcDMS4xoAfQBrIHAzAuMbgHqAHCBwMzLTLIBxuACAE&sclient=gws-wiz-serp#sv=CAMSOBoyKg9qR0l4eUlwcncxajFtTToyD2pHSXh5SXBydzFqMW1NOjoOOHNTV0paSFFLUWpkT00gBDgAGAcg55S0xAo6AEoIEAEYASABKAE",
-                "title": "Folie et deraison - Google 搜索",
+                "url": "https://www.google.com.hk/search?q=%E7%8A%AC%E7%A5%9E%E5%AE%B6%E4%B8%80%E6%97%8F&newwindow=1&sca_esv=fab733c34cb0c075&biw=1132&bih=799&sxsrf=APpeQnu9T763bjF9vUUzQiHmfOt0X77Xzw%3A1789533470923&ei=Hh2qasb0N7WI4-EP27ydwAg&gs_ssp=eJzj4tLP1TfIS0pPLrM0YPTif9615vnSeU_XbXuyo-HZ9H4AsqIOmw&oq=%E7%8A%AC%E7%A5%9E%E5%AE%B6%E4%B8%80%E6%97%8F&gs_lp=Egxnd3Mtd2l6LXNlcnAiD-eKrOelnuWutuS4gOaXjyoFCAAYgAQyBRAuGIAEMgUQABiABDIFEAAYgAQyBRAAGIAEMgUQABiABDIFEAAYgAQyBRAAGIAEMgUQABiABDIEEAAYHjIEEAAYHkjKywFQzxlYw8QBcBN4AZABAJgBpQKgAcoYqgEGNC4xNC4zuAEByAEA-AEBmAImoAL3GagCBcICFBAuGIoDGOUGGOcGGOoCGLQC2AEBwgIUEC4Y5QYYigMY5wYY6gIYtALYAQHCAhQQABjlBhiKAxjnBhjqAhi0AtgBAcICChAAGIAEGIoFGEPCAgsQLhiABBjHARjRA8ICChAuGIAEGIoFGEPCAgsQLhiABBjHARivAcICBxAuGIAEGAzCAgcQABiABBgMmAMO8QVphcXPsLjMvboGBAgBGAeSBwkyMS4xMi40LjGgB-GnAbIHCDIuMTIuNC4xuAfEGMIHCzAuMS4xNy4xNy4zyAf8AoAIAQ&sclient=gws-wiz-serp#sv=CAMScxoyKg9sTW94QU1XR1FSOGdVTToyD2xNb3hBTVdHUVI4Z1VNOjoOQWVMQmc4ZEFlS0YtZ00gBCo5CiQ2RkY3NUU2MC0zNDAyLTRCQTUtQUI1RC04ODJCQkUxNDUzRjgSD2xNb3hBTVdHUVI4Z1VNOhgBMAEYByC_1tPfBkoIEAEYASABKAE",
+                "title": "犬神家一族 - Google 搜索",
                 "mode": "webview"
               },
               "icon": "globe-2",
-              "title": "Folie et deraison - Google 搜索"
+              "title": "犬神家一族 - Google 搜索"
             }
           }
         ]
@@ -252,7 +252,7 @@
             "state": {
               "type": "file-properties",
               "state": {
-                "file": "Galleria~.md"
+                "file": "Home/Home~.md"
               },
               "icon": "lucide-info",
               "title": "笔记属性"
@@ -314,12 +314,18 @@
   },
   "active": "e7a7b303c61786dc",
   "lastOpenFiles": [
-    "Movies/Folie et déraison.md",
     "Galleria~.md",
+    "Daily/随记.md",
+    "Daily/TODO.md",
+    "Daily/2026-08-10.md",
+    "Home/Home~.md",
+    "Movies/犬神家の一族.md",
+    "Movies/犬神家一族/book.md",
+    "covers/犬神家の一族.jpg",
+    "Movies/Folie et déraison.md",
     "Movies/疯癫与文明/book.md",
     "covers/Folie et déraison.jpg",
     "Movies/疯癫与文明",
-    "Home/Home~.md",
     "Movies/第七重解答/book.md",
     "Movies/第七重解答",
     "Templates/电影模板.md",
@@ -332,7 +338,6 @@
     "Movies/失控的照护/book.md",
     "Movies/绅士们 第二季/teleplay.md",
     "Movies/失控的照护",
-    "Daily/TODO.md",
     "Attchments/camping4.jpg",
     "Attchments/camping3.jpg",
     "Movies/噬亡村第二季/teleplay.md",
@@ -348,18 +353,13 @@
     "Movies/罪与罚/book.md",
     "Movies/消失的13级台阶/book.md",
     "Movies/罪与罚",
-    "Daily/随记.md",
     "Movies/水车馆事件/book.md",
     "Movies/水车馆事件",
-    "Movies/谜探路德维希第二季/teleplay.md",
-    "Movies/局外人/teleplay.md",
-    "Movies/踮起脚尖/teleplay.md",
     "Movies/谜探路德维希第二季",
     "Movies/踮起脚尖",
     "covers/双头の悪魔.jpg",
     "covers/东京结合人间.jpg",
     "Attchments/camping.jpg",
-    "Attchments/camping2.jpg",
     "未命名.canvas"
   ]
 }

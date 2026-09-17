@@ -1,13 +1,19 @@
 
 
 ```button
-name add something...
+name add Douban
 type command
 action Douban: 搜索并创建文档
 color purple
 size 8
 ```
-
+```button
+name add books
+type command
+action Book Search: Create new book note
+color blue
+size 8
+```
 
 ```dataviewjs
 // ── Galleria 书影集（带过滤器）──
