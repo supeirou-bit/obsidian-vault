@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Home/Home~.md",
+                "file": "Galleria~.md",
                 "mode": "preview",
                 "source": true
               },
               "icon": "lucide-file",
-              "title": "Home~"
+              "title": "Galleria~"
             }
           },
           {
@@ -34,9 +34,22 @@
               "icon": "lucide-file",
               "title": "United States"
             }
+          },
+          {
+            "id": "7793ee1725df8d4d",
+            "type": "leaf",
+            "state": {
+              "type": "webviewer",
+              "state": {
+                "url": "https://www.google.com.hk/search?q=the%20tragedy%20of%20Y#sv=CAMSahoyKhBlLU4tcWtHN3JveHFUdXZNMg5OLXFrRzdyb3hxVHV2TToOeDlFUTQ4ZjZERTBkaE0gBCowChpfdlE2dGFxSExIOFdRNC1FUDZiV0xFQV83MxIQZS1OLXFrRzdyb3hxVHV2TRgAMAEYByCQy_CYBkoIEAEYASABKAE",
+                "title": "the tragedy of Y - Google 搜索",
+                "mode": "webview"
+              },
+              "icon": "globe-2",
+              "title": "the tragedy of Y - Google 搜索"
+            }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -253,7 +266,7 @@
             "state": {
               "type": "file-properties",
               "state": {
-                "file": "Projects/travel list/United States.md"
+                "file": "Galleria~.md"
               },
               "icon": "lucide-info",
               "title": "笔记属性"
@@ -313,16 +326,20 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "bffc4861540c3de4",
+  "active": "e7a7b303c61786dc",
   "lastOpenFiles": [
-    "一些链接.base",
+    "Home/Home~.md",
+    "Galleria~.md",
+    "Movies/The Tragedy of Y.md",
     "Projects/travel list/United States.md",
+    "covers/The Tragedy of Y.jpg",
+    "Movies/第七重解答/book.md",
+    "Movies/双头恶魔/book.md",
+    "一些链接.base",
     "未命名 1.base",
     "未命名.base",
     "Daily/随记.md",
     "Projects/travel list",
-    "Galleria~.md",
-    "Home/Home~.md",
     "Daily/TODO.md",
     "Daily/2026-08-10.md",
     "Movies/犬神家の一族.md",
@@ -332,7 +349,6 @@
     "Movies/疯癫与文明/book.md",
     "covers/Folie et déraison.jpg",
     "Movies/疯癫与文明",
-    "Movies/第七重解答/book.md",
     "Movies/第七重解答",
     "Templates/电影模板.md",
     "Templates/书籍模板.md",
@@ -350,7 +366,6 @@
     "Templates/电视剧模板.md",
     "Movies/绅士们 第二季",
     "Movies/噬亡村第二季",
-    "Movies/双头恶魔/book.md",
     "Movies/Marble Hall Murders.md",
     "Movies/大理石厅谋杀案/teleplay.md",
     "Movies/翠鸟谋杀案/book.md",
@@ -359,7 +374,6 @@
     "Movies/罪与罚/book.md",
     "covers/双头の悪魔.jpg",
     "covers/东京结合人间.jpg",
-    "Attchments/camping.jpg",
     "未命名.canvas"
   ]
 }

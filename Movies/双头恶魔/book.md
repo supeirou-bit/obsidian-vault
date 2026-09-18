@@ -11,7 +11,7 @@ score: "7.4"
 douban_url: https://book.douban.com/subject/10565084/
 weread_url:
 status:
-  - 在读
+  - 看过
 rating:
 summary:
 genre: ""
