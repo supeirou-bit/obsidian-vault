@@ -99,7 +99,10 @@
             "type": "leaf",
             "state": {
               "type": "bookmarks",
-              "state": {},
+              "state": {
+                "showSearch": false,
+                "searchQuery": ""
+              },
               "icon": "lucide-bookmark",
               "title": "书签"
             }
@@ -328,8 +331,9 @@
   },
   "active": "e7a7b303c61786dc",
   "lastOpenFiles": [
-    "Home/Home~.md",
+    "Daily/TODO.md",
     "Galleria~.md",
+    "Home/Home~.md",
     "Movies/The Tragedy of Y.md",
     "Projects/travel list/United States.md",
     "covers/The Tragedy of Y.jpg",
@@ -340,7 +344,6 @@
     "未命名.base",
     "Daily/随记.md",
     "Projects/travel list",
-    "Daily/TODO.md",
     "Daily/2026-08-10.md",
     "Movies/犬神家の一族.md",
     "Movies/犬神家一族/book.md",
