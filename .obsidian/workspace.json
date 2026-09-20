@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Galleria~.md",
+                "file": "Home/Home~.md",
                 "mode": "preview",
                 "source": true
               },
               "icon": "lucide-file",
-              "title": "Galleria~"
+              "title": "Home~"
             }
           },
           {
@@ -41,12 +41,12 @@
             "state": {
               "type": "webviewer",
               "state": {
-                "url": "https://www.google.com.hk/search?q=the%20tragedy%20of%20Y#sv=CAMSahoyKhBlLU4tcWtHN3JveHFUdXZNMg5OLXFrRzdyb3hxVHV2TToOeDlFUTQ4ZjZERTBkaE0gBCowChpfdlE2dGFxSExIOFdRNC1FUDZiV0xFQV83MxIQZS1OLXFrRzdyb3hxVHV2TRgAMAEYByCQy_CYBkoIEAEYASABKAE",
-                "title": "the tragedy of Y - Google 搜索",
+                "url": "https://www.google.com.hk/search?sca_esv=18fcc9f3899b33e6&sxsrf=APpeQnsowvjK_vKP9vr7cwB2Dmr8IKNaVQ:1789891857947&udm=2&fbs=ABfTbFUhNGvvPEUFOvrsPMHwBXgOm668fbRC_a7Vhb8DCgbMq5qkXH1ll5RuIouPLh5wQpv5LPctXgqlwZihvLnsMCISDpDYQv18Oyw3Kg-dY-wYHDUFVJs6GUZmU5Ix74Nm0SFTs6XbDWmem4_Jrl9_8Gf7x7ovNggBZYmYpADMD05bluwN9v1AzRz-SPcDXo2452HbmFL_kn6lXm_6rAbITN7rCE6tFw&q=%E5%AF%84%E7%94%9F%E5%85%BD&sa=X&ved=2ahUKEwiHgYTj2vyWAxVjxjgGHeTiL8sQtKgLegQIKBAB&cshid=1789891875400397&biw=1132&bih=799&dpr=1.14",
+                "title": "寄生兽 - Google 搜索",
                 "mode": "webview"
               },
               "icon": "globe-2",
-              "title": "the tragedy of Y - Google 搜索"
+              "title": "寄生兽 - Google 搜索"
             }
           }
         ]
@@ -269,7 +269,7 @@
             "state": {
               "type": "file-properties",
               "state": {
-                "file": "Galleria~.md"
+                "file": "Home/Home~.md"
               },
               "icon": "lucide-info",
               "title": "笔记属性"
@@ -331,11 +331,14 @@
   },
   "active": "e7a7b303c61786dc",
   "lastOpenFiles": [
-    "Daily/TODO.md",
     "Galleria~.md",
+    "Movies/寄生兽/movie.md",
+    "Projects/travel list/United States.md",
+    "Templates/电影模板.md",
+    "Movies/寄生兽",
+    "Daily/TODO.md",
     "Home/Home~.md",
     "Movies/The Tragedy of Y.md",
-    "Projects/travel list/United States.md",
     "covers/The Tragedy of Y.jpg",
     "Movies/第七重解答/book.md",
     "Movies/双头恶魔/book.md",
@@ -353,7 +356,6 @@
     "covers/Folie et déraison.jpg",
     "Movies/疯癫与文明",
     "Movies/第七重解答",
-    "Templates/电影模板.md",
     "Templates/书籍模板.md",
     "Movies/絕叫【日本推理四大獎、現象級小說經典復活！】.md",
     "covers/絕叫【日本推理四大獎、現象級小說經典復活！】.jpg",
@@ -373,8 +375,6 @@
     "Movies/大理石厅谋杀案/teleplay.md",
     "Movies/翠鸟谋杀案/book.md",
     "covers/Marble Hall Murders.jpg",
-    "Movies/翠鸟谋杀案",
-    "Movies/罪与罚/book.md",
     "covers/双头の悪魔.jpg",
     "covers/东京结合人间.jpg",
     "未命名.canvas"
