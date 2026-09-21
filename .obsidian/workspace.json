@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Home/Home~.md",
+                "file": "Projects/travel list/US.md",
                 "mode": "preview",
                 "source": true
               },
               "icon": "lucide-file",
-              "title": "Home~"
+              "title": "US"
             }
           },
           {
@@ -27,12 +27,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Projects/travel list/United States.md",
+                "file": "Projects/travel list/US.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "United States"
+              "title": "US"
             }
           },
           {
@@ -269,7 +269,7 @@
             "state": {
               "type": "file-properties",
               "state": {
-                "file": "Home/Home~.md"
+                "file": "Projects/travel list/US.md"
               },
               "icon": "lucide-info",
               "title": "笔记属性"
@@ -331,20 +331,20 @@
   },
   "active": "e7a7b303c61786dc",
   "lastOpenFiles": [
+    "未命名.base",
+    "Projects/travel list/US.md",
+    "Home/Home~.md",
     "Galleria~.md",
     "Movies/寄生兽/movie.md",
-    "Projects/travel list/United States.md",
     "Templates/电影模板.md",
     "Movies/寄生兽",
     "Daily/TODO.md",
-    "Home/Home~.md",
     "Movies/The Tragedy of Y.md",
     "covers/The Tragedy of Y.jpg",
     "Movies/第七重解答/book.md",
     "Movies/双头恶魔/book.md",
     "一些链接.base",
     "未命名 1.base",
-    "未命名.base",
     "Daily/随记.md",
     "Projects/travel list",
     "Daily/2026-08-10.md",
@@ -373,7 +373,6 @@
     "Movies/噬亡村第二季",
     "Movies/Marble Hall Murders.md",
     "Movies/大理石厅谋杀案/teleplay.md",
-    "Movies/翠鸟谋杀案/book.md",
     "covers/Marble Hall Murders.jpg",
     "covers/双头の悪魔.jpg",
     "covers/东京结合人间.jpg",
