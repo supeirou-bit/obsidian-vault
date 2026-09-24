@@ -644,7 +644,7 @@
       "lastError": "Google Calendar sync is not ready"
     }
   ],
-  "lastNotifiedReleaseVersion": "4.12.5",
+  "lastNotifiedReleaseVersion": "4.13.5",
   "pomodoroState": {
     "isRunning": false,
     "timeRemaining": 1500
