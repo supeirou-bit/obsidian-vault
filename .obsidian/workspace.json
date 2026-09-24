@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Home/Home~.md",
+                "file": "Travel/首尔.md",
                 "mode": "preview",
-                "source": false
+                "source": true
               },
               "icon": "lucide-file",
-              "title": "Home~"
+              "title": "首尔"
             }
           },
           {
@@ -255,7 +255,7 @@
             "state": {
               "type": "file-properties",
               "state": {
-                "file": "Home/Home~.md"
+                "file": "Travel/首尔.md"
               },
               "icon": "lucide-info",
               "title": "笔记属性"
@@ -317,21 +317,25 @@
   },
   "active": "e7a7b303c61786dc",
   "lastOpenFiles": [
+    "Travel/Travel List.md",
+    "Travel/首尔.md",
+    "Daily/TODO.md",
+    "Home/Home~.md",
     "Galleria~.md",
+    "Templates/旅行模板.md",
+    "Travel",
+    "Templates/电影模板.md",
+    "Projects/travel list/US.md",
     "Movies/Folie et déraison.md",
     "Movies/东京大饭店/teleplay.md",
     "Movies/东京大饭店",
-    "Home/Home~.md",
     "Movies/怪物：丽兹·波顿的故事/teleplay.md",
-    "Projects/travel list/US.md",
     "Movies/寄生兽：灰色部队/teleplay.md",
     "Movies/怪物：丽兹·波顿的故事",
     "Movies/寄生兽：灰色部队",
     "未命名.base",
     "Movies/寄生兽/movie.md",
-    "Templates/电影模板.md",
     "Movies/寄生兽",
-    "Daily/TODO.md",
     "Movies/The Tragedy of Y.md",
     "covers/The Tragedy of Y.jpg",
     "Movies/第七重解答/book.md",
@@ -347,7 +351,6 @@
     "Movies/疯癫与文明/book.md",
     "covers/Folie et déraison.jpg",
     "Movies/疯癫与文明",
-    "Movies/第七重解答",
     "Templates/书籍模板.md",
     "Movies/絕叫【日本推理四大獎、現象級小說經典復活！】.md",
     "covers/絕叫【日本推理四大獎、現象級小說經典復活！】.jpg",
@@ -355,11 +358,8 @@
     "README.md",
     "covers/失控的照护.jpg",
     "Movies/失控的照护/book.md",
-    "Movies/绅士们 第二季/teleplay.md",
     "Attchments/camping4.jpg",
     "Attchments/camping3.jpg",
-    "Movies/噬亡村第二季/teleplay.md",
-    "Templates/电视剧模板.md",
     "covers/Marble Hall Murders.jpg",
     "covers/双头の悪魔.jpg",
     "covers/东京结合人间.jpg",

@@ -6,11 +6,11 @@
     "emojiStyle": "native",
     "iconColor": null,
     "recentlyUsedIcons": [
+      "LiPlane",
       "LiListTodo",
       "LiHome",
       "LiTvMinimal",
-      "◻",
-      "🖼"
+      "◻"
     ],
     "recentlyUsedIconsSize": 5,
     "rules": [],
@@ -44,6 +44,10 @@
   },
   "Daily/TODO.md": {
     "iconName": "LiListTodo",
+    "iconColor": "#bd8d0a"
+  },
+  "Travel": {
+    "iconName": "LiPlane",
     "iconColor": "#bd8d0a"
   }
 }
