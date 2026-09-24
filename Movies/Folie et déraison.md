@@ -1,5 +1,5 @@
 ---
-title: Folie et déraison
+title: "Histoire de la folie à l'âge classique: Folie et déraison"
 type: 书籍
 author: Michel Foucault
 translator: ""

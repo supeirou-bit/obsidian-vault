@@ -20,6 +20,20 @@
               "icon": "lucide-file",
               "title": "Home~"
             }
+          },
+          {
+            "id": "a68e7a72b90c9813",
+            "type": "leaf",
+            "state": {
+              "type": "webviewer",
+              "state": {
+                "url": "https://www.google.com/search?q=folie+et+deraison&sca_esv=c091ce370ff831f4&ei=7OC0auHIOfnb4-EPmbu_oA0&biw=1132&bih=799&oq=folie+et+&gs_lp=Egxnd3Mtd2l6LXNlcnAiCWZvbGllIGV0ICoFCAAYgAQyBRAAGIAEMgQQABgeMgQQABgeMgQQABgeMgQQABgeMgQQABgeMgQQABgeMgQQABgeMgQQABgeMgYQABgeGApI-EpQmAhY9iVwAXgBkAEAmAG3AaABjQyqAQQwLjExuAEByAEA-AEBmAIMoAKjDagCCsICFBAAGOUGGIoDGOcGGOoCGLQC2AEBwgIEEAAYA8ICDhAAGIAEGIoFGLEDGIMBwgILEC4YgAQYxwEYrwHCAgsQABiABBixAxiDAcICChAAGIAEGIoFGEPCAgcQABiABBgMwgIJEAAYgAQYChgLmAMa8QWjxKPwQj6p17oGBAgBGAeSBwQxLjExoAeyILIHBDAuMTG4B4kNwgcHMi01LjYuMcgHdoAIAQ&sclient=gws-wiz-serp",
+                "title": "folie et deraison - Google 搜索",
+                "mode": "webview"
+              },
+              "icon": "globe-2",
+              "title": "folie et deraison - Google 搜索"
+            }
           }
         ]
       }
@@ -304,6 +318,9 @@
   "active": "e7a7b303c61786dc",
   "lastOpenFiles": [
     "Galleria~.md",
+    "Movies/Folie et déraison.md",
+    "Movies/东京大饭店/teleplay.md",
+    "Movies/东京大饭店",
     "Home/Home~.md",
     "Movies/怪物：丽兹·波顿的故事/teleplay.md",
     "Projects/travel list/US.md",
@@ -327,7 +344,6 @@
     "Movies/犬神家の一族.md",
     "Movies/犬神家一族/book.md",
     "covers/犬神家の一族.jpg",
-    "Movies/Folie et déraison.md",
     "Movies/疯癫与文明/book.md",
     "covers/Folie et déraison.jpg",
     "Movies/疯癫与文明",
@@ -340,12 +356,10 @@
     "covers/失控的照护.jpg",
     "Movies/失控的照护/book.md",
     "Movies/绅士们 第二季/teleplay.md",
-    "Movies/失控的照护",
     "Attchments/camping4.jpg",
     "Attchments/camping3.jpg",
     "Movies/噬亡村第二季/teleplay.md",
     "Templates/电视剧模板.md",
-    "Movies/Marble Hall Murders.md",
     "covers/Marble Hall Murders.jpg",
     "covers/双头の悪魔.jpg",
     "covers/东京结合人间.jpg",
