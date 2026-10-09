@@ -10,7 +10,8 @@ isbn: "9784041034743"
 score: "8"
 douban_url: https://book.douban.com/subject/26581313/
 weread_url:
-status: 想读
+status:
+  - 在读
 rating:
 summary:
 genre: ""

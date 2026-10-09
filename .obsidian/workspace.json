@@ -25,17 +25,18 @@
             "id": "a68e7a72b90c9813",
             "type": "leaf",
             "state": {
-              "type": "webviewer",
+              "type": "markdown",
               "state": {
-                "url": "https://www.google.com/search?q=folie+et+deraison&sca_esv=c091ce370ff831f4&ei=7OC0auHIOfnb4-EPmbu_oA0&biw=1132&bih=799&oq=folie+et+&gs_lp=Egxnd3Mtd2l6LXNlcnAiCWZvbGllIGV0ICoFCAAYgAQyBRAAGIAEMgQQABgeMgQQABgeMgQQABgeMgQQABgeMgQQABgeMgQQABgeMgQQABgeMgQQABgeMgYQABgeGApI-EpQmAhY9iVwAXgBkAEAmAG3AaABjQyqAQQwLjExuAEByAEA-AEBmAIMoAKjDagCCsICFBAAGOUGGIoDGOcGGOoCGLQC2AEBwgIEEAAYA8ICDhAAGIAEGIoFGLEDGIMBwgILEC4YgAQYxwEYrwHCAgsQABiABBixAxiDAcICChAAGIAEGIoFGEPCAgcQABiABBgMwgIJEAAYgAQYChgLmAMa8QWjxKPwQj6p17oGBAgBGAeSBwQxLjExoAeyILIHBDAuMTG4B4kNwgcHMi01LjYuMcgHdoAIAQ&sclient=gws-wiz-serp",
-                "title": "folie et deraison - Google 搜索",
-                "mode": "webview"
+                "file": "Galleria~.md",
+                "mode": "preview",
+                "source": false
               },
-              "icon": "globe-2",
-              "title": "folie et deraison - Google 搜索"
+              "icon": "lucide-file",
+              "title": "Galleria~"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -255,7 +256,7 @@
             "state": {
               "type": "file-properties",
               "state": {
-                "file": "Travel/首尔.md"
+                "file": "Galleria~.md"
               },
               "icon": "lucide-info",
               "title": "笔记属性"
@@ -315,13 +316,14 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "e7a7b303c61786dc",
+  "active": "a68e7a72b90c9813",
   "lastOpenFiles": [
-    "Travel/Travel List.md",
+    "Movies/東京結合人間/book.md",
+    "Galleria~.md",
     "Travel/首尔.md",
     "Daily/TODO.md",
+    "Travel/Travel List.md",
     "Home/Home~.md",
-    "Galleria~.md",
     "Templates/旅行模板.md",
     "Travel",
     "Templates/电影模板.md",
@@ -357,7 +359,6 @@
     "Movies/失控的照护.md",
     "README.md",
     "covers/失控的照护.jpg",
-    "Movies/失控的照护/book.md",
     "Attchments/camping4.jpg",
     "Attchments/camping3.jpg",
     "covers/Marble Hall Murders.jpg",
