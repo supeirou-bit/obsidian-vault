@@ -23,7 +23,7 @@ const allPages = dv.pages()
     p.file.path.startsWith("Books/") ||
     p.file.path.startsWith("TV/")
   )
-  .sort(p => p.file.mtime, "desc");
+  .sort(p => p.file.ctime, "desc");
 
 function text(v) {
   if (v === null || v === undefined) return "";
@@ -229,8 +229,13 @@ function renderGrid() {
     statusEl.style.cssText = "font-size:11px;color:var(--text-muted);margin-top:3px;";
 
     const scoreEl = body.createDiv();
-    scoreEl.innerText = score;
-    scoreEl.style.cssText = "font-size:11px;color:#d99a00;margin-top:4px;";
+scoreEl.innerText = score;
+scoreEl.style.cssText = "font-size:11px;color:#d99a00;margin-top:4px;";
+
+const mtime = p.file.mtime;
+const mtimeEl = body.createDiv();
+mtimeEl.innerText = `↻ ${mtime.toFormat("MM-dd")}`;
+mtimeEl.style.cssText = "font-size:10px;color:rgba(255,255,255,0.2);margin-top:3px;";
   }
 
   if (pages.length === 0) {

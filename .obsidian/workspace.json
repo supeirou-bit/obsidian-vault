@@ -8,35 +8,32 @@
         "type": "tabs",
         "children": [
           {
-            "id": "e7a7b303c61786dc",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Travel/首尔.md",
-                "mode": "preview",
-                "source": true
-              },
-              "icon": "lucide-file",
-              "title": "首尔"
-            }
-          },
-          {
             "id": "a68e7a72b90c9813",
             "type": "leaf",
             "state": {
-              "type": "markdown",
+              "type": "image",
               "state": {
-                "file": "Galleria~.md",
-                "mode": "preview",
-                "source": false
+                "file": "Attchments/Harry potter train.jpg"
               },
-              "icon": "lucide-file",
-              "title": "Galleria~"
+              "icon": "lucide-image",
+              "title": "Harry potter train"
+            }
+          },
+          {
+            "id": "fd41ce1bbe409d5f",
+            "type": "leaf",
+            "state": {
+              "type": "webviewer",
+              "state": {
+                "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=300678.html",
+                "title": "Le Règne animal - Film 2023 - AlloCiné",
+                "mode": "webview"
+              },
+              "icon": "globe-2",
+              "title": "Le Règne animal - Film 2023 - AlloCiné"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -256,7 +253,7 @@
             "state": {
               "type": "file-properties",
               "state": {
-                "file": "Galleria~.md"
+                "file": "Attchments/Harry potter train.jpg"
               },
               "icon": "lucide-info",
               "title": "笔记属性"
@@ -316,19 +313,23 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "a68e7a72b90c9813",
+  "active": "7f15a52471023354",
   "lastOpenFiles": [
-    "Movies/東京結合人間/book.md",
     "Galleria~.md",
+    "Attchments/Harry potter train.jpg",
+    "Home/Home~.md",
+    "Movies/动物王国/movie.md",
+    "Movies/绅士们 第二季/teleplay.md",
+    "Movies/Folie et déraison.md",
     "Travel/首尔.md",
+    "Movies/动物王国",
+    "Movies/東京結合人間/book.md",
     "Daily/TODO.md",
     "Travel/Travel List.md",
-    "Home/Home~.md",
     "Templates/旅行模板.md",
     "Travel",
     "Templates/电影模板.md",
     "Projects/travel list/US.md",
-    "Movies/Folie et déraison.md",
     "Movies/东京大饭店/teleplay.md",
     "Movies/东京大饭店",
     "Movies/怪物：丽兹·波顿的故事/teleplay.md",
@@ -352,18 +353,13 @@
     "covers/犬神家の一族.jpg",
     "Movies/疯癫与文明/book.md",
     "covers/Folie et déraison.jpg",
-    "Movies/疯癫与文明",
     "Templates/书籍模板.md",
-    "Movies/絕叫【日本推理四大獎、現象級小說經典復活！】.md",
     "covers/絕叫【日本推理四大獎、現象級小說經典復活！】.jpg",
-    "Movies/失控的照护.md",
-    "README.md",
     "covers/失控的照护.jpg",
     "Attchments/camping4.jpg",
     "Attchments/camping3.jpg",
     "covers/Marble Hall Murders.jpg",
     "covers/双头の悪魔.jpg",
-    "covers/东京结合人间.jpg",
     "未命名.canvas"
   ]
 }
