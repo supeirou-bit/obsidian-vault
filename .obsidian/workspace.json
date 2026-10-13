@@ -11,12 +11,14 @@
             "id": "a68e7a72b90c9813",
             "type": "leaf",
             "state": {
-              "type": "image",
+              "type": "markdown",
               "state": {
-                "file": "Attchments/Harry potter train.jpg"
+                "file": "Galleria~.md",
+                "mode": "preview",
+                "source": true
               },
-              "icon": "lucide-image",
-              "title": "Harry potter train"
+              "icon": "lucide-file",
+              "title": "Galleria~"
             }
           },
           {
@@ -253,7 +255,7 @@
             "state": {
               "type": "file-properties",
               "state": {
-                "file": "Attchments/Harry potter train.jpg"
+                "file": "Galleria~.md"
               },
               "icon": "lucide-info",
               "title": "笔记属性"
@@ -313,10 +315,10 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "7f15a52471023354",
+  "active": "a68e7a72b90c9813",
   "lastOpenFiles": [
-    "Galleria~.md",
     "Attchments/Harry potter train.jpg",
+    "Galleria~.md",
     "Home/Home~.md",
     "Movies/动物王国/movie.md",
     "Movies/绅士们 第二季/teleplay.md",
