@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Daily/TODO.md",
+                "file": "Galleria~.md",
                 "mode": "preview",
                 "source": true
               },
               "icon": "lucide-file",
-              "title": "TODO"
+              "title": "Galleria~"
             }
           },
           {
@@ -255,7 +255,7 @@
             "state": {
               "type": "file-properties",
               "state": {
-                "file": "Daily/TODO.md"
+                "file": "Galleria~.md"
               },
               "icon": "lucide-info",
               "title": "笔记属性"
@@ -317,9 +317,12 @@
   },
   "active": "a68e7a72b90c9813",
   "lastOpenFiles": [
+    "Daily/TODO.md",
+    "Attchments/james-toose-vi48b5vFtbo-unsplash.jpg",
+    "Attchments/djordje-djordjevic-ENyHlRMQJPQ-unsplash.jpg",
+    "Attchments/valdemaras-d-TWsAGJWEi-Y-unsplash.jpg",
     "Home/Home~.md",
     "Attchments/leo_visions-eY6dyrS3P8g-unsplash.jpg",
-    "Daily/TODO.md",
     "Galleria~.md",
     "Attchments/Harry potter train.jpg",
     "Movies/动物王国/movie.md",
@@ -359,9 +362,6 @@
     "Templates/书籍模板.md",
     "covers/絕叫【日本推理四大獎、現象級小說經典復活！】.jpg",
     "covers/失控的照护.jpg",
-    "Attchments/camping4.jpg",
-    "Attchments/camping3.jpg",
-    "covers/Marble Hall Murders.jpg",
     "未命名.canvas"
   ]
 }
