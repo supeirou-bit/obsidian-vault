@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Galleria~.md",
+                "file": "Daily/TODO.md",
                 "mode": "preview",
                 "source": true
               },
               "icon": "lucide-file",
-              "title": "Galleria~"
+              "title": "TODO"
             }
           },
           {
@@ -255,7 +255,7 @@
             "state": {
               "type": "file-properties",
               "state": {
-                "file": "Galleria~.md"
+                "file": "Daily/TODO.md"
               },
               "icon": "lucide-info",
               "title": "笔记属性"
@@ -317,16 +317,17 @@
   },
   "active": "a68e7a72b90c9813",
   "lastOpenFiles": [
-    "Attchments/Harry potter train.jpg",
-    "Galleria~.md",
     "Home/Home~.md",
+    "Attchments/leo_visions-eY6dyrS3P8g-unsplash.jpg",
+    "Daily/TODO.md",
+    "Galleria~.md",
+    "Attchments/Harry potter train.jpg",
     "Movies/动物王国/movie.md",
     "Movies/绅士们 第二季/teleplay.md",
     "Movies/Folie et déraison.md",
     "Travel/首尔.md",
     "Movies/动物王国",
     "Movies/東京結合人間/book.md",
-    "Daily/TODO.md",
     "Travel/Travel List.md",
     "Templates/旅行模板.md",
     "Travel",
@@ -361,7 +362,6 @@
     "Attchments/camping4.jpg",
     "Attchments/camping3.jpg",
     "covers/Marble Hall Murders.jpg",
-    "covers/双头の悪魔.jpg",
     "未命名.canvas"
   ]
 }
