@@ -27,12 +27,12 @@
             "state": {
               "type": "webviewer",
               "state": {
-                "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=300678.html",
-                "title": "Le Règne animal - Film 2023 - AlloCiné",
+                "url": "https://www.google.com.hk/search?q=why%20be%20happy%20when%20you%20can%20be%20normal#sv=CAMSdRoyKg9zV295RmZFZGIwY2NKTToyD3NXb3lGZkVkYjBjY0pNOjoOZXNEZ0pQcl9VaVV6UE0gBCo5CiQxNURBRDAyNi03RUEyLTRGQ0ItQUE4Qy0zQjUxOTZDMTNDMjkSD3NXb3lGZkVkYjBjY0pNOhgBMAFQBRgHIMH1xoMESggQAhgBIAIoAQ",
+                "title": "why be happy when you can be normal - Google 搜索",
                 "mode": "webview"
               },
               "icon": "globe-2",
-              "title": "Le Règne animal - Film 2023 - AlloCiné"
+              "title": "why be happy when you can be normal - Google 搜索"
             }
           }
         ]
@@ -317,13 +317,15 @@
   },
   "active": "a68e7a72b90c9813",
   "lastOpenFiles": [
+    "Home/Home~.md",
+    "Galleria~.md",
+    "Movies/Why Be Happy When You Could Be Normal.md",
+    "covers/Why Be Happy When You Could Be Normal.jpg",
     "Daily/TODO.md",
     "Attchments/james-toose-vi48b5vFtbo-unsplash.jpg",
     "Attchments/djordje-djordjevic-ENyHlRMQJPQ-unsplash.jpg",
     "Attchments/valdemaras-d-TWsAGJWEi-Y-unsplash.jpg",
-    "Home/Home~.md",
     "Attchments/leo_visions-eY6dyrS3P8g-unsplash.jpg",
-    "Galleria~.md",
     "Attchments/Harry potter train.jpg",
     "Movies/动物王国/movie.md",
     "Movies/绅士们 第二季/teleplay.md",
@@ -361,7 +363,6 @@
     "covers/Folie et déraison.jpg",
     "Templates/书籍模板.md",
     "covers/絕叫【日本推理四大獎、現象級小說經典復活！】.jpg",
-    "covers/失控的照护.jpg",
     "未命名.canvas"
   ]
 }
