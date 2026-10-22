@@ -8,31 +8,13 @@
         "type": "tabs",
         "children": [
           {
-            "id": "a68e7a72b90c9813",
+            "id": "e7a7b303c61786dc",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Galleria~.md",
-                "mode": "preview",
-                "source": true
-              },
+              "type": "empty",
+              "state": {},
               "icon": "lucide-file",
-              "title": "Galleria~"
-            }
-          },
-          {
-            "id": "fd41ce1bbe409d5f",
-            "type": "leaf",
-            "state": {
-              "type": "webviewer",
-              "state": {
-                "url": "https://www.google.com.hk/search?q=why%20be%20happy%20when%20you%20can%20be%20normal#sv=CAMSdRoyKg9zV295RmZFZGIwY2NKTToyD3NXb3lGZkVkYjBjY0pNOjoOZXNEZ0pQcl9VaVV6UE0gBCo5CiQxNURBRDAyNi03RUEyLTRGQ0ItQUE4Qy0zQjUxOTZDMTNDMjkSD3NXb3lGZkVkYjBjY0pNOhgBMAFQBRgHIMH1xoMESggQAhgBIAIoAQ",
-                "title": "why be happy when you can be normal - Google 搜索",
-                "mode": "webview"
-              },
-              "icon": "globe-2",
-              "title": "why be happy when you can be normal - Google 搜索"
+              "title": "新标签页"
             }
           }
         ]
@@ -254,9 +236,7 @@
             "type": "leaf",
             "state": {
               "type": "file-properties",
-              "state": {
-                "file": "Galleria~.md"
-              },
+              "state": {},
               "icon": "lucide-info",
               "title": "笔记属性"
             }
@@ -293,7 +273,6 @@
       "daily-notes:打开/创建今天的日记": false,
       "templates:插入模板": false,
       "command-palette:打开命令面板": false,
-      "markdown-importer:打开 Markdown 格式转换器": false,
       "random-note:开始漫游笔记": false,
       "audio-recorder:开始/结束录音": false,
       "workspaces:管理工作区布局": false,
@@ -315,10 +294,12 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "a68e7a72b90c9813",
+  "active": "e7a7b303c61786dc",
   "lastOpenFiles": [
-    "Home/Home~.md",
     "Galleria~.md",
+    "Movies/Orlando.md",
+    "covers/Orlando.jpg",
+    "Home/Home~.md",
     "Movies/Why Be Happy When You Could Be Normal.md",
     "covers/Why Be Happy When You Could Be Normal.jpg",
     "Daily/TODO.md",
@@ -361,8 +342,6 @@
     "covers/犬神家の一族.jpg",
     "Movies/疯癫与文明/book.md",
     "covers/Folie et déraison.jpg",
-    "Templates/书籍模板.md",
-    "covers/絕叫【日本推理四大獎、現象級小說經典復活！】.jpg",
     "未命名.canvas"
   ]
 }
