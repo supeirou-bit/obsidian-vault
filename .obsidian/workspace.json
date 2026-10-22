@@ -11,10 +11,14 @@
             "id": "e7a7b303c61786dc",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "Galleria~.md",
+                "mode": "preview",
+                "source": false
+              },
               "icon": "lucide-file",
-              "title": "新标签页"
+              "title": "Galleria~"
             }
           }
         ]
@@ -236,7 +240,9 @@
             "type": "leaf",
             "state": {
               "type": "file-properties",
-              "state": {},
+              "state": {
+                "file": "Galleria~.md"
+              },
               "icon": "lucide-info",
               "title": "笔记属性"
             }
@@ -296,7 +302,9 @@
   },
   "active": "e7a7b303c61786dc",
   "lastOpenFiles": [
+    "README.md",
     "Galleria~.md",
+    "未命名.canvas",
     "Movies/Orlando.md",
     "covers/Orlando.jpg",
     "Home/Home~.md",
@@ -340,8 +348,6 @@
     "Movies/犬神家の一族.md",
     "Movies/犬神家一族/book.md",
     "covers/犬神家の一族.jpg",
-    "Movies/疯癫与文明/book.md",
-    "covers/Folie et déraison.jpg",
-    "未命名.canvas"
+    "covers/Folie et déraison.jpg"
   ]
 }
