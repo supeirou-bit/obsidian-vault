@@ -15,7 +15,7 @@
               "state": {
                 "file": "Galleria~.md",
                 "mode": "preview",
-                "source": false
+                "source": true
               },
               "icon": "lucide-file",
               "title": "Galleria~"
@@ -302,24 +302,25 @@
   },
   "active": "e7a7b303c61786dc",
   "lastOpenFiles": [
+    "Daily/分享会之顾爷.md",
+    "Daily/TODO.md",
+    "Daily/随记.md",
+    "Home/Home~.md",
+    "Galleria~.md",
     "Attchments/camping.jpg",
     "Attchments/camping2.jpg",
     "Attchments/camping3.jpg",
     "Attchments/camping4.jpg",
-    "Home/Home~.md",
     "Attchments/valdemaras-d-TWsAGJWEi-Y-unsplash.jpg",
     "Attchments/intricate-explorer-rIf8CLFKCII-unsplash.jpg",
     "Attchments/calvin-craig-y8b001e2bs0-unsplash.jpg",
     "Attchments/djordje-djordjevic-ENyHlRMQJPQ-unsplash.jpg",
     "Attchments/james-toose-vi48b5vFtbo-unsplash.jpg",
     "Attchments/leo_visions-eY6dyrS3P8g-unsplash.jpg",
-    "Galleria~.md",
     "README.md",
     "未命名.canvas",
     "Movies/Orlando.md",
-    "covers/Orlando.jpg",
     "Movies/Why Be Happy When You Could Be Normal.md",
-    "Daily/TODO.md",
     "Movies/动物王国/movie.md",
     "Movies/绅士们 第二季/teleplay.md",
     "Movies/Folie et déraison.md",
@@ -345,7 +346,6 @@
     "Movies/双头恶魔/book.md",
     "一些链接.base",
     "未命名 1.base",
-    "Daily/随记.md",
     "Projects/travel list",
     "Daily/2026-08-10.md",
     "Movies/犬神家の一族.md"
