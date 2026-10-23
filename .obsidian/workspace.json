@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Galleria~.md",
+                "file": "Daily/分享会之顾爷.md",
                 "mode": "preview",
                 "source": true
               },
               "icon": "lucide-file",
-              "title": "Galleria~"
+              "title": "分享会之顾爷"
             }
           }
         ]
@@ -241,7 +241,7 @@
             "state": {
               "type": "file-properties",
               "state": {
-                "file": "Galleria~.md"
+                "file": "Daily/分享会之顾爷.md"
               },
               "icon": "lucide-info",
               "title": "笔记属性"
@@ -302,11 +302,11 @@
   },
   "active": "e7a7b303c61786dc",
   "lastOpenFiles": [
+    "Galleria~.md",
     "Daily/分享会之顾爷.md",
     "Daily/TODO.md",
     "Daily/随记.md",
     "Home/Home~.md",
-    "Galleria~.md",
     "Attchments/camping.jpg",
     "Attchments/camping2.jpg",
     "Attchments/camping3.jpg",
