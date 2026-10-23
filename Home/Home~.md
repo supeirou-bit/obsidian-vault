@@ -1,6 +1,6 @@
 ---
 banner: "![[camping4.jpg]]"
-banner_y: 0.52
+banner_y: 0.48
 cssclasses:
   - homepage
 ---
