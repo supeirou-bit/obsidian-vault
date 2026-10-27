@@ -13,12 +13,40 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Galleria~.md",
-                "mode": "preview",
+                "file": "Templates/电视剧模板-MediaDB.md.md",
+                "mode": "source",
                 "source": true
               },
               "icon": "lucide-file",
-              "title": "Galleria~"
+              "title": "电视剧模板-MediaDB.md"
+            }
+          },
+          {
+            "id": "9e9b5e056b9a52e6",
+            "type": "leaf",
+            "state": {
+              "type": "webviewer",
+              "state": {
+                "url": "https://www.imdb.com/title/tt6667360/",
+                "title": "Carnage: Swallowing the Past (2017) - IMDb",
+                "mode": "webview"
+              },
+              "icon": "globe-2",
+              "title": "Carnage: Swallowing the Past (2017) - IMDb"
+            }
+          },
+          {
+            "id": "3835de1b6f8e3f6b",
+            "type": "leaf",
+            "state": {
+              "type": "webviewer",
+              "state": {
+                "url": "https://movie.douban.com/subject/35779956/",
+                "title": "动物王国 (豆瓣)",
+                "mode": "webview"
+              },
+              "icon": "globe-2",
+              "title": "动物王国 (豆瓣)"
             }
           }
         ]
@@ -241,7 +269,7 @@
             "state": {
               "type": "file-properties",
               "state": {
-                "file": "Galleria~.md"
+                "file": "Templates/电视剧模板-MediaDB.md.md"
               },
               "icon": "lucide-info",
               "title": "笔记属性"
@@ -303,8 +331,16 @@
   },
   "active": "e7a7b303c61786dc",
   "lastOpenFiles": [
-    "Media DB/books/Orlando (1928).md",
+    "Media DB/series/Marble Hall Murders (2026–).md",
     "Galleria~.md",
+    "Templates/电视剧模板-MediaDB.md.md",
+    "Templates/电影模板-MediaDB.md.md",
+    "Media DB/movies/Carnage (2017).md",
+    "Media DB/movies",
+    "Movies/动物王国/movie.md",
+    "Media DB/series/The Gentlemen (2024–).md",
+    "Media DB/series",
+    "Media DB/books/Orlando (1928).md",
     "Media DB/books",
     "Media DB",
     "Daily/分享会之顾爷.md",
@@ -325,7 +361,6 @@
     "未命名.canvas",
     "Movies/Orlando.md",
     "Movies/Why Be Happy When You Could Be Normal.md",
-    "Movies/动物王国/movie.md",
     "Movies/绅士们 第二季/teleplay.md",
     "Movies/Folie et déraison.md",
     "Travel/首尔.md",
@@ -342,13 +377,6 @@
     "Movies/寄生兽：灰色部队/teleplay.md",
     "Movies/怪物：丽兹·波顿的故事",
     "Movies/寄生兽：灰色部队",
-    "未命名.base",
-    "Movies/寄生兽/movie.md",
-    "Movies/寄生兽",
-    "Movies/The Tragedy of Y.md",
-    "Movies/第七重解答/book.md",
-    "Movies/双头恶魔/book.md",
-    "一些链接.base",
-    "Daily/2026-08-10.md"
+    "未命名.base"
   ]
 }

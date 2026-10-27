@@ -13,6 +13,13 @@ action Book Search: Create new book note
 color blue
 size 8
 ```
+```button
+name add media DB
+type command
+action Media DB: Create entry
+color green
+size 8
+```
 
 ```dataviewjs
 // ── Galleria 书影集（带过滤器）──
