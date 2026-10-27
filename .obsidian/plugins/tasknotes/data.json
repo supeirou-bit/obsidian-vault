@@ -485,7 +485,7 @@
     "defaultReminderMinutes": null
   },
   "enableDebugLogging": false,
-  "lastSeenVersion": "4.12.5",
+  "lastSeenVersion": "4.14.0",
   "googleCalendarSyncQueue": [
     {
       "taskPath": "Daily/修复.md",
@@ -649,7 +649,9 @@
     "isRunning": false,
     "timeRemaining": 1500
   },
-  "lastPomodoroDate": "2026-09-10",
+  "lastPomodoroDate": "2026-10-26",
   "occurrenceFilenameTemplate": "",
-  "occurrenceFilenameTemplateProperty": "occurrenceFilenameTemplate"
+  "occurrenceFilenameTemplateProperty": "occurrenceFilenameTemplate",
+  "nlpEnterToSubmit": false,
+  "completionMenuAsSubmenu": true
 }

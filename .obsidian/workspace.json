@@ -15,7 +15,7 @@
               "state": {
                 "file": "Galleria~.md",
                 "mode": "preview",
-                "source": false
+                "source": true
               },
               "icon": "lucide-file",
               "title": "Galleria~"
@@ -297,12 +297,16 @@
       "tasknotes:打开番茄钟统计": false,
       "tasknotes:创建新任务": false,
       "widgets:Add widget": false,
-      "obsidian-git:Open Git source control": false
+      "obsidian-git:Open Git source control": false,
+      "obsidian-media-db-plugin:Add new Media DB entry": false
     }
   },
   "active": "e7a7b303c61786dc",
   "lastOpenFiles": [
+    "Media DB/books/Orlando (1928).md",
     "Galleria~.md",
+    "Media DB/books",
+    "Media DB",
     "Daily/分享会之顾爷.md",
     "Daily/TODO.md",
     "Daily/随记.md",
@@ -345,9 +349,6 @@
     "Movies/第七重解答/book.md",
     "Movies/双头恶魔/book.md",
     "一些链接.base",
-    "未命名 1.base",
-    "Projects/travel list",
-    "Daily/2026-08-10.md",
-    "Movies/犬神家の一族.md"
+    "Daily/2026-08-10.md"
   ]
 }
