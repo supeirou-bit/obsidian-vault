@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Templates/电视剧模板-MediaDB.md.md",
-                "mode": "source",
+                "file": "Galleria~.md",
+                "mode": "preview",
                 "source": true
               },
               "icon": "lucide-file",
-              "title": "电视剧模板-MediaDB.md"
+              "title": "Galleria~"
             }
           },
           {
@@ -269,7 +269,7 @@
             "state": {
               "type": "file-properties",
               "state": {
-                "file": "Templates/电视剧模板-MediaDB.md.md"
+                "file": "Galleria~.md"
               },
               "icon": "lucide-info",
               "title": "笔记属性"
@@ -331,9 +331,10 @@
   },
   "active": "e7a7b303c61786dc",
   "lastOpenFiles": [
-    "Media DB/series/Marble Hall Murders (2026–).md",
+    "Movies/Marble Hall Murders (2026–).md",
     "Galleria~.md",
     "Templates/电视剧模板-MediaDB.md.md",
+    "Media DB/series/Marble Hall Murders (2026–).md",
     "Templates/电影模板-MediaDB.md.md",
     "Media DB/movies/Carnage (2017).md",
     "Media DB/movies",
@@ -374,7 +375,6 @@
     "Movies/东京大饭店/teleplay.md",
     "Movies/东京大饭店",
     "Movies/怪物：丽兹·波顿的故事/teleplay.md",
-    "Movies/寄生兽：灰色部队/teleplay.md",
     "Movies/怪物：丽兹·波顿的故事",
     "Movies/寄生兽：灰色部队",
     "未命名.base"
