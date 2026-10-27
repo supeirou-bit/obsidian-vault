@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Daily/分享会之顾爷.md",
+                "file": "Galleria~.md",
                 "mode": "preview",
-                "source": true
+                "source": false
               },
               "icon": "lucide-file",
-              "title": "分享会之顾爷"
+              "title": "Galleria~"
             }
           }
         ]
@@ -241,7 +241,7 @@
             "state": {
               "type": "file-properties",
               "state": {
-                "file": "Daily/分享会之顾爷.md"
+                "file": "Galleria~.md"
               },
               "icon": "lucide-info",
               "title": "笔记属性"
