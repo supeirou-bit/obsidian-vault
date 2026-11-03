@@ -22,6 +22,20 @@
             }
           },
           {
+            "id": "fc3ba7d2984bf36a",
+            "type": "leaf",
+            "state": {
+              "type": "webviewer",
+              "state": {
+                "url": "https://www.imdb.com/title/tt11016042/",
+                "title": "Ripley (TV Mini Series 2024) - IMDb",
+                "mode": "webview"
+              },
+              "icon": "globe-2",
+              "title": "Ripley (TV Mini Series 2024) - IMDb"
+            }
+          },
+          {
             "id": "80341b60dec2aff9",
             "type": "leaf",
             "state": {
@@ -331,8 +345,10 @@
   },
   "active": "e7a7b303c61786dc",
   "lastOpenFiles": [
-    "Movies/The World of Love (2025).md",
     "Galleria~.md",
+    "Movies/Ripley (2024).md",
+    "Home/Home~.md",
+    "Movies/The World of Love (2025).md",
     "Movies/Fjord (2026).md",
     "Movies/La bola negra (2026).md",
     "Movies/LOST10/teleplay.md",
@@ -354,7 +370,6 @@
     "Daily/分享会之顾爷.md",
     "Daily/TODO.md",
     "Daily/随记.md",
-    "Home/Home~.md",
     "Attchments/camping.jpg",
     "Attchments/camping2.jpg",
     "Attchments/camping3.jpg",
@@ -374,7 +389,6 @@
     "Travel/首尔.md",
     "Movies/动物王国",
     "Movies/東京結合人間/book.md",
-    "Travel/Travel List.md",
     "Travel",
     "Movies/东京大饭店",
     "Movies/怪物：丽兹·波顿的故事"
