@@ -41,12 +41,12 @@
             "state": {
               "type": "webviewer",
               "state": {
-                "url": "https://www.google.com.hk/search?newwindow=1&sca_esv=381dd25eefaaad8f&sxsrf=AKL5yDhRtY5huTMl1F3-yPpoJ9QSfJI33g:1793240029991&udm=2&fbs=ACAhTvyLl1FT72rIIRCGeP12ubyA54JzeHydVGA3CrcwKvHLEN0okAxhJru-YPZ4bSbhB2ujCwZGqfoBkuSzEGYbKkCU4PzDVD4sz-Bjt-qsLBMLFfXJPLC5ZkqsqFWRLvognyvJW8Yxcw0Ixj5HBEi3_UnL6GBr77ELLz-tlO42PrPjCRy7NXoYSlLQVWYkHhiV2n90LI51&q=lost+10&sa=X&ved=2ahUKEwjUvO_Xk96XAxWO4zgGHZvZAnMQtKgLegQIHxAB&cshid=1793240128367627&biw=1132&bih=799&dpr=1.14#sv=CAMSURoyKhBlLVFucXlpVXhKSGJxZ0FNMg5RbnF5aVV4SkhicWdBTToOR2J1V3JjV2xxeTNnbk0gBCoXCgFzEhBlLVFucXlpVXhKSGJxZ0FNGAEwARgHIKbM2PUMSggQAhgBIAIoAQ",
-                "title": "lost 10 - Google 搜索",
+                "url": "https://movie.douban.com/subject/36847425/",
+                "title": "可能的爱 (豆瓣)",
                 "mode": "webview"
               },
               "icon": "globe-2",
-              "title": "lost 10 - Google 搜索"
+              "title": "可能的爱 (豆瓣)"
             }
           }
         ]
@@ -331,8 +331,11 @@
   },
   "active": "e7a7b303c61786dc",
   "lastOpenFiles": [
-    "Movies/LOST10/teleplay.md",
+    "Movies/The World of Love (2025).md",
     "Galleria~.md",
+    "Movies/Fjord (2026).md",
+    "Movies/La bola negra (2026).md",
+    "Movies/LOST10/teleplay.md",
     "Movies/LOST10",
     "Movies/雅嘎疑云/teleplay.md",
     "Movies/雅嘎疑云",
@@ -372,10 +375,7 @@
     "Movies/动物王国",
     "Movies/東京結合人間/book.md",
     "Travel/Travel List.md",
-    "Templates/旅行模板.md",
     "Travel",
-    "Templates/电影模板.md",
-    "Projects/travel list/US.md",
     "Movies/东京大饭店",
     "Movies/怪物：丽兹·波顿的故事"
   ]
