@@ -7,7 +7,7 @@ color purple
 size 8
 ```
 ```button
-name add books
+name add google books
 type command
 action Book Search: Create new book note
 color blue

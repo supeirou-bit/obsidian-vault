@@ -41,12 +41,12 @@ actors:
   - Penélope Cruz
   - Glenn Close
   - Miguel Bernardeau
-released: true
+released: false
 boxOffice: N/A
 ageRating: R
 streamingServices: []
 premiere: 2026/12/02
-watched: false
+watched: true
 lastWatched: ""
 personalRating: 0
 ---
