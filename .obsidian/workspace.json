@@ -13,60 +13,6 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Templates/电视剧模板.md",
-                "mode": "preview",
-                "source": true
-              },
-              "icon": "lucide-file",
-              "title": "电视剧模板"
-            }
-          },
-          {
-            "id": "fc3ba7d2984bf36a",
-            "type": "leaf",
-            "state": {
-              "type": "webviewer",
-              "state": {
-                "url": "https://www.imdb.com/title/tt11016042/",
-                "title": "Ripley (TV Mini Series 2024) - IMDb",
-                "mode": "webview"
-              },
-              "icon": "globe-2",
-              "title": "Ripley (TV Mini Series 2024) - IMDb"
-            }
-          },
-          {
-            "id": "5040045f804d22f2",
-            "type": "leaf",
-            "state": {
-              "type": "webviewer",
-              "state": {
-                "url": "https://movie.douban.com/subject/36847425/",
-                "title": "可能的爱 (豆瓣)",
-                "mode": "webview"
-              },
-              "icon": "globe-2",
-              "title": "可能的爱 (豆瓣)"
-            }
-          },
-          {
-            "id": "75366197737795dc",
-            "type": "leaf",
-            "state": {
-              "type": "image",
-              "state": {
-                "file": "Attchments/Harry potter train.jpg"
-              },
-              "icon": "lucide-image",
-              "title": "Harry potter train"
-            }
-          },
-          {
-            "id": "e4a82404b9b90cf6",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
                 "file": "Galleria~.md",
                 "mode": "preview",
                 "source": false
@@ -75,8 +21,7 @@
               "title": "Galleria~"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -295,7 +240,9 @@
             "type": "leaf",
             "state": {
               "type": "file-properties",
-              "state": {},
+              "state": {
+                "file": "Galleria~.md"
+              },
               "icon": "lucide-info",
               "title": "笔记属性"
             }
@@ -354,13 +301,15 @@
       "obsidian-media-db-plugin:Add new Media DB entry": false
     }
   },
-  "active": "fc3ba7d2984bf36a",
+  "active": "e7a7b303c61786dc",
   "lastOpenFiles": [
+    "Home/Home~.md",
     "Galleria~.md",
+    "Templates/电视剧模板.md",
+    "Attchments/Harry potter train.jpg",
     "Movies/All Her Fault (2025).md",
     "Movies/Why Be Happy When You Could Be Normal.md",
     "Movies/Fjord (2026).md",
-    "Templates/电视剧模板.md",
     "Templates/书籍模板.md",
     "Templates/电影模板.md",
     "Templates/旅行模板.md",
@@ -368,7 +317,6 @@
     "Templates/电影模板-MediaDB.md.md",
     "Movies/Orlando.md",
     "Movies/La bola negra (2026).md",
-    "Attchments/Harry potter train.jpg",
     "Attchments/leo_visions-eY6dyrS3P8g-unsplash.jpg",
     "Attchments/valdemaras-d-TWsAGJWEi-Y-unsplash.jpg",
     "Attchments/djordje-djordjevic-ENyHlRMQJPQ-unsplash.jpg",
@@ -379,7 +327,6 @@
     "Attchments/jeison-higuita-eR4MZZHt6xY-unsplash.jpg",
     "Movies/LOST10/teleplay.md",
     "Movies/Ripley (2024).md",
-    "Home/Home~.md",
     "Movies/The World of Love (2025).md",
     "Movies/LOST10",
     "Movies/雅嘎疑云/teleplay.md",
@@ -396,7 +343,6 @@
     "Media DB",
     "Daily/分享会之顾爷.md",
     "Daily/TODO.md",
-    "Daily/随记.md",
     "Attchments/camping.jpg",
     "未命名.canvas",
     "Movies/动物王国",
