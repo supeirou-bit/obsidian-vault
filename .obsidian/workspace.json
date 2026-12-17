@@ -20,20 +20,6 @@
               "icon": "lucide-file",
               "title": "Galleria~"
             }
-          },
-          {
-            "id": "75676ecdee2691bd",
-            "type": "leaf",
-            "state": {
-              "type": "webviewer",
-              "state": {
-                "url": "https://duckduckgo.com/?q=%E4%BB%96%E4%BA%BA%E5%8D%B3%E5%9C%B0%E7%8B%B1&ia=web",
-                "title": "他人即地狱 at DuckDuckGo",
-                "mode": "webview"
-              },
-              "icon": "globe-2",
-              "title": "他人即地狱 at DuckDuckGo"
-            }
           }
         ]
       }
@@ -317,6 +303,7 @@
   },
   "active": "e7a7b303c61786dc",
   "lastOpenFiles": [
+    "Movies/犬神家の一族.md",
     "Galleria~.md",
     "Movies/Itt érzem magam otthon (2025).md",
     "Movies/The Life of Chuck (2025).md",
@@ -354,7 +341,6 @@
     "Media DB/series/Marble Hall Murders (2026–).md",
     "Media DB/movies/Carnage (2017).md",
     "Media DB/movies",
-    "Movies/动物王国/movie.md",
     "Media DB/series",
     "Media DB/books",
     "Media DB",

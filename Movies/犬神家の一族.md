@@ -10,7 +10,8 @@ isbn: ""
 score: ""
 douban_url: ""
 weread_url:
-status: 想读
+status:
+  - 在读
 rating:
 summary:
 genre: ""
