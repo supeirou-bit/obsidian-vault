@@ -4,21 +4,17 @@
     "type": "split",
     "children": [
       {
-        "id": "4509724f8bf84da7",
+        "id": "df8c325ed6d1ced2",
         "type": "tabs",
         "children": [
           {
-            "id": "e7a7b303c61786dc",
+            "id": "4908b3faa0160e16",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Galleria~.md",
-                "mode": "preview",
-                "source": false
-              },
+              "type": "empty",
+              "state": {},
               "icon": "lucide-file",
-              "title": "Galleria~"
+              "title": "新标签页"
             }
           }
         ]
@@ -240,9 +236,7 @@
             "type": "leaf",
             "state": {
               "type": "file-properties",
-              "state": {
-                "file": "Galleria~.md"
-              },
+              "state": {},
               "icon": "lucide-info",
               "title": "笔记属性"
             }
@@ -301,17 +295,17 @@
       "obsidian-media-db-plugin:Add new Media DB entry": false
     }
   },
-  "active": "e7a7b303c61786dc",
+  "active": "4908b3faa0160e16",
   "lastOpenFiles": [
-    "Movies/犬神家の一族.md",
+    "Daily/分享会之顾爷.md",
+    "Home/Home~.md",
     "Galleria~.md",
+    "Movies/犬神家の一族.md",
     "Movies/Itt érzem magam otthon (2025).md",
     "Movies/The Life of Chuck (2025).md",
     "Movies/The Haunting of Bly Manor (2020).md",
     "Movies/雅嘎疑云/teleplay.md",
     "Movies/Vienna Blood (2019–).md",
-    "Daily/分享会之顾爷.md",
-    "Home/Home~.md",
     "Templates/电视剧模板.md",
     "Attchments/Harry potter train.jpg",
     "Movies/All Her Fault (2025).md",
