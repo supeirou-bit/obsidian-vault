@@ -4,11 +4,11 @@
     "type": "split",
     "children": [
       {
-        "id": "df8c325ed6d1ced2",
+        "id": "4509724f8bf84da7",
         "type": "tabs",
         "children": [
           {
-            "id": "4908b3faa0160e16",
+            "id": "e7a7b303c61786dc",
             "type": "leaf",
             "state": {
               "type": "empty",
@@ -295,7 +295,7 @@
       "obsidian-media-db-plugin:Add new Media DB entry": false
     }
   },
-  "active": "4908b3faa0160e16",
+  "active": "e7a7b303c61786dc",
   "lastOpenFiles": [
     "Daily/分享会之顾爷.md",
     "Home/Home~.md",
