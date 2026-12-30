@@ -11,10 +11,17 @@
             "id": "e7a7b303c61786dc",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "Daily/分享会之顾爷.md",
+                "mode": "preview",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
               "icon": "lucide-file",
-              "title": "新标签页"
+              "title": "分享会之顾爷"
             }
           }
         ]
@@ -236,7 +243,9 @@
             "type": "leaf",
             "state": {
               "type": "file-properties",
-              "state": {},
+              "state": {
+                "file": "Daily/分享会之顾爷.md"
+              },
               "icon": "lucide-info",
               "title": "笔记属性"
             }
@@ -297,9 +306,12 @@
   },
   "active": "e7a7b303c61786dc",
   "lastOpenFiles": [
-    "Daily/分享会之顾爷.md",
     "Home/Home~.md",
+    "Travel/首尔.md",
+    "Travel/Travel List.md",
     "Galleria~.md",
+    "Daily/TODO.md",
+    "Daily/分享会之顾爷.md",
     "Movies/犬神家の一族.md",
     "Movies/Itt érzem magam otthon (2025).md",
     "Movies/The Life of Chuck (2025).md",
@@ -331,9 +343,6 @@
     "Movies/The World of Love (2025).md",
     "Movies/LOST10",
     "Movies/雅嘎疑云",
-    "Movies/Marble Hall Murders (2026–).md",
-    "Media DB/series/Marble Hall Murders (2026–).md",
-    "Media DB/movies/Carnage (2017).md",
     "Media DB/movies",
     "Media DB/series",
     "Media DB/books",
